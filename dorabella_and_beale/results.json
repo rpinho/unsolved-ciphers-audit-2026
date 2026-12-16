@@ -1,0 +1,989 @@
+{
+  "audit_title": "Rigorous Forensic Audit: Edward Elgar's Dorabella Cipher (1897) & The Beale Ciphers (1885)",
+  "total_runtime_seconds": 108.85720801353455,
+  "total_monte_carlo_checks": {
+    "dorabella_statistical_mc_trials": 400000,
+    "dorabella_sa_calibrated_ciphers": 3000,
+    "dorabella_sa_calibrated_evaluations": 720000000,
+    "dorabella_sa_deep_evaluations": 27360000,
+    "beale_gillogly_permutations": 1000000,
+    "beale_corpus_book_cipher_tests": 183
+  },
+  "part_a_dorabella": {
+    "metadata": {
+      "cipher": "Edward Elgar's Dorabella Cipher (1897)",
+      "length": 87,
+      "line_lengths": [
+        29,
+        31,
+        27
+      ],
+      "distinct_symbols_used": 20,
+      "alphabet_capacity": 24,
+      "quadgram_train_chars": 25402568,
+      "heldout_test_chars": 4966892
+    },
+    "observed_metrics": {
+      "length": 87,
+      "distinct_symbols": 20,
+      "ic": 0.05854049719326383,
+      "h1_bits": 4.0297933439298665,
+      "h2_bits": 5.949293242973566,
+      "h_cond_bits": 1.919499899043699,
+      "max_freq": 11,
+      "max_freq_frac": 0.12643678160919541,
+      "top5_freqs": [
+        11,
+        8,
+        8,
+        7,
+        6
+      ],
+      "chi2_vs_uniform24": 57.827586206896555,
+      "p_vs_uniform24": 7.823927796793629e-05,
+      "geometry": {
+        "orient_cos_lag1": -0.16760713444619874,
+        "orient_sin_lag1": -0.028072250725268526,
+        "orient_step_counts_mod8": [
+          14,
+          9,
+          5,
+          7,
+          27,
+          11,
+          6,
+          7
+        ],
+        "orient_step_chi2": 33.627906976744185,
+        "orient_step_p": 2.0217255008052428e-05,
+        "loop_lag1_corr": -0.06069532779611666,
+        "orient_counts_A_to_H": [
+          9,
+          15,
+          14,
+          5,
+          4,
+          23,
+          9,
+          8
+        ],
+        "orient_uniform_chi2": 24.908045977011493,
+        "orient_uniform_p": 0.0007878115810262439,
+        "loop_counts_1_to_3": [
+          29,
+          33,
+          25
+        ],
+        "loop_uniform_chi2": 1.103448275862069,
+        "loop_uniform_p": 0.5759559263708725,
+        "orient_x_loop_chi2": 40.182187590187596,
+        "orient_x_loop_dof": 14,
+        "orient_x_loop_p": 0.0002389541783867941
+      }
+    },
+    "monte_carlo_100k": {
+      "n_mc_per_model": 100000,
+      "english_monoalphabetic": {
+        "ic": {
+          "obs": 0.05854049719326383,
+          "mc_mean": 0.0651741512964448,
+          "mc_std": 0.0068083776287810064,
+          "mc_q05": 0.05533279871692061,
+          "mc_q95": 0.07751937984496124,
+          "z_score": -0.9743369808305825,
+          "p_two_sided": 0.32332
+        },
+        "h1": {
+          "obs": 4.0297933439298665,
+          "mc_mean": 3.9477299836407846,
+          "mc_std": 0.09762840282155273,
+          "mc_q05": 3.7795929923473186,
+          "mc_q95": 4.098743175616061,
+          "z_score": 0.8405685017615114,
+          "p_two_sided": 0.40344
+        },
+        "h2": {
+          "obs": 5.949293242973566,
+          "mc_mean": 5.897323123502279,
+          "mc_std": 0.13862657088123245,
+          "mc_q05": 5.660284487482015,
+          "mc_q95": 6.091905597700197,
+          "z_score": 0.37489291656656537,
+          "p_two_sided": 0.73896
+        },
+        "distinct": {
+          "obs": 20.0,
+          "mc_mean": 19.26195,
+          "mc_std": 1.229134735291457,
+          "mc_q05": 17.0,
+          "mc_q95": 21.0,
+          "z_score": 0.6004630564972131,
+          "p_two_sided": 0.87138
+        },
+        "chi2_unif": {
+          "obs": 57.827586206896555,
+          "mc_mean": 71.51944827586208,
+          "mc_std": 14.052491425803998,
+          "mc_q05": 51.20689655172414,
+          "mc_q95": 97.0,
+          "z_score": -0.9743369808305828,
+          "p_two_sided": 0.32316
+        },
+        "orient_cos_lag1": {
+          "obs": -0.16760713444619874,
+          "mc_mean": -0.008038997576334745,
+          "mc_std": 0.08830884892050887,
+          "mc_q05": -0.15257349236697257,
+          "mc_q95": 0.1375398502877464,
+          "z_score": -1.80693258739562,
+          "p_two_sided": 0.0696
+        }
+      },
+      "english_vigenere_beaufort_p2_12": {
+        "ic": {
+          "obs": 0.05854049719326383,
+          "mc_mean": 0.04612322231955887,
+          "mc_std": 0.005580138592537545,
+          "mc_q05": 0.03875968992248062,
+          "mc_q95": 0.056669339748730285,
+          "z_score": 2.22526280804403,
+          "p_two_sided": 0.06796679667966797
+        },
+        "h1": {
+          "obs": 4.0297933439298665,
+          "mc_mean": 4.298828856557353,
+          "mc_std": 0.09866949098042953,
+          "mc_q05": 4.116393825653876,
+          "mc_q95": 4.433930065946294,
+          "z_score": -2.7266332272946285,
+          "p_two_sided": 0.028682868286828683
+        },
+        "h2": {
+          "obs": 5.949293242973566,
+          "mc_mean": 6.199592368789913,
+          "mc_std": 0.09876318124918708,
+          "mc_q05": 6.019060684834029,
+          "mc_q95": 6.333241498888144,
+          "z_score": -2.5343364060420828,
+          "p_two_sided": 0.041004100410041
+        },
+        "distinct": {
+          "obs": 20.0,
+          "mc_mean": 22.81931193119312,
+          "mc_std": 1.083495492771865,
+          "mc_q05": 21.0,
+          "mc_q95": 24.0,
+          "z_score": -2.6020522927885765,
+          "p_two_sided": 0.0631063106310631
+        },
+        "chi2_unif": {
+          "obs": 57.827586206896555,
+          "mc_mean": 32.19833086756952,
+          "mc_std": 11.517406054997492,
+          "mc_q05": 17.0,
+          "mc_q95": 53.96551724137931,
+          "z_score": 2.2252628080440306,
+          "p_two_sided": 0.06708670867086709
+        },
+        "orient_cos_lag1": {
+          "obs": -0.16760713444619874,
+          "mc_mean": -0.00011398096908285951,
+          "mc_std": 0.0781935611656429,
+          "mc_q05": -0.1281490148857129,
+          "mc_q95": 0.12873334664959854,
+          "z_score": -2.1420325533237117,
+          "p_two_sided": 0.031343134313431345
+        },
+        "by_period": {
+          "2": {
+            "n_trials": 9090,
+            "ic_mean": 0.05345575990371022,
+            "ic_std": 0.00656352668996746,
+            "ic_p_two_sided": 0.41034103410341033,
+            "h1_mean": 4.16329832509664,
+            "h1_p_two_sided": 0.222002200220022,
+            "distinct_mean": 21.591309130913093
+          },
+          "3": {
+            "n_trials": 9090,
+            "ic_mean": 0.04965330801992255,
+            "ic_std": 0.0057588894744579145,
+            "ic_p_two_sided": 0.15401540154015403,
+            "h1_mean": 4.2348145487434445,
+            "h1_p_two_sided": 0.05500550055005501,
+            "distinct_mean": 22.307260726072606
+          },
+          "4": {
+            "n_trials": 9090,
+            "ic_mean": 0.04751175465047173,
+            "ic_std": 0.005127948222570639,
+            "ic_p_two_sided": 0.06402640264026403,
+            "h1_mean": 4.2734638381171575,
+            "h1_p_two_sided": 0.014961496149614962,
+            "distinct_mean": 22.641144114411443
+          },
+          "5": {
+            "n_trials": 9090,
+            "ic_mean": 0.046386178313099956,
+            "ic_std": 0.0048213171538835226,
+            "ic_p_two_sided": 0.0374037403740374,
+            "h1_mean": 4.294417297995837,
+            "h1_p_two_sided": 0.00946094609460946,
+            "distinct_mean": 22.807590759075907
+          },
+          "6": {
+            "n_trials": 9090,
+            "ic_mean": 0.045676502961710226,
+            "ic_std": 0.004671446781149384,
+            "ic_p_two_sided": 0.0297029702970297,
+            "h1_mean": 4.308109326164095,
+            "h1_p_two_sided": 0.005280528052805281,
+            "distinct_mean": 22.93047304730473
+          },
+          "7": {
+            "n_trials": 9090,
+            "ic_mean": 0.04494700739787959,
+            "ic_std": 0.004367026161765371,
+            "ic_p_two_sided": 0.01782178217821782,
+            "h1_mean": 4.320425804294566,
+            "h1_p_two_sided": 0.00286028602860286,
+            "distinct_mean": 23.01870187018702
+          },
+          "8": {
+            "n_trials": 9090,
+            "ic_mean": 0.044518902571893115,
+            "ic_std": 0.004166509320830102,
+            "ic_p_two_sided": 0.007920792079207921,
+            "h1_mean": 4.327936632535096,
+            "h1_p_two_sided": 0.0017601760176017601,
+            "distinct_mean": 23.06985698569857
+          },
+          "9": {
+            "n_trials": 9090,
+            "ic_mean": 0.044141877432864914,
+            "ic_std": 0.0041093808304566845,
+            "ic_p_two_sided": 0.007260726072607261,
+            "h1_mean": 4.335310681861224,
+            "h1_p_two_sided": 0.0013201320132013201,
+            "distinct_mean": 23.122442244224423
+          },
+          "10": {
+            "n_trials": 9090,
+            "ic_mean": 0.043854454945628216,
+            "ic_std": 0.004074615592625547,
+            "ic_p_two_sided": 0.007920792079207921,
+            "h1_mean": 4.34039955039276,
+            "h1_p_two_sided": 0.0019801980198019802,
+            "distinct_mean": 23.163476347634763
+          },
+          "11": {
+            "n_trials": 9090,
+            "ic_mean": 0.043703362584320456,
+            "ic_std": 0.003946174965005789,
+            "ic_p_two_sided": 0.006820682068206821,
+            "h1_mean": 4.342812171999598,
+            "h1_p_two_sided": 0.0006600660066006601,
+            "distinct_mean": 23.17161716171617
+          },
+          "12": {
+            "n_trials": 9090,
+            "ic_mean": 0.04350633673364663,
+            "ic_std": 0.003906191575389899,
+            "ic_p_two_sided": 0.0044004400440044,
+            "h1_mean": 4.346129244930465,
+            "h1_p_two_sided": 0.00022002200220022002,
+            "distinct_mean": 23.18855885588559
+          }
+        }
+      },
+      "musical_pitch_contour": {
+        "ic": {
+          "obs": 0.05854049719326383,
+          "mc_mean": 0.06006846832397754,
+          "mc_std": 0.011283206627197484,
+          "mc_q05": 0.045442395081529,
+          "mc_q95": 0.08126169473402833,
+          "z_score": -0.13541993700891955,
+          "p_two_sided": 0.983
+        },
+        "h1": {
+          "obs": 4.0297933439298665,
+          "mc_mean": 4.050929154966736,
+          "mc_std": 0.1775655227055859,
+          "mc_q05": 3.72854968314766,
+          "mc_q95": 4.303929559462302,
+          "z_score": -0.11903105239587648,
+          "p_two_sided": 0.81238
+        },
+        "h2": {
+          "obs": 5.949293242973566,
+          "mc_mean": 5.726967482493329,
+          "mc_std": 0.16748904150264726,
+          "mc_q05": 5.428026714795536,
+          "mc_q95": 5.972549056927052,
+          "z_score": 1.3274048169696087,
+          "p_two_sided": 0.14118
+        },
+        "distinct": {
+          "obs": 20.0,
+          "mc_mean": 20.58251,
+          "mc_std": 1.931732926649023,
+          "mc_q05": 17.0,
+          "mc_q95": 23.0,
+          "z_score": -0.3015478961734525,
+          "p_two_sided": 0.88332
+        },
+        "chi2_unif": {
+          "obs": 57.827586206896555,
+          "mc_mean": 60.98131862068966,
+          "mc_std": 23.288538478535607,
+          "mc_q05": 30.793103448275865,
+          "mc_q95": 104.72413793103448,
+          "z_score": -0.13541993700892027,
+          "p_two_sided": 0.97732
+        },
+        "orient_cos_lag1": {
+          "obs": -0.16760713444619874,
+          "mc_mean": 0.6196196104462453,
+          "mc_std": 0.04125361143351645,
+          "mc_q05": 0.549232775764741,
+          "mc_q95": 0.6847775926193037,
+          "z_score": -19.08261404364861,
+          "p_two_sided": 0.0
+        }
+      },
+      "uniform_random_24": {
+        "ic": {
+          "obs": 0.05854049719326383,
+          "mc_mean": 0.04165276396685378,
+          "mc_std": 0.0032686156015305935,
+          "mc_q05": 0.03688853247794707,
+          "mc_q95": 0.047580860732424485,
+          "z_score": 5.166631774780136,
+          "p_two_sided": 0.00038
+        },
+        "h1": {
+          "obs": 4.0297933439298665,
+          "mc_mean": 4.3799831931722455,
+          "mc_std": 0.06147620916596173,
+          "mc_q05": 4.269968427940657,
+          "mc_q95": 4.4702663815638815,
+          "z_score": -5.696347481299689,
+          "p_two_sided": 0.0
+        },
+        "h2": {
+          "obs": 5.949293242973566,
+          "mc_mean": 6.283144497876431,
+          "mc_std": 0.05602874273899927,
+          "mc_q05": 6.18492885351415,
+          "mc_q95": 6.3709753651420575,
+          "z_score": -5.958571236517953,
+          "p_two_sided": 0.0
+        },
+        "distinct": {
+          "obs": 20.0,
+          "mc_mean": 23.40984,
+          "mc_std": 0.7244247196224048,
+          "mc_q05": 22.0,
+          "mc_q95": 24.0,
+          "z_score": -4.706962514721095,
+          "p_two_sided": 0.00226
+        },
+        "chi2_unif": {
+          "obs": 57.827586206896555,
+          "mc_mean": 22.97130482758621,
+          "mc_std": 6.7464226015591455,
+          "mc_q05": 13.137931034482758,
+          "mc_q95": 35.206896551724135,
+          "z_score": 5.166631774780135,
+          "p_two_sided": 0.00036
+        },
+        "orient_cos_lag1": {
+          "obs": -0.16760713444619874,
+          "mc_mean": 0.00013059169366995936,
+          "mc_std": 0.07653438932527978,
+          "mc_q05": -0.12532761154711655,
+          "mc_q95": 0.12673831321641468,
+          "z_score": -2.1916647877983904,
+          "p_two_sided": 0.02688
+        }
+      }
+    },
+    "claimed_solutions_falsification": {
+      "eric_sams_1970": {
+        "claimed_plaintext": "STARTS: LARKS! IT'S CHAOTIC, BUT A CLOAK OBSCURES MY NEW LETTERS, A, B BELOW: I OWN THE DARK MAKES E. E. SIGH WHEN YOU ARE TOO LONG GONE.",
+        "plaintext_letter_count": 100,
+        "cipher_symbol_count": 87,
+        "length_mismatch": 13,
+        "verdict": "FALSIFIED",
+        "reason": "Requires 100 letters from only 87 cipher symbols (+13 unencoded letters via ad-hoc phonetic shorthand insertions); violates 1-to-1 cipher correspondence."
+      },
+      "bijection_conflict_audit": {
+        "note": "Any claimed monoalphabetic English plaintext must respect Dorabella's 219 identical-symbol position pairs (20 distinct symbols, top frequencies 11, 8, 8, 7, 6).",
+        "dorabella_same_symbol_pairs": 219,
+        "example_claimed_87char_conflicts": 204,
+        "one_to_many_symbol_violations": 15,
+        "many_to_one_letter_violations": 16,
+        "verdict": "FALSIFIED (non-bijective / ad-hoc homophones)"
+      },
+      "javier_atance_musical_contour": {
+        "obs_orient_cos_lag1": -0.16760713444619874,
+        "musical_mc_mean": 0.6196196104462453,
+        "musical_mc_std": 0.04125361143351645,
+        "z_score": -19.08261404364861,
+        "p_two_sided": 0.0,
+        "verdict": "STRONGLY_DISFAVORED",
+        "reason": "Real stepwise melodies produce strong positive circular lag-1 orientation autocorrelation (mean cos \u0394\u03b8 = +0.620 \u00b1 0.041), whereas Dorabella shows near-zero/slightly negative autocorrelation (-0.168, z = -19.08, p = 0.00000)."
+      }
+    },
+    "sa_quadgram_audit": {
+      "calibrated_budget": {
+        "n_restarts": 16,
+        "n_steps": 15000,
+        "n_controls_per_group": 1000
+      },
+      "dorabella_calibrated_score": -406.7782897949219,
+      "dorabella_calibrated_text": "FPRUGAMUSWHENDEBEEAPPEDIWITHOMEMAIUSCUREERATNMEHEALONDISSIHOROALORDLYTOREALNOTUPTOAUDIU",
+      "dorabella_alt_transcription_score": -406.696533203125,
+      "english_controls": {
+        "mean": -356.79888916015625,
+        "std": 18.178987503051758,
+        "q05": -392.70166015625,
+        "q50": -354.8968200683594,
+        "q95": -331.3194885253906,
+        "min": -456.3984069824219,
+        "max": -317.2752380371094,
+        "p_english_le_dorabella": 0.019
+      },
+      "noise_controls": {
+        "mean": -476.7239990234375,
+        "std": 15.060890197753906,
+        "q05": -500.7890319824219,
+        "q50": -477.1645812988281,
+        "q95": -451.766357421875,
+        "p_noise_ge_dorabella": 0.0
+      },
+      "dorabella_shuffle_controls": {
+        "mean": -429.7286376953125,
+        "std": 8.592545509338379,
+        "q05": -443.2904357910156,
+        "q50": -430.04119873046875,
+        "q95": -415.0117492675781,
+        "p_shuffle_ge_dorabella": 0.003
+      },
+      "deep_search": {
+        "n_restarts": 256,
+        "n_steps": 50000,
+        "total_evaluations": 12800000,
+        "best_score": -403.8269958496094,
+        "best_decoded_text": "WPROUTCONGDAYSAMAATPPASIGILDECACTIONFORAARTLYCADATHEYSINNIDERETHERSHBLERATHYELOPLETOSIO",
+        "reversed_score": -401.0713195800781,
+        "reversed_decoded_text": "IATISOFLIFORUSEDOFBUTDOUSODONAHHATROUSENEMRFSDEEDICHIASMEMONFAGATELLSEEVETRENGHIMSPIDLY",
+        "transposition_sweep": [
+          {
+            "variant": "3line_vertical_29_31_27",
+            "score": -433.8448181152344,
+            "best_text": "BRIGEHIRSASPYOHSAIRLTAMPLANCIDWEHEEIFIETSSEDPUFFERHEEDSWAGEGGSDEPHTHSOFACTTOOODLAWLHOWH"
+          },
+          {
+            "variant": "3line_boustrophedon",
+            "score": -418.6285400390625,
+            "best_text": "USNEXTWELFHORDOGOOTSSODIFICHAAHILLIDRAMTOHOWRCTNOONEBLEITWOWNATMANDMYCANOTMRACESCATEDIE"
+          },
+          {
+            "variant": "columnar_k2",
+            "score": -416.5640563964844,
+            "best_text": "KSGNMAHEETRYBULETOFSETHEEDHIMASTLYPLEDLOUTYOROTOBEYWEREIIANNIMOESUNATLYMILLDSDUSTHURLOI"
+          },
+          {
+            "variant": "columnar_k3",
+            "score": -431.776611328125,
+            "best_text": "PLUMCKTEMIESWETUEASSONDBECLADRYLIDERDSAULLEBETCHIAANATARTSOTHEEERSBUTHOOCINDHATOFONBBLL"
+          },
+          {
+            "variant": "columnar_k4",
+            "score": -419.22222900390625,
+            "best_text": "KUPMEYGOACEMEMPIOVEONRYAGREETSTDISARTOINANOTISHEARNEDIAELTHAROLDADDDEBYTHSPENHOPOLLIMYD"
+          },
+          {
+            "variant": "columnar_k5",
+            "score": -426.1686706542969,
+            "best_text": "KINGPREHELDHTTOFMRPLEEEMLYTEOHOATOOSTSFEANISINFRIDEMISHAIRORTMEANDWISSQUEPULSEFIROOMDPA"
+          },
+          {
+            "variant": "columnar_k6",
+            "score": -420.43768310546875,
+            "best_text": "QDCSYOFSONTMORMURMUNDRASIELSUNTIOUASTCLISPLARRYJOHNODENLACEWHOMEROOCHEEESSOONDITHMETTAR"
+          },
+          {
+            "variant": "columnar_k7",
+            "score": -436.7471923828125,
+            "best_text": "BLEEASTTSFAIRYSPROWIFHAULHUMEHELDACUEYLLCEMOUODARTIVETHTEERUFFATDYIHECHANDTORYCLUESTIAL"
+          },
+          {
+            "variant": "columnar_k8",
+            "score": -428.2815246582031,
+            "best_text": "FLABIAALEASMBACCRICRIERUISTIDUNDITAMULSEEDOTWOMEPOORGENINAHTHNESSCHANARACIETTTYCHAULDRM"
+          },
+          {
+            "variant": "columnar_k9",
+            "score": -430.2825927734375,
+            "best_text": "GULDFORCEANDNATEWALLIENOIDWICTTHEEEERYHYBYYOELDCARLERLICAMSTOPURLAISTTERTSHAANWESWHYLIS"
+          },
+          {
+            "variant": "columnar_k10",
+            "score": -421.08697509765625,
+            "best_text": "CULOODHERLOOMHEEHEHAINNANONTISSRIDNTWOFTASEDINGSYMYHASMORBOYIETTOUTUSDRYNEHOUPTFLMONERL"
+          },
+          {
+            "variant": "columnar_k11",
+            "score": -437.33843994140625,
+            "best_text": "FIRNEDRUSENTMDATCRYDINKSTINGHHUUPBUTILLLOIHCOCCOMILIALITTOMILOORDSICEAANYSMORLETHIOUNCL"
+          },
+          {
+            "variant": "columnar_k12",
+            "score": -422.8826599121094,
+            "best_text": "JUMPEREDODASHTHAREIRCHCSSBYETCULETEUTTHEFRDRIFHEHADSSOFINCONOHUNGIMEAFAITYDSEYTHEANYTRS"
+          }
+        ],
+        "best_transposition": {
+          "variant": "columnar_k2",
+          "score": -416.5640563964844,
+          "best_text": "KSGNMAHEETRYBULETOFSETHEEDHIMASTLYPLEDLOUTYOROTOBEYWEREIIANNIMOESUNATLYMILLDSDUSTHURLOI"
+        }
+      }
+    },
+    "verdict": {
+      "monoalphabetic_english_ruled_out": true,
+      "p_monoalphabetic_english": 0.019,
+      "p_frequency_matched_shuffle": 0.003,
+      "p_uniform_noise_sa": 0.0,
+      "p_musical_stepwise_contour": 0.0,
+      "summary": "Clean monoalphabetic English substitution (and standard columnar/3-line transpositions) is statistically disfavored/falsified: Dorabella's calibrated SA quadgram score (-406.78; deep 12.8M-eval search = -403.83) falls significantly below 1,000 held-out 87-char English monoalphabetic ciphertexts (-356.80 \u00b1 18.18, p = 0.0190), yet scores significantly ABOVE frequency-matched random shuffles of its own symbols (-429.73 \u00b1 8.59, p = 0.0030), indicating real non-random sequential structure (e.g., repeated bigrams/motifs). Its unigram IC (0.0585) is significantly higher than uniform 24-symbol noise (p = 0.0004) and consistent with English unigrams (p = 0.3233), while stepwise musical pitch-contour encoding is strongly ruled out by near-zero/negative orientation lag-1 autocorrelation (cos \u0394\u03b8 = -0.1676 vs musical +0.6196, p = 0.00000). Verdict: UNSOLVED \u2014 exhibits genuine non-uniform & sequential structure, ruling out uniform noise and stepwise melody, yet falls significantly below clean monoalphabetic English (consistent with noisy/abbreviated English, foreign-language text, or a more complex cipher)."
+    }
+  },
+  "part_b_beale": {
+    "metadata": {
+      "cipher": "The Beale Ciphers (1885 Ward Pamphlet)",
+      "lengths": {
+        "B1": 520,
+        "B2": 763,
+        "B3": 618
+      }
+    },
+    "b2_positive_control": {
+      "n_numbers": 763,
+      "ward_doi_word_count": 1310,
+      "coverage": 1.0,
+      "authentic_1885_ward_match_count": 758,
+      "authentic_1885_ward_accuracy": 0.9934469200524246,
+      "corrected_typos_match_count": 763,
+      "corrected_typos_accuracy": 1.0,
+      "raw_unadjusted_doi_accuracy": 0.8191349934469201,
+      "decoded_prefix_120": "ihavedepositedinthecountyofbedfordaboutfourmilesfrombufordsinanexcavationorvaultsixfeetbelowthesurfaceofthegroundthefoll",
+      "decoded_suffix_120": "solidstoneandarecovereduithotherspapernumberonedescribesthcexactlocalityofthevarltsothatnodifficultywillbehadinfindingit",
+      "decoded_metrics": {
+        "n_valid": 763,
+        "ic": 0.06782179750466971,
+        "h1_bits": 4.111287262418158,
+        "chi2_english": 67.2514336524726,
+        "mean_quadgram": -4.22628927230835
+      },
+      "documented_ward_typos_note": "Authentic 1885 Ward pamphlet B2 contains 5 known transcription/typesetting errors (e.g., 84->85 'consistcd', 53->54 'rhousand', 440->40, 84->85 'thc', 96->95 'varlt')."
+    },
+    "b1_gillogly_alphabetic_run_1m": {
+      "b1_doi_coverage": 0.9788461538461538,
+      "b1_valid_letters": 509,
+      "b1_out_of_range_count": 11,
+      "window_length": 20,
+      "best_window_str": "abcdefghiijklmmnohpp",
+      "best_window_valid_pos": 181,
+      "obs_lnds": 19,
+      "obs_window_descents": 1,
+      "obs_min_descents": 1,
+      "obs_max_monotonic_run": 17,
+      "obs_max_monotonic_str": "abcdefghiijklmmno",
+      "n_mc_permutations": 1000000,
+      "runtime_seconds": 59.51259899139404,
+      "hits_lnds_ge_obs": 0,
+      "hits_desc_le_obs": 1,
+      "hits_mono_ge_obs": 0,
+      "hits_both_lnds_and_desc": 0,
+      "p_lnds_exact_or_upper": 9.99999000001e-07,
+      "p_desc_exact_or_upper": 1e-06,
+      "p_mono_exact_or_upper": 9.99999000001e-07,
+      "p_both_exact_or_upper": 9.99999000001e-07,
+      "lnds_histogram": {
+        "9": 13,
+        "10": 30331,
+        "11": 400611,
+        "12": 420725,
+        "13": 124623,
+        "14": 21028,
+        "15": 2441,
+        "16": 213,
+        "17": 14,
+        "18": 1
+      },
+      "desc_histogram": {
+        "1": 1,
+        "2": 99,
+        "3": 5102,
+        "4": 101916,
+        "5": 542696,
+        "6": 343939,
+        "7": 6246,
+        "8": 1
+      }
+    },
+    "statistical_fingerprints": {
+      "B1": {
+        "name": "B1",
+        "n": 520,
+        "unique_count": 298,
+        "unique_ratio": 0.573076923076923,
+        "repeat_rate": 0.42692307692307696,
+        "number_ic": 0.003090262338817252,
+        "number_entropy_bits": 7.946491066389424,
+        "min": 1,
+        "q25": 55.75,
+        "median": 123.0,
+        "mean": 273.425,
+        "q75": 346.0,
+        "q95": 960.05,
+        "max": 2906,
+        "max_repeat_count": 8,
+        "repeat_gaps_count": 222,
+        "repeat_gap_mean": 127.47747747747748,
+        "repeat_gap_median": 97.0,
+        "first_digit_counts_1_to_9": [
+          142,
+          88,
+          59,
+          50,
+          23,
+          44,
+          24,
+          57,
+          33
+        ],
+        "benford_chi2": 52.050821345109924,
+        "benford_p": 1.6454983121151022e-08,
+        "last_digit_counts_0_to_9": [
+          68,
+          72,
+          46,
+          39,
+          67,
+          36,
+          71,
+          29,
+          55,
+          37
+        ],
+        "last_digit_chi2": 47.42307692307692,
+        "last_digit_p": 3.2729760388332033e-07
+      },
+      "B2": {
+        "name": "B2",
+        "n": 763,
+        "unique_count": 180,
+        "unique_ratio": 0.23591087811271297,
+        "repeat_rate": 0.7640891218872871,
+        "number_ic": 0.008173290265322338,
+        "number_entropy_bits": 7.051631182899419,
+        "min": 1,
+        "q25": 37.0,
+        "median": 85.0,
+        "mean": 161.38663171690695,
+        "q75": 198.5,
+        "q95": 606.5999999999999,
+        "max": 1005,
+        "max_repeat_count": 18,
+        "repeat_gaps_count": 583,
+        "repeat_gap_mean": 109.01886792452831,
+        "repeat_gap_median": 72.0,
+        "first_digit_counts_1_to_9": [
+          219,
+          111,
+          106,
+          84,
+          73,
+          49,
+          39,
+          64,
+          18
+        ],
+        "benford_chi2": 34.61824199373136,
+        "benford_p": 3.1376540451661945e-05,
+        "last_digit_counts_0_to_9": [
+          130,
+          76,
+          70,
+          76,
+          56,
+          80,
+          75,
+          99,
+          72,
+          29
+        ],
+        "last_digit_chi2": 80.23722149410223,
+        "last_digit_p": 1.4499364261822785e-13
+      },
+      "B3": {
+        "name": "B3",
+        "n": 618,
+        "unique_count": 263,
+        "unique_ratio": 0.4255663430420712,
+        "repeat_rate": 0.5744336569579288,
+        "number_ic": 0.004668166774191856,
+        "number_entropy_bits": 7.669365425025075,
+        "min": 1,
+        "q25": 48.0,
+        "median": 94.5,
+        "mean": 154.31715210355986,
+        "q75": 204.5,
+        "q95": 460.15,
+        "max": 975,
+        "max_repeat_count": 13,
+        "repeat_gaps_count": 355,
+        "repeat_gap_mean": 122.01408450704226,
+        "repeat_gap_median": 88.0,
+        "first_digit_counts_1_to_9": [
+          172,
+          109,
+          76,
+          47,
+          24,
+          43,
+          38,
+          65,
+          44
+        ],
+        "benford_chi2": 60.755924165393665,
+        "benford_p": 3.312004798725074e-10,
+        "last_digit_counts_0_to_9": [
+          32,
+          69,
+          57,
+          49,
+          75,
+          55,
+          91,
+          60,
+          73,
+          57
+        ],
+        "last_digit_chi2": 38.051779935275086,
+        "last_digit_p": 1.7062421443863925e-05
+      },
+      "ks_2samp_number_distributions": {
+        "B1_vs_B2": {
+          "stat": 0.1723207984675874,
+          "p": 1.6845293055748705e-08
+        },
+        "B1_vs_B3": {
+          "stat": 0.17598954443614634,
+          "p": 4.010071555185943e-08
+        },
+        "B2_vs_B3": {
+          "stat": 0.12637052683369598,
+          "p": 3.218378440245911e-05
+        }
+      }
+    },
+    "corpus_book_cipher_sweep": {
+      "n_texts_swept": 61,
+      "B1": {
+        "n_texts_ge_80pct_cov": 61,
+        "top5_by_quadgram": [
+          {
+            "text": "shakespeare_hamlet",
+            "word_count": 32975,
+            "coverage": 1.0,
+            "ic": 0.08604564991848229,
+            "h1_bits": 3.8082836789408607,
+            "chi2_english": 342.0143004512009,
+            "mean_quadgram": -6.914143085479736,
+            "sample_prefix": "iossricierisaeaatbessioaaosibbiopbsattmotmpclsscifibytcibaha"
+          },
+          {
+            "text": "poe_works_vol2",
+            "word_count": 97012,
+            "coverage": 1.0,
+            "ic": 0.07323254779902179,
+            "h1_bits": 4.033540584840411,
+            "chi2_english": 265.06873856747444,
+            "mean_quadgram": -7.009307384490967,
+            "sample_prefix": "iarabitpibltecssaamvfraaaettbeiovrfpioghtafieofiiinohottaast"
+          },
+          {
+            "text": "bronte_jane_eyre",
+            "word_count": 189604,
+            "coverage": 1.0,
+            "ic": 0.09163331851193122,
+            "h1_bits": 3.816705820764554,
+            "chi2_english": 306.8141213040426,
+            "mean_quadgram": -7.010606288909912,
+            "sample_prefix": "msrpathicfpfuhttettsbwsfaafphipalcbdlsmnhetiesttahafamhfiaas"
+          },
+          {
+            "text": "emerson_essays_first_series",
+            "word_count": 74891,
+            "coverage": 1.0,
+            "ic": 0.07427745664739885,
+            "h1_bits": 4.021934197763283,
+            "chi2_english": 262.853476543088,
+            "mean_quadgram": -7.0292181968688965,
+            "sample_prefix": "oovwltihktscmiisawwiheisweccrccstohscmmffatfitatomhtgaimiwss"
+          },
+          {
+            "text": "shakespeare_julius_caesar",
+            "word_count": 21480,
+            "coverage": 1.0,
+            "ic": 0.09539795464650956,
+            "h1_bits": 3.7622408100203413,
+            "chi2_english": 377.06743925646316,
+            "mean_quadgram": -7.076813220977783,
+            "sample_prefix": "tciaisiissioistatsbrrbsficospsaosdrstrwcyohtnatpibttitibpits"
+          }
+        ],
+        "mean_quadgram_across_corpus": -7.606411386708745,
+        "std_quadgram_across_corpus": 0.40214661424980014,
+        "mean_ic_across_corpus": 0.08317478851262752,
+        "mean_h1_across_corpus": 3.9474934958187373
+      },
+      "B2": {
+        "n_texts_ge_80pct_cov": 61,
+        "top5_by_quadgram": [
+          {
+            "text": "declaration_of_independence_ward_1885",
+            "word_count": 1310,
+            "coverage": 1.0,
+            "ic": 0.06782179750466971,
+            "h1_bits": 4.111287262418158,
+            "chi2_english": 67.2514336524726,
+            "mean_quadgram": -4.22628927230835,
+            "sample_prefix": "ihavedepositedinthecountyofbedfordaboutfourmilesfrombufordsi"
+          },
+          {
+            "text": "shakespeare_king_lear",
+            "word_count": 28686,
+            "coverage": 1.0,
+            "ic": 0.09872963127315508,
+            "h1_bits": 3.6987374405147424,
+            "chi2_english": 548.7573010677662,
+            "mean_quadgram": -6.736536502838135,
+            "sample_prefix": "stisrpisgpkpwraaesbiblahwlaatptcofacitgwhisdtawiwsgcsdabspca"
+          },
+          {
+            "text": "shakespeare_richard_iii",
+            "word_count": 31952,
+            "coverage": 1.0,
+            "ic": 0.098175801419318,
+            "h1_bits": 3.6231882115542953,
+            "chi2_english": 663.1333004493815,
+            "mean_quadgram": -6.905471324920654,
+            "sample_prefix": "alihtrsssiwsblpttslpsacairibbrsaamisioststiltibrtissicissisp"
+          },
+          {
+            "text": "shakespeare_romeo_and_juliet",
+            "word_count": 26862,
+            "coverage": 1.0,
+            "ic": 0.10737419290478599,
+            "h1_bits": 3.592545714622194,
+            "chi2_english": 833.9245773389086,
+            "mean_quadgram": -6.96932315826416,
+            "sample_prefix": "tssbacoasfsabssiscsiitcrtatmacshgovssaiaihssthbsassifftiscvs"
+          },
+          {
+            "text": "us_declaration_of_independence_pg",
+            "word_count": 1728,
+            "coverage": 1.0,
+            "ic": 0.08042228666370832,
+            "h1_bits": 3.908679990824145,
+            "chi2_english": 458.0753760028611,
+            "mean_quadgram": -7.000489711761475,
+            "sample_prefix": "twearcaiotoiwgecaitaofesoodtocoififflnaaccatutwmaaosobdosote"
+          }
+        ],
+        "mean_quadgram_across_corpus": -7.556456784733006,
+        "std_quadgram_across_corpus": 0.6393898962953906,
+        "mean_ic_across_corpus": 0.09217237828727567,
+        "mean_h1_across_corpus": 3.8293556000208735
+      },
+      "B3": {
+        "n_texts_ge_80pct_cov": 61,
+        "top5_by_quadgram": [
+          {
+            "text": "shakespeare_hamlet",
+            "word_count": 32975,
+            "coverage": 1.0,
+            "ic": 0.08962355693327669,
+            "h1_bits": 3.777703147494735,
+            "chi2_english": 443.4075731575741,
+            "mean_quadgram": -6.8518290519714355,
+            "sample_prefix": "tbcirrirsrtiacawattamsaaaassabitcciricttpecriifciscarpcttsih"
+          },
+          {
+            "text": "shakespeare_julius_caesar",
+            "word_count": 21480,
+            "coverage": 1.0,
+            "ic": 0.11378263127252128,
+            "h1_bits": 3.6060920704112913,
+            "chi2_english": 589.6184574668265,
+            "mean_quadgram": -6.891216278076172,
+            "sample_prefix": "wsattisiassistvwisbsivsasasrftsocsiiasiisspssobtapiiiitiwass"
+          },
+          {
+            "text": "shakespeare_king_lear",
+            "word_count": 28686,
+            "coverage": 1.0,
+            "ic": 0.0931220594483171,
+            "h1_bits": 3.823881914350143,
+            "chi2_english": 499.62532473552005,
+            "mean_quadgram": -6.928229808807373,
+            "sample_prefix": "ksstgiaotssogirspacyhiessssaskghatciricssiwsaaferpiiiiccktbc"
+          },
+          {
+            "text": "shakespeare_tempest",
+            "word_count": 23203,
+            "coverage": 1.0,
+            "ic": 0.0820705679952584,
+            "h1_bits": 3.9778717120206952,
+            "chi2_english": 297.74230310226466,
+            "mean_quadgram": -6.959455966949463,
+            "sample_prefix": "auscgevfsnpampamsitosoeatifaapsnifefqtittsanetooqcidetbiasat"
+          },
+          {
+            "text": "emerson_essays_first_series",
+            "word_count": 74891,
+            "coverage": 1.0,
+            "ic": 0.07980467131385291,
+            "h1_bits": 3.9531947466334163,
+            "chi2_english": 348.1256494165024,
+            "mean_quadgram": -6.990575790405273,
+            "sample_prefix": "achstloitseteywiotsattsosicisvthlpxacmosnptsaamacginlltoatcs"
+          }
+        ],
+        "mean_quadgram_across_corpus": -7.611604854708812,
+        "std_quadgram_across_corpus": 0.48618231349640856,
+        "mean_ic_across_corpus": 0.09178446500478553,
+        "mean_h1_across_corpus": 3.8619745332228983
+      },
+      "synthetic_book_cipher_baseline_n200": {
+        "repeat_rate_mean": 0.30044331879143515,
+        "repeat_rate_std": 0.016155238284811798,
+        "number_ic_mean": 0.001936496320666811,
+        "number_ic_std": 0.00035320024351951913
+      }
+    },
+    "verdict": {
+      "b2_positive_control_verified": true,
+      "b1_gillogly_hoax_signature_p": 9.99999000001e-07,
+      "b1_or_b3_solved_in_60_texts": false,
+      "summary": "Positive control B2 cleanly decrypts with the documented 1885 Ward-offset Declaration of Independence (99.34% exact match on authentic 1885 pamphlet, 100.00% with the 5 documented pamphlet typos noted; mean quadgram = -4.226 vs. corpus noise ~-7.606). Applying the exact B2 key to B1 reproduces Gillogly's extraordinary alphabetical run 'abcdefghiijklmmnohpp' (LNDS = 19/20, only 1 adjacent descents), which occurs in 0/1,000,000 random permutations (p = 1.00e-06, multiple-testing-corrected across all 490 sliding windows!). Sweeping 61 18th/19th-century public-domain English texts yields zero English-like decryptions for B1 or B3. Combined with the extreme B1/B2/B3 distribution divergence (B1 max=2906, B2 max=1005, B3 max=975; B1/B3 repeat rates 0.427/0.574 vs B2 0.764), the forensic evidence strongly supports the 1885 hoax hypothesis (B1 fabricated while glancing at the Declaration of Independence; B1 & B3 remain UNSOLVED / likely non-decipherable)."
+    }
+  }
+}

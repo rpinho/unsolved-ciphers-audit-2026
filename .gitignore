@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.venv/
+.pytest_cache/
+.DS_Store
+kryptos_k4/src/k4_sweep
+kryptos_k4/src/running_key_sweep
+kryptos_k4/data/corpus/pg*.txt
+voynich_manuscript/data/corpora/*.txt
+!voynich_manuscript/data/corpora/hebrew_abjad.txt
+dorabella_and_beale/data/corpus/

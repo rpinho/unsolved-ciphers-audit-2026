@@ -1,0 +1,417 @@
+{
+  "n_trials": 100000,
+  "seed": 20261215,
+  "k4_stats": {
+    "length": 97,
+    "unique_letters": 26,
+    "letter_counts": {
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "D": 3,
+      "E": 2,
+      "F": 4,
+      "G": 4,
+      "H": 2,
+      "I": 4,
+      "J": 3,
+      "K": 8,
+      "L": 4,
+      "M": 1,
+      "N": 3,
+      "O": 5,
+      "P": 3,
+      "Q": 4,
+      "R": 4,
+      "S": 6,
+      "T": 6,
+      "U": 6,
+      "V": 2,
+      "W": 5,
+      "X": 2,
+      "Y": 1,
+      "Z": 4
+    },
+    "ioc": 0.03608247422680412,
+    "chi2_uniform": 19.061855670103093,
+    "chi2_uniform_p": 0.7941450753565829,
+    "unigram_entropy_bits": 4.554780920074292,
+    "digram_entropy_bits": 6.376629167387823,
+    "repeated_digrams": 10,
+    "best_autocorr_lag": {
+      "lag": 7,
+      "pairs": 90,
+      "matches": 9,
+      "expected": 3.4615384615384617,
+      "p_upper": 0.007871680208387048
+    },
+    "autocorr_lags_1_48": [
+      {
+        "lag": 1,
+        "pairs": 96,
+        "matches": 6,
+        "expected": 3.6923076923076925,
+        "p_upper": 0.16511224434528501
+      },
+      {
+        "lag": 2,
+        "pairs": 95,
+        "matches": 4,
+        "expected": 3.6538461538461537,
+        "p_upper": 0.49887098371020244
+      },
+      {
+        "lag": 3,
+        "pairs": 94,
+        "matches": 4,
+        "expected": 3.6153846153846154,
+        "p_upper": 0.4906045133853745
+      },
+      {
+        "lag": 4,
+        "pairs": 93,
+        "matches": 5,
+        "expected": 3.576923076923077,
+        "p_upper": 0.2875293480915738
+      },
+      {
+        "lag": 5,
+        "pairs": 92,
+        "matches": 3,
+        "expected": 3.5384615384615383,
+        "p_upper": 0.6916929570726511
+      },
+      {
+        "lag": 6,
+        "pairs": 91,
+        "matches": 3,
+        "expected": 3.5,
+        "p_upper": 0.6845911860655496
+      },
+      {
+        "lag": 7,
+        "pairs": 90,
+        "matches": 9,
+        "expected": 3.4615384615384617,
+        "p_upper": 0.007871680208387048
+      },
+      {
+        "lag": 8,
+        "pairs": 89,
+        "matches": 2,
+        "expected": 3.423076923076923,
+        "p_upper": 0.8610054905672938
+      },
+      {
+        "lag": 9,
+        "pairs": 88,
+        "matches": 3,
+        "expected": 3.3846153846153846,
+        "p_upper": 0.66255449469964
+      },
+      {
+        "lag": 10,
+        "pairs": 87,
+        "matches": 5,
+        "expected": 3.3461538461538463,
+        "p_upper": 0.24345248859913135
+      },
+      {
+        "lag": 11,
+        "pairs": 86,
+        "matches": 4,
+        "expected": 3.3076923076923075,
+        "p_upper": 0.4226792924129724
+      },
+      {
+        "lag": 12,
+        "pairs": 85,
+        "matches": 4,
+        "expected": 3.269230769230769,
+        "p_upper": 0.41400971678662857
+      },
+      {
+        "lag": 13,
+        "pairs": 84,
+        "matches": 4,
+        "expected": 3.230769230769231,
+        "p_upper": 0.40531158255822125
+      },
+      {
+        "lag": 14,
+        "pairs": 83,
+        "matches": 2,
+        "expected": 3.1923076923076925,
+        "p_upper": 0.8333840456562608
+      },
+      {
+        "lag": 15,
+        "pairs": 82,
+        "matches": 2,
+        "expected": 3.1538461538461537,
+        "p_upper": 0.8283238574132287
+      },
+      {
+        "lag": 16,
+        "pairs": 81,
+        "matches": 4,
+        "expected": 3.1153846153846154,
+        "p_upper": 0.37908352447608956
+      },
+      {
+        "lag": 17,
+        "pairs": 80,
+        "matches": 2,
+        "expected": 3.076923076923077,
+        "p_upper": 0.8177858302682762
+      },
+      {
+        "lag": 18,
+        "pairs": 79,
+        "matches": 2,
+        "expected": 3.0384615384615383,
+        "p_upper": 0.8123020514458739
+      },
+      {
+        "lag": 19,
+        "pairs": 78,
+        "matches": 1,
+        "expected": 3.0,
+        "p_upper": 0.9530755128614686
+      },
+      {
+        "lag": 20,
+        "pairs": 77,
+        "matches": 4,
+        "expected": 2.9615384615384617,
+        "p_upper": 0.34395212387926594
+      },
+      {
+        "lag": 21,
+        "pairs": 76,
+        "matches": 3,
+        "expected": 2.923076923076923,
+        "p_upper": 0.5635196825142942
+      },
+      {
+        "lag": 22,
+        "pairs": 75,
+        "matches": 2,
+        "expected": 2.8846153846153846,
+        "p_upper": 0.7888653347976116
+      },
+      {
+        "lag": 23,
+        "pairs": 74,
+        "matches": 1,
+        "expected": 2.8461538461538463,
+        "p_upper": 0.9451049870473791
+      },
+      {
+        "lag": 24,
+        "pairs": 73,
+        "matches": 1,
+        "expected": 2.8076923076923075,
+        "p_upper": 0.9429091865292742
+      },
+      {
+        "lag": 25,
+        "pairs": 72,
+        "matches": 3,
+        "expected": 2.769230769230769,
+        "p_upper": 0.526809415082253
+      },
+      {
+        "lag": 26,
+        "pairs": 71,
+        "matches": 2,
+        "expected": 2.730769230769231,
+        "p_upper": 0.7628822124162417
+      },
+      {
+        "lag": 27,
+        "pairs": 70,
+        "matches": 1,
+        "expected": 2.6923076923076925,
+        "p_upper": 0.9357805991960656
+      },
+      {
+        "lag": 28,
+        "pairs": 69,
+        "matches": 4,
+        "expected": 2.6538461538461537,
+        "p_upper": 0.274225171346728
+      },
+      {
+        "lag": 29,
+        "pairs": 68,
+        "matches": 3,
+        "expected": 2.6153846153846154,
+        "p_upper": 0.4884431726470536
+      },
+      {
+        "lag": 30,
+        "pairs": 67,
+        "matches": 4,
+        "expected": 2.576923076923077,
+        "p_upper": 0.2571381354783023
+      },
+      {
+        "lag": 31,
+        "pairs": 66,
+        "matches": 4,
+        "expected": 2.5384615384615383,
+        "p_upper": 0.2486757608403851
+      },
+      {
+        "lag": 32,
+        "pairs": 65,
+        "matches": 3,
+        "expected": 2.5,
+        "p_upper": 0.4586965132177817
+      },
+      {
+        "lag": 33,
+        "pairs": 64,
+        "matches": 3,
+        "expected": 2.4615384615384617,
+        "p_upper": 0.448615517103667
+      },
+      {
+        "lag": 34,
+        "pairs": 63,
+        "matches": 3,
+        "expected": 2.423076923076923,
+        "p_upper": 0.43845891351869554
+      },
+      {
+        "lag": 35,
+        "pairs": 62,
+        "matches": 1,
+        "expected": 2.3846153846153846,
+        "p_upper": 0.9121113156241638
+      },
+      {
+        "lag": 36,
+        "pairs": 61,
+        "matches": 0,
+        "expected": 2.3461538461538463,
+        "p_upper": 1.0
+      },
+      {
+        "lag": 37,
+        "pairs": 60,
+        "matches": 1,
+        "expected": 2.3076923076923075,
+        "p_upper": 0.9049395989790956
+      },
+      {
+        "lag": 38,
+        "pairs": 59,
+        "matches": 5,
+        "expected": 2.269230769230769,
+        "p_upper": 0.07629518370949538
+      },
+      {
+        "lag": 39,
+        "pairs": 58,
+        "matches": 0,
+        "expected": 2.230769230769231,
+        "p_upper": 1.0
+      },
+      {
+        "lag": 40,
+        "pairs": 57,
+        "matches": 2,
+        "expected": 2.1923076923076925,
+        "p_upper": 0.6492695247765494
+      },
+      {
+        "lag": 41,
+        "pairs": 56,
+        "matches": 4,
+        "expected": 2.1538461538461537,
+        "p_upper": 0.16838348346178778
+      },
+      {
+        "lag": 42,
+        "pairs": 55,
+        "matches": 3,
+        "expected": 2.1153846153846154,
+        "p_upper": 0.35510486059713803
+      },
+      {
+        "lag": 43,
+        "pairs": 54,
+        "matches": 4,
+        "expected": 2.076923076923077,
+        "p_upper": 0.1535707068669339
+      },
+      {
+        "lag": 44,
+        "pairs": 53,
+        "matches": 3,
+        "expected": 2.0384615384615383,
+        "p_upper": 0.33390477948762304
+      },
+      {
+        "lag": 45,
+        "pairs": 52,
+        "matches": 3,
+        "expected": 2.0,
+        "p_upper": 0.323288886910707
+      },
+      {
+        "lag": 46,
+        "pairs": 51,
+        "matches": 2,
+        "expected": 1.9615384615384615,
+        "p_upper": 0.5886862013336065
+      },
+      {
+        "lag": 47,
+        "pairs": 50,
+        "matches": 0,
+        "expected": 1.9230769230769231,
+        "p_upper": 1.0
+      },
+      {
+        "lag": 48,
+        "pairs": 49,
+        "matches": 2,
+        "expected": 1.8846153846153846,
+        "p_upper": 0.5668302849581548
+      }
+    ]
+  },
+  "reference_iocs": {
+    "K1": 0.03789042498719918,
+    "K2": 0.04546659597030753,
+    "K3": 0.06615138592750533,
+    "K4": 0.03608247422680412,
+    "uniform_random_expected": 0.038461538461538464,
+    "english_typical": 0.0667
+  },
+  "monte_carlo_uniform": {
+    "ioc_mean": 0.038466140463917525,
+    "ioc_std": 0.002814107144953503,
+    "k4_ioc_percentile": 21.611,
+    "k4_ioc_p_two_sided": 0.43222,
+    "chi2_mean": 25.01148659793814,
+    "chi2_std": 7.024011433803942,
+    "k4_chi2_percentile": 21.387,
+    "h1_mean": 4.500924871272167,
+    "h1_std": 0.05731472344270244,
+    "k4_h1_percentile": 82.423,
+    "h2_mean": 6.448305037378294,
+    "h2_std": 0.051862687057006536,
+    "k4_h2_percentile": 8.308
+  },
+  "fixed_point_stats": {
+    "crib_positions": 24,
+    "observed_fixed_points": 2,
+    "expected_uniform": 0.9230769230769231,
+    "p_zero_fixed_points": 0.39012147434412275,
+    "p_ge_observed": 0.23536191028551928
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "self_test_passed": true,
+  "elapsed_seconds": 0.391976,
+  "num_texts": 15,
+  "total_letters": 19626574,
+  "total_windows": 19625134,
+  "total_checks": 117750804,
+  "total_exact_24_hits": 0,
+  "global_best_partial": {
+    "matches_out_of_24": 9,
+    "book": "pg100_shakespeare.txt",
+    "family": "KRY_VIG",
+    "offset": 502489,
+    "snippet": "MYTONGUETOSUCHAPACELOOKSIRMYWOUNDSIGOTTH"
+  },
+  "match_histogram_0_to_24": [49331563, 43753975, 18556011, 4998668, 957238, 137004, 14897, 1353, 85, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "books": [
+    {"name": "kryptos_k1_k2_k3_self.txt", "letters": 1536, "windows": 1440, "checks": 8640, "exact_24_hits": 0, "best_matches": 6, "best_family": "STD_BEAU"},
+    {"name": "pg10.txt", "letters": 3241173, "windows": 3241077, "checks": 19446462, "exact_24_hits": 0, "best_matches": 8, "best_family": "KRY_BEAU"},
+    {"name": "pg100_shakespeare.txt", "letters": 4072366, "windows": 4072270, "checks": 24433620, "exact_24_hits": 0, "best_matches": 9, "best_family": "KRY_VIG"},
+    {"name": "pg1184_monte_cristo.txt", "letters": 2034826, "windows": 2034730, "checks": 12208380, "exact_24_hits": 0, "best_matches": 9, "best_family": "STD_VIG"},
+    {"name": "pg1232_the_prince.txt", "letters": 239558, "windows": 239462, "checks": 1436772, "exact_24_hits": 0, "best_matches": 9, "best_family": "KRY_VIG"},
+    {"name": "pg135_les_miserables.txt", "letters": 2532653, "windows": 2532557, "checks": 15195342, "exact_24_hits": 0, "best_matches": 8, "best_family": "KRY_VIG"},
+    {"name": "pg14400.txt", "letters": 400728, "windows": 400632, "checks": 2403792, "exact_24_hits": 0, "best_matches": 7, "best_family": "KRY_VIG"},
+    {"name": "pg17325.txt", "letters": 427219, "windows": 427123, "checks": 2562738, "exact_24_hits": 0, "best_matches": 8, "best_family": "KRY_BEAU"},
+    {"name": "pg2147.txt", "letters": 425211, "windows": 425115, "checks": 2550690, "exact_24_hits": 0, "best_matches": 8, "best_family": "KRY_VIG"},
+    {"name": "pg2600.txt", "letters": 2521532, "windows": 2521436, "checks": 15128616, "exact_24_hits": 0, "best_matches": 9, "best_family": "KRY_VIG"},
+    {"name": "pg4300_ulysses.txt", "letters": 1197236, "windows": 1197140, "checks": 7182840, "exact_24_hits": 0, "best_matches": 8, "best_family": "KRY_BEAU"},
+    {"name": "pg44608.txt", "letters": 1735641, "windows": 1735545, "checks": 10413270, "exact_24_hits": 0, "best_matches": 8, "best_family": "KRY_BEAU"},
+    {"name": "pg48382_thebes_carter.txt", "letters": 188673, "windows": 188577, "checks": 1131462, "exact_24_hits": 0, "best_matches": 8, "best_family": "KRY_VIG"},
+    {"name": "pg59783_tutankhamen.txt", "letters": 117560, "windows": 117464, "checks": 704784, "exact_24_hits": 0, "best_matches": 9, "best_family": "KRY_BEAU"},
+    {"name": "pg7993_oliver_goldsmith.txt", "letters": 490662, "windows": 490566, "checks": 2943396, "exact_24_hits": 0, "best_matches": 8, "best_family": "KRY_VIG"}
+  ]
+}

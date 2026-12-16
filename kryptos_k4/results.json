@@ -1,0 +1,6167 @@
+{
+  "audit_summary": {
+    "k4_length": 97,
+    "crib_positions": 24,
+    "positive_controls_verified": true,
+    "grand_total_checks": 1412869828,
+    "breakdown_checks": {
+      "direct_periodic_and_tableau": 336,
+      "hill_and_affine_hill_algebraic": 36,
+      "autokey_ct_and_pt": 876,
+      "columnar_w2_to_10_x_periodic_p1_to_26": 1259828544,
+      "columnar_w2_to_10_x_periodic_p1_to_22_zero_survivors": 1066008768,
+      "k3_rotational_grids_x_periodic": 1141920,
+      "gromark_and_linear_recurrences": 34047312,
+      "running_key_book_cipher_windows": 117750804,
+      "monte_carlo_statistical_controls": 100000
+    },
+    "columnar_p1_22_total_survivors": 0,
+    "k4_solved": false
+  },
+  "positive_controls": {
+    "k1_len": 63,
+    "k1_exact_match": true,
+    "k1_pt": "BETWEENSUBTLESHADINGANDTHEABSENCEOFLIGHTLIESTHENUANCEOFIQLUSION",
+    "k2_len": 369,
+    "k2_exact_match": true,
+    "k2_pt": "ITWASTOTALLYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGRUUNDTOANUNKNOWNLOCATIONXDOESLANGLEYKNOWABOUTTHISTHEYSHOULDITSBURIEDOUTTHERESOMEWHEREXWHOKNOWSTHEEXACTLOCATIONONLYWWTHISWASHISLASTMESSAGEXTHIRTYEIGHTDEGREESFIFTYSEVENMINUTESSIXPOINTFIVESECONDSNORTHSEVENTYSEVENDEGREESEIGHTMINUTESFORTYFOURSECONDSWESTIDBYROWS",
+    "k3_len": 336,
+    "k3_exact_match": true,
+    "k3_pt": "SLOWLYDESPARATLYSLOWLYTHEREMAINSOFPASSAGEDEBRISTHATENCUMBEREDTHELOWERPARTOFTHEDOORWAYWASREMOVEDWITHTREMBLINGHANDSIMADEATINYBREACHINTHEUPPERLEFTHANDCORNERANDTHENWIDENINGTHEHOLEALITTLEIINSERTEDTHECANDLEANDPEEREDINTHEHOTAIRESCAPINGFROMTHECHAMBERCAUSEDTHEFLAMETOFLICKERBUTPRESENTLYDETAILSOFTHEROOMWITHINEMERGEDFROMTHEMISTXCANYOUSEEANYTHINGQ",
+    "k4_len": 97,
+    "k4_crib_count": 24
+  },
+  "algebraic_proofs": {
+    "fixed_points": {
+      "total_crib_positions": 24,
+      "fixed_points": [
+        {
+          "index": 32,
+          "char": "S"
+        },
+        {
+          "index": 73,
+          "char": "K"
+        }
+      ],
+      "count": 2,
+      "expected_uniform": 0.9230769230769231,
+      "enigma_reflector_impossible": true
+    },
+    "direct_periodic": {
+      "max_period": 48,
+      "families": {
+        "STD_VIG": {
+          "impossible_periods": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "surviving_periods": [
+            27,
+            28,
+            29
+          ],
+          "num_impossible": 45,
+          "num_surviving": 3,
+          "by_period": {
+            "1": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 22,
+                "k1": "B",
+                "k2": "L"
+              },
+              "constrained_residues": 1,
+              "free_residues": 0
+            },
+            "2": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 24,
+                "k1": "L",
+                "k2": "C"
+              },
+              "constrained_residues": 2,
+              "free_residues": 0
+            },
+            "3": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 24,
+                "k1": "B",
+                "k2": "C"
+              },
+              "constrained_residues": 3,
+              "free_residues": 0
+            },
+            "4": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 28,
+                "k1": "C",
+                "k2": "Y"
+              },
+              "constrained_residues": 4,
+              "free_residues": 0
+            },
+            "5": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 25,
+                "pos2": 30,
+                "k1": "D",
+                "k2": "C"
+              },
+              "constrained_residues": 5,
+              "free_residues": 0
+            },
+            "6": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 66,
+                "k1": "C",
+                "k2": "K"
+              },
+              "constrained_residues": 6,
+              "free_residues": 0
+            },
+            "7": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 28,
+                "k1": "B",
+                "k2": "Y"
+              },
+              "constrained_residues": 7,
+              "free_residues": 0
+            },
+            "8": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 32,
+                "k1": "C",
+                "k2": "A"
+              },
+              "constrained_residues": 8,
+              "free_residues": 0
+            },
+            "9": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 0,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "Y",
+                "k2": "M"
+              },
+              "constrained_residues": 9,
+              "free_residues": 0
+            },
+            "10": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 0,
+                "pos1": 30,
+                "pos2": 70,
+                "k1": "C",
+                "k2": "O"
+              },
+              "constrained_residues": 10,
+              "free_residues": 0
+            },
+            "11": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 33,
+                "k1": "L",
+                "k2": "Z"
+              },
+              "constrained_residues": 11,
+              "free_residues": 0
+            },
+            "12": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "C",
+                "k2": "N"
+              },
+              "constrained_residues": 12,
+              "free_residues": 0
+            },
+            "13": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 0,
+                "pos1": 26,
+                "pos2": 65,
+                "k1": "C",
+                "k2": "Y"
+              },
+              "constrained_residues": 13,
+              "free_residues": 0
+            },
+            "14": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 28,
+                "pos2": 70,
+                "k1": "Y",
+                "k2": "O"
+              },
+              "constrained_residues": 13,
+              "free_residues": 1
+            },
+            "15": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "Z",
+                "k2": "M"
+              },
+              "constrained_residues": 15,
+              "free_residues": 0
+            },
+            "16": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "A",
+                "k2": "U"
+              },
+              "constrained_residues": 16,
+              "free_residues": 0
+            },
+            "17": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 4,
+                "pos1": 21,
+                "pos2": 72,
+                "k1": "B",
+                "k2": "N"
+              },
+              "constrained_residues": 17,
+              "free_residues": 0
+            },
+            "18": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 9,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "Y",
+                "k2": "M"
+              },
+              "constrained_residues": 17,
+              "free_residues": 1
+            },
+            "19": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 6,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "D",
+                "k2": "M"
+              },
+              "constrained_residues": 15,
+              "free_residues": 4
+            },
+            "20": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 3,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "Z",
+                "k2": "M"
+              },
+              "constrained_residues": 13,
+              "free_residues": 7
+            },
+            "21": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "B",
+                "k2": "M"
+              },
+              "constrained_residues": 13,
+              "free_residues": 8
+            },
+            "22": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 66,
+                "k1": "L",
+                "k2": "K"
+              },
+              "constrained_residues": 15,
+              "free_residues": 7
+            },
+            "23": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 23,
+                "pos2": 69,
+                "k1": "Z",
+                "k2": "K"
+              },
+              "constrained_residues": 17,
+              "free_residues": 6
+            },
+            "24": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "C",
+                "k2": "N"
+              },
+              "constrained_residues": 19,
+              "free_residues": 5
+            },
+            "25": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 71,
+                "k1": "B",
+                "k2": "R"
+              },
+              "constrained_residues": 21,
+              "free_residues": 4
+            },
+            "26": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 73,
+                "k1": "B",
+                "k2": "A"
+              },
+              "constrained_residues": 23,
+              "free_residues": 3
+            },
+            "27": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 3
+            },
+            "28": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 4
+            },
+            "29": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 5
+            },
+            "30": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "Z",
+                "k2": "M"
+              },
+              "constrained_residues": 23,
+              "free_residues": 7
+            },
+            "31": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 1,
+                "pos1": 32,
+                "pos2": 63,
+                "k1": "A",
+                "k2": "M"
+              },
+              "constrained_residues": 22,
+              "free_residues": 9
+            },
+            "32": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "A",
+                "k2": "U"
+              },
+              "constrained_residues": 21,
+              "free_residues": 11
+            },
+            "33": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 33,
+                "pos2": 66,
+                "k1": "Z",
+                "k2": "K"
+              },
+              "constrained_residues": 20,
+              "free_residues": 13
+            },
+            "34": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 29,
+                "pos1": 29,
+                "pos2": 63,
+                "k1": "G",
+                "k2": "M"
+              },
+              "constrained_residues": 19,
+              "free_residues": 15
+            },
+            "35": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 28,
+                "pos1": 28,
+                "pos2": 63,
+                "k1": "Y",
+                "k2": "M"
+              },
+              "constrained_residues": 18,
+              "free_residues": 17
+            },
+            "36": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 27,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "Y",
+                "k2": "M"
+              },
+              "constrained_residues": 17,
+              "free_residues": 19
+            },
+            "37": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 26,
+                "pos1": 26,
+                "pos2": 63,
+                "k1": "C",
+                "k2": "M"
+              },
+              "constrained_residues": 16,
+              "free_residues": 21
+            },
+            "38": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 25,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "D",
+                "k2": "M"
+              },
+              "constrained_residues": 15,
+              "free_residues": 23
+            },
+            "39": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 24,
+                "pos1": 24,
+                "pos2": 63,
+                "k1": "C",
+                "k2": "M"
+              },
+              "constrained_residues": 14,
+              "free_residues": 25
+            },
+            "40": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 23,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "Z",
+                "k2": "M"
+              },
+              "constrained_residues": 13,
+              "free_residues": 27
+            },
+            "41": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 22,
+                "pos1": 22,
+                "pos2": 63,
+                "k1": "L",
+                "k2": "M"
+              },
+              "constrained_residues": 13,
+              "free_residues": 28
+            },
+            "42": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "B",
+                "k2": "M"
+              },
+              "constrained_residues": 13,
+              "free_residues": 29
+            },
+            "43": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 64,
+                "k1": "B",
+                "k2": "U"
+              },
+              "constrained_residues": 14,
+              "free_residues": 29
+            },
+            "44": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 65,
+                "k1": "B",
+                "k2": "Y"
+              },
+              "constrained_residues": 15,
+              "free_residues": 29
+            },
+            "45": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 66,
+                "k1": "B",
+                "k2": "K"
+              },
+              "constrained_residues": 16,
+              "free_residues": 29
+            },
+            "46": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 67,
+                "k1": "B",
+                "k2": "L"
+              },
+              "constrained_residues": 17,
+              "free_residues": 29
+            },
+            "47": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 68,
+                "k1": "B",
+                "k2": "G"
+              },
+              "constrained_residues": 18,
+              "free_residues": 29
+            },
+            "48": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 69,
+                "k1": "B",
+                "k2": "K"
+              },
+              "constrained_residues": 19,
+              "free_residues": 29
+            }
+          }
+        },
+        "STD_BEAU": {
+          "impossible_periods": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "surviving_periods": [
+            27,
+            28,
+            29
+          ],
+          "num_impossible": 45,
+          "num_surviving": 3,
+          "by_period": {
+            "1": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 22,
+                "k1": "J",
+                "k2": "L"
+              },
+              "constrained_residues": 1,
+              "free_residues": 0
+            },
+            "2": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 24,
+                "k1": "L",
+                "k2": "O"
+              },
+              "constrained_residues": 2,
+              "free_residues": 0
+            },
+            "3": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 24,
+                "k1": "J",
+                "k2": "O"
+              },
+              "constrained_residues": 3,
+              "free_residues": 0
+            },
+            "4": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 28,
+                "k1": "O",
+                "k2": "K"
+              },
+              "constrained_residues": 4,
+              "free_residues": 0
+            },
+            "5": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 25,
+                "pos2": 30,
+                "k1": "D",
+                "k2": "K"
+              },
+              "constrained_residues": 5,
+              "free_residues": 0
+            },
+            "6": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 30,
+                "k1": "O",
+                "k2": "K"
+              },
+              "constrained_residues": 6,
+              "free_residues": 0
+            },
+            "7": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 28,
+                "k1": "J",
+                "k2": "K"
+              },
+              "constrained_residues": 7,
+              "free_residues": 0
+            },
+            "8": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 32,
+                "k1": "O",
+                "k2": "K"
+              },
+              "constrained_residues": 8,
+              "free_residues": 0
+            },
+            "9": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 0,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "G",
+                "k2": "O"
+              },
+              "constrained_residues": 9,
+              "free_residues": 0
+            },
+            "10": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 1,
+                "pos1": 21,
+                "pos2": 31,
+                "k1": "J",
+                "k2": "K"
+              },
+              "constrained_residues": 10,
+              "free_residues": 0
+            },
+            "11": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 66,
+                "k1": "L",
+                "k2": "G"
+              },
+              "constrained_residues": 11,
+              "free_residues": 0
+            },
+            "12": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "O",
+                "k2": "R"
+              },
+              "constrained_residues": 12,
+              "free_residues": 0
+            },
+            "13": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 26,
+                "pos2": 65,
+                "k1": "E",
+                "k2": "G"
+              },
+              "constrained_residues": 13,
+              "free_residues": 0
+            },
+            "14": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 1,
+                "pos1": 29,
+                "pos2": 71,
+                "k1": "U",
+                "k2": "T"
+              },
+              "constrained_residues": 13,
+              "free_residues": 1
+            },
+            "15": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "L",
+                "k2": "O"
+              },
+              "constrained_residues": 15,
+              "free_residues": 0
+            },
+            "16": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "K",
+                "k2": "C"
+              },
+              "constrained_residues": 16,
+              "free_residues": 0
+            },
+            "17": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 4,
+                "pos1": 21,
+                "pos2": 72,
+                "k1": "J",
+                "k2": "R"
+              },
+              "constrained_residues": 17,
+              "free_residues": 0
+            },
+            "18": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 9,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "G",
+                "k2": "O"
+              },
+              "constrained_residues": 17,
+              "free_residues": 1
+            },
+            "19": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 6,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "D",
+                "k2": "O"
+              },
+              "constrained_residues": 15,
+              "free_residues": 4
+            },
+            "20": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 3,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "J",
+                "k2": "O"
+              },
+              "constrained_residues": 13,
+              "free_residues": 7
+            },
+            "21": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "J",
+                "k2": "O"
+              },
+              "constrained_residues": 13,
+              "free_residues": 8
+            },
+            "22": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 66,
+                "k1": "L",
+                "k2": "G"
+              },
+              "constrained_residues": 15,
+              "free_residues": 7
+            },
+            "23": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 23,
+                "pos2": 69,
+                "k1": "J",
+                "k2": "O"
+              },
+              "constrained_residues": 17,
+              "free_residues": 6
+            },
+            "24": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "O",
+                "k2": "R"
+              },
+              "constrained_residues": 19,
+              "free_residues": 5
+            },
+            "25": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 71,
+                "k1": "J",
+                "k2": "T"
+              },
+              "constrained_residues": 21,
+              "free_residues": 4
+            },
+            "26": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 73,
+                "k1": "J",
+                "k2": "U"
+              },
+              "constrained_residues": 23,
+              "free_residues": 3
+            },
+            "27": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 3
+            },
+            "28": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 4
+            },
+            "29": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 5
+            },
+            "30": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "L",
+                "k2": "O"
+              },
+              "constrained_residues": 23,
+              "free_residues": 7
+            },
+            "31": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 1,
+                "pos1": 32,
+                "pos2": 63,
+                "k1": "K",
+                "k2": "O"
+              },
+              "constrained_residues": 22,
+              "free_residues": 9
+            },
+            "32": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "K",
+                "k2": "C"
+              },
+              "constrained_residues": 21,
+              "free_residues": 11
+            },
+            "33": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 33,
+                "pos2": 66,
+                "k1": "L",
+                "k2": "G"
+              },
+              "constrained_residues": 20,
+              "free_residues": 13
+            },
+            "34": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 29,
+                "pos1": 29,
+                "pos2": 63,
+                "k1": "U",
+                "k2": "O"
+              },
+              "constrained_residues": 19,
+              "free_residues": 15
+            },
+            "35": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 28,
+                "pos1": 28,
+                "pos2": 63,
+                "k1": "K",
+                "k2": "O"
+              },
+              "constrained_residues": 18,
+              "free_residues": 17
+            },
+            "36": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 27,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "G",
+                "k2": "O"
+              },
+              "constrained_residues": 17,
+              "free_residues": 19
+            },
+            "37": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 26,
+                "pos1": 26,
+                "pos2": 63,
+                "k1": "E",
+                "k2": "O"
+              },
+              "constrained_residues": 16,
+              "free_residues": 21
+            },
+            "38": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 25,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "D",
+                "k2": "O"
+              },
+              "constrained_residues": 15,
+              "free_residues": 23
+            },
+            "39": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 25,
+                "pos1": 25,
+                "pos2": 64,
+                "k1": "D",
+                "k2": "C"
+              },
+              "constrained_residues": 14,
+              "free_residues": 25
+            },
+            "40": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 23,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "J",
+                "k2": "O"
+              },
+              "constrained_residues": 13,
+              "free_residues": 27
+            },
+            "41": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 22,
+                "pos1": 22,
+                "pos2": 63,
+                "k1": "L",
+                "k2": "O"
+              },
+              "constrained_residues": 13,
+              "free_residues": 28
+            },
+            "42": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "J",
+                "k2": "O"
+              },
+              "constrained_residues": 13,
+              "free_residues": 29
+            },
+            "43": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 64,
+                "k1": "J",
+                "k2": "C"
+              },
+              "constrained_residues": 14,
+              "free_residues": 29
+            },
+            "44": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 65,
+                "k1": "J",
+                "k2": "G"
+              },
+              "constrained_residues": 15,
+              "free_residues": 29
+            },
+            "45": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 66,
+                "k1": "J",
+                "k2": "G"
+              },
+              "constrained_residues": 16,
+              "free_residues": 29
+            },
+            "46": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 67,
+                "k1": "J",
+                "k2": "B"
+              },
+              "constrained_residues": 17,
+              "free_residues": 29
+            },
+            "47": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 68,
+                "k1": "J",
+                "k2": "G"
+              },
+              "constrained_residues": 18,
+              "free_residues": 29
+            },
+            "48": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 69,
+                "k1": "J",
+                "k2": "O"
+              },
+              "constrained_residues": 19,
+              "free_residues": 29
+            }
+          }
+        },
+        "STD_VARBEAU": {
+          "impossible_periods": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "surviving_periods": [
+            27,
+            28,
+            29
+          ],
+          "num_impossible": 45,
+          "num_surviving": 3,
+          "by_period": {
+            "1": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 22,
+                "k1": "Z",
+                "k2": "P"
+              },
+              "constrained_residues": 1,
+              "free_residues": 0
+            },
+            "2": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 24,
+                "k1": "P",
+                "k2": "Y"
+              },
+              "constrained_residues": 2,
+              "free_residues": 0
+            },
+            "3": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 24,
+                "k1": "Z",
+                "k2": "Y"
+              },
+              "constrained_residues": 3,
+              "free_residues": 0
+            },
+            "4": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 28,
+                "k1": "Y",
+                "k2": "C"
+              },
+              "constrained_residues": 4,
+              "free_residues": 0
+            },
+            "5": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 25,
+                "pos2": 30,
+                "k1": "X",
+                "k2": "Y"
+              },
+              "constrained_residues": 5,
+              "free_residues": 0
+            },
+            "6": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 66,
+                "k1": "Y",
+                "k2": "Q"
+              },
+              "constrained_residues": 6,
+              "free_residues": 0
+            },
+            "7": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 28,
+                "k1": "Z",
+                "k2": "C"
+              },
+              "constrained_residues": 7,
+              "free_residues": 0
+            },
+            "8": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 32,
+                "k1": "Y",
+                "k2": "A"
+              },
+              "constrained_residues": 8,
+              "free_residues": 0
+            },
+            "9": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 0,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "C",
+                "k2": "O"
+              },
+              "constrained_residues": 9,
+              "free_residues": 0
+            },
+            "10": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 0,
+                "pos1": 30,
+                "pos2": 70,
+                "k1": "Y",
+                "k2": "M"
+              },
+              "constrained_residues": 10,
+              "free_residues": 0
+            },
+            "11": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 33,
+                "k1": "P",
+                "k2": "B"
+              },
+              "constrained_residues": 11,
+              "free_residues": 0
+            },
+            "12": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "Y",
+                "k2": "N"
+              },
+              "constrained_residues": 12,
+              "free_residues": 0
+            },
+            "13": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 0,
+                "pos1": 26,
+                "pos2": 65,
+                "k1": "Y",
+                "k2": "C"
+              },
+              "constrained_residues": 13,
+              "free_residues": 0
+            },
+            "14": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 28,
+                "pos2": 70,
+                "k1": "C",
+                "k2": "M"
+              },
+              "constrained_residues": 13,
+              "free_residues": 1
+            },
+            "15": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "B",
+                "k2": "O"
+              },
+              "constrained_residues": 15,
+              "free_residues": 0
+            },
+            "16": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "A",
+                "k2": "G"
+              },
+              "constrained_residues": 16,
+              "free_residues": 0
+            },
+            "17": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 4,
+                "pos1": 21,
+                "pos2": 72,
+                "k1": "Z",
+                "k2": "N"
+              },
+              "constrained_residues": 17,
+              "free_residues": 0
+            },
+            "18": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 9,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "C",
+                "k2": "O"
+              },
+              "constrained_residues": 17,
+              "free_residues": 1
+            },
+            "19": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 6,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "X",
+                "k2": "O"
+              },
+              "constrained_residues": 15,
+              "free_residues": 4
+            },
+            "20": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 3,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "B",
+                "k2": "O"
+              },
+              "constrained_residues": 13,
+              "free_residues": 7
+            },
+            "21": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "Z",
+                "k2": "O"
+              },
+              "constrained_residues": 13,
+              "free_residues": 8
+            },
+            "22": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 66,
+                "k1": "P",
+                "k2": "Q"
+              },
+              "constrained_residues": 15,
+              "free_residues": 7
+            },
+            "23": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 23,
+                "pos2": 69,
+                "k1": "B",
+                "k2": "Q"
+              },
+              "constrained_residues": 17,
+              "free_residues": 6
+            },
+            "24": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "Y",
+                "k2": "N"
+              },
+              "constrained_residues": 19,
+              "free_residues": 5
+            },
+            "25": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 71,
+                "k1": "Z",
+                "k2": "J"
+              },
+              "constrained_residues": 21,
+              "free_residues": 4
+            },
+            "26": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 73,
+                "k1": "Z",
+                "k2": "A"
+              },
+              "constrained_residues": 23,
+              "free_residues": 3
+            },
+            "27": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 3
+            },
+            "28": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 4
+            },
+            "29": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 5
+            },
+            "30": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "B",
+                "k2": "O"
+              },
+              "constrained_residues": 23,
+              "free_residues": 7
+            },
+            "31": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 1,
+                "pos1": 32,
+                "pos2": 63,
+                "k1": "A",
+                "k2": "O"
+              },
+              "constrained_residues": 22,
+              "free_residues": 9
+            },
+            "32": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "A",
+                "k2": "G"
+              },
+              "constrained_residues": 21,
+              "free_residues": 11
+            },
+            "33": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 33,
+                "pos2": 66,
+                "k1": "B",
+                "k2": "Q"
+              },
+              "constrained_residues": 20,
+              "free_residues": 13
+            },
+            "34": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 29,
+                "pos1": 29,
+                "pos2": 63,
+                "k1": "U",
+                "k2": "O"
+              },
+              "constrained_residues": 19,
+              "free_residues": 15
+            },
+            "35": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 28,
+                "pos1": 28,
+                "pos2": 63,
+                "k1": "C",
+                "k2": "O"
+              },
+              "constrained_residues": 18,
+              "free_residues": 17
+            },
+            "36": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 27,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "C",
+                "k2": "O"
+              },
+              "constrained_residues": 17,
+              "free_residues": 19
+            },
+            "37": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 26,
+                "pos1": 26,
+                "pos2": 63,
+                "k1": "Y",
+                "k2": "O"
+              },
+              "constrained_residues": 16,
+              "free_residues": 21
+            },
+            "38": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 25,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "X",
+                "k2": "O"
+              },
+              "constrained_residues": 15,
+              "free_residues": 23
+            },
+            "39": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 24,
+                "pos1": 24,
+                "pos2": 63,
+                "k1": "Y",
+                "k2": "O"
+              },
+              "constrained_residues": 14,
+              "free_residues": 25
+            },
+            "40": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 23,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "B",
+                "k2": "O"
+              },
+              "constrained_residues": 13,
+              "free_residues": 27
+            },
+            "41": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 22,
+                "pos1": 22,
+                "pos2": 63,
+                "k1": "P",
+                "k2": "O"
+              },
+              "constrained_residues": 13,
+              "free_residues": 28
+            },
+            "42": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "Z",
+                "k2": "O"
+              },
+              "constrained_residues": 13,
+              "free_residues": 29
+            },
+            "43": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 64,
+                "k1": "Z",
+                "k2": "G"
+              },
+              "constrained_residues": 14,
+              "free_residues": 29
+            },
+            "44": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 65,
+                "k1": "Z",
+                "k2": "C"
+              },
+              "constrained_residues": 15,
+              "free_residues": 29
+            },
+            "45": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 66,
+                "k1": "Z",
+                "k2": "Q"
+              },
+              "constrained_residues": 16,
+              "free_residues": 29
+            },
+            "46": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 67,
+                "k1": "Z",
+                "k2": "P"
+              },
+              "constrained_residues": 17,
+              "free_residues": 29
+            },
+            "47": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 68,
+                "k1": "Z",
+                "k2": "U"
+              },
+              "constrained_residues": 18,
+              "free_residues": 29
+            },
+            "48": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 69,
+                "k1": "Z",
+                "k2": "Q"
+              },
+              "constrained_residues": 19,
+              "free_residues": 29
+            }
+          }
+        },
+        "KRY_VIG": {
+          "impossible_periods": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "surviving_periods": [
+            27,
+            28,
+            29
+          ],
+          "num_impossible": 45,
+          "num_surviving": 3,
+          "by_period": {
+            "1": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 22,
+                "k1": "R",
+                "k2": "D"
+              },
+              "constrained_residues": 1,
+              "free_residues": 0
+            },
+            "2": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 24,
+                "k1": "D",
+                "k2": "M"
+              },
+              "constrained_residues": 2,
+              "free_residues": 0
+            },
+            "3": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 24,
+                "k1": "R",
+                "k2": "M"
+              },
+              "constrained_residues": 3,
+              "free_residues": 0
+            },
+            "4": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 28,
+                "k1": "M",
+                "k2": "W"
+              },
+              "constrained_residues": 4,
+              "free_residues": 0
+            },
+            "5": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 25,
+                "pos2": 30,
+                "k1": "R",
+                "k2": "Y"
+              },
+              "constrained_residues": 5,
+              "free_residues": 0
+            },
+            "6": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 30,
+                "k1": "M",
+                "k2": "Y"
+              },
+              "constrained_residues": 6,
+              "free_residues": 0
+            },
+            "7": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 28,
+                "k1": "R",
+                "k2": "W"
+              },
+              "constrained_residues": 7,
+              "free_residues": 0
+            },
+            "8": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 32,
+                "k1": "M",
+                "k2": "K"
+              },
+              "constrained_residues": 8,
+              "free_residues": 0
+            },
+            "9": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 0,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "Y",
+                "k2": "E"
+              },
+              "constrained_residues": 9,
+              "free_residues": 0
+            },
+            "10": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 0,
+                "pos1": 30,
+                "pos2": 70,
+                "k1": "Y",
+                "k2": "B"
+              },
+              "constrained_residues": 10,
+              "free_residues": 0
+            },
+            "11": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 33,
+                "k1": "D",
+                "k2": "Y"
+              },
+              "constrained_residues": 11,
+              "free_residues": 0
+            },
+            "12": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "M",
+                "k2": "Q"
+              },
+              "constrained_residues": 12,
+              "free_residues": 0
+            },
+            "13": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 26,
+                "pos2": 65,
+                "k1": "I",
+                "k2": "Y"
+              },
+              "constrained_residues": 13,
+              "free_residues": 0
+            },
+            "14": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 28,
+                "pos2": 70,
+                "k1": "W",
+                "k2": "B"
+              },
+              "constrained_residues": 13,
+              "free_residues": 1
+            },
+            "15": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "Y",
+                "k2": "E"
+              },
+              "constrained_residues": 15,
+              "free_residues": 0
+            },
+            "16": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "K",
+                "k2": "L"
+              },
+              "constrained_residues": 16,
+              "free_residues": 0
+            },
+            "17": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 4,
+                "pos1": 21,
+                "pos2": 72,
+                "k1": "R",
+                "k2": "Q"
+              },
+              "constrained_residues": 17,
+              "free_residues": 0
+            },
+            "18": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 9,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "Y",
+                "k2": "E"
+              },
+              "constrained_residues": 17,
+              "free_residues": 1
+            },
+            "19": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 6,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "R",
+                "k2": "E"
+              },
+              "constrained_residues": 15,
+              "free_residues": 4
+            },
+            "20": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 3,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "U",
+                "k2": "E"
+              },
+              "constrained_residues": 13,
+              "free_residues": 7
+            },
+            "21": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "R",
+                "k2": "E"
+              },
+              "constrained_residues": 13,
+              "free_residues": 8
+            },
+            "22": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 66,
+                "k1": "D",
+                "k2": "O"
+              },
+              "constrained_residues": 15,
+              "free_residues": 7
+            },
+            "23": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 23,
+                "pos2": 69,
+                "k1": "U",
+                "k2": "C"
+              },
+              "constrained_residues": 17,
+              "free_residues": 6
+            },
+            "24": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "M",
+                "k2": "Q"
+              },
+              "constrained_residues": 19,
+              "free_residues": 5
+            },
+            "25": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 71,
+                "k1": "R",
+                "k2": "A"
+              },
+              "constrained_residues": 21,
+              "free_residues": 4
+            },
+            "26": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 73,
+                "k1": "R",
+                "k2": "K"
+              },
+              "constrained_residues": 23,
+              "free_residues": 3
+            },
+            "27": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 3
+            },
+            "28": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 4
+            },
+            "29": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 5
+            },
+            "30": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "Y",
+                "k2": "E"
+              },
+              "constrained_residues": 23,
+              "free_residues": 7
+            },
+            "31": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 1,
+                "pos1": 32,
+                "pos2": 63,
+                "k1": "K",
+                "k2": "E"
+              },
+              "constrained_residues": 22,
+              "free_residues": 9
+            },
+            "32": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "K",
+                "k2": "L"
+              },
+              "constrained_residues": 21,
+              "free_residues": 11
+            },
+            "33": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 33,
+                "pos2": 66,
+                "k1": "Y",
+                "k2": "O"
+              },
+              "constrained_residues": 20,
+              "free_residues": 13
+            },
+            "34": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 29,
+                "pos1": 29,
+                "pos2": 63,
+                "k1": "O",
+                "k2": "E"
+              },
+              "constrained_residues": 19,
+              "free_residues": 15
+            },
+            "35": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 28,
+                "pos1": 28,
+                "pos2": 63,
+                "k1": "W",
+                "k2": "E"
+              },
+              "constrained_residues": 18,
+              "free_residues": 17
+            },
+            "36": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 27,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "Y",
+                "k2": "E"
+              },
+              "constrained_residues": 17,
+              "free_residues": 19
+            },
+            "37": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 26,
+                "pos1": 26,
+                "pos2": 63,
+                "k1": "I",
+                "k2": "E"
+              },
+              "constrained_residues": 16,
+              "free_residues": 21
+            },
+            "38": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 25,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "R",
+                "k2": "E"
+              },
+              "constrained_residues": 15,
+              "free_residues": 23
+            },
+            "39": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 24,
+                "pos1": 24,
+                "pos2": 63,
+                "k1": "M",
+                "k2": "E"
+              },
+              "constrained_residues": 14,
+              "free_residues": 25
+            },
+            "40": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 23,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "U",
+                "k2": "E"
+              },
+              "constrained_residues": 13,
+              "free_residues": 27
+            },
+            "41": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 22,
+                "pos1": 22,
+                "pos2": 63,
+                "k1": "D",
+                "k2": "E"
+              },
+              "constrained_residues": 13,
+              "free_residues": 28
+            },
+            "42": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "R",
+                "k2": "E"
+              },
+              "constrained_residues": 13,
+              "free_residues": 29
+            },
+            "43": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 64,
+                "k1": "R",
+                "k2": "L"
+              },
+              "constrained_residues": 14,
+              "free_residues": 29
+            },
+            "44": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 65,
+                "k1": "R",
+                "k2": "Y"
+              },
+              "constrained_residues": 15,
+              "free_residues": 29
+            },
+            "45": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 66,
+                "k1": "R",
+                "k2": "O"
+              },
+              "constrained_residues": 16,
+              "free_residues": 29
+            },
+            "46": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 67,
+                "k1": "R",
+                "k2": "I"
+              },
+              "constrained_residues": 17,
+              "free_residues": 29
+            },
+            "47": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 68,
+                "k1": "R",
+                "k2": "E"
+              },
+              "constrained_residues": 18,
+              "free_residues": 29
+            },
+            "48": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 69,
+                "k1": "R",
+                "k2": "C"
+              },
+              "constrained_residues": 19,
+              "free_residues": 29
+            }
+          }
+        },
+        "KRY_BEAU": {
+          "impossible_periods": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "surviving_periods": [
+            27,
+            28,
+            29
+          ],
+          "num_impossible": 45,
+          "num_surviving": 3,
+          "by_period": {
+            "1": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 22,
+                "k1": "W",
+                "k2": "X"
+              },
+              "constrained_residues": 1,
+              "free_residues": 0
+            },
+            "2": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 24,
+                "k1": "X",
+                "k2": "K"
+              },
+              "constrained_residues": 2,
+              "free_residues": 0
+            },
+            "3": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 24,
+                "k1": "W",
+                "k2": "K"
+              },
+              "constrained_residues": 3,
+              "free_residues": 0
+            },
+            "4": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 28,
+                "k1": "K",
+                "k2": "O"
+              },
+              "constrained_residues": 4,
+              "free_residues": 0
+            },
+            "5": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 25,
+                "pos2": 30,
+                "k1": "G",
+                "k2": "X"
+              },
+              "constrained_residues": 5,
+              "free_residues": 0
+            },
+            "6": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 30,
+                "k1": "K",
+                "k2": "X"
+              },
+              "constrained_residues": 6,
+              "free_residues": 0
+            },
+            "7": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 28,
+                "k1": "W",
+                "k2": "O"
+              },
+              "constrained_residues": 7,
+              "free_residues": 0
+            },
+            "8": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 32,
+                "k1": "K",
+                "k2": "F"
+              },
+              "constrained_residues": 8,
+              "free_residues": 0
+            },
+            "9": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 0,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "T",
+                "k2": "R"
+              },
+              "constrained_residues": 9,
+              "free_residues": 0
+            },
+            "10": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 0,
+                "pos1": 30,
+                "pos2": 70,
+                "k1": "X",
+                "k2": "J"
+              },
+              "constrained_residues": 10,
+              "free_residues": 0
+            },
+            "11": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 33,
+                "k1": "X",
+                "k2": "D"
+              },
+              "constrained_residues": 11,
+              "free_residues": 0
+            },
+            "12": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "K",
+                "k2": "F"
+              },
+              "constrained_residues": 12,
+              "free_residues": 0
+            },
+            "13": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 0,
+                "pos1": 26,
+                "pos2": 65,
+                "k1": "Z",
+                "k2": "T"
+              },
+              "constrained_residues": 13,
+              "free_residues": 0
+            },
+            "14": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 28,
+                "pos2": 70,
+                "k1": "O",
+                "k2": "J"
+              },
+              "constrained_residues": 13,
+              "free_residues": 1
+            },
+            "15": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "D",
+                "k2": "R"
+              },
+              "constrained_residues": 15,
+              "free_residues": 0
+            },
+            "16": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "F",
+                "k2": "G"
+              },
+              "constrained_residues": 16,
+              "free_residues": 0
+            },
+            "17": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 4,
+                "pos1": 21,
+                "pos2": 72,
+                "k1": "W",
+                "k2": "F"
+              },
+              "constrained_residues": 17,
+              "free_residues": 0
+            },
+            "18": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 9,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "T",
+                "k2": "R"
+              },
+              "constrained_residues": 17,
+              "free_residues": 1
+            },
+            "19": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 6,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "G",
+                "k2": "R"
+              },
+              "constrained_residues": 15,
+              "free_residues": 4
+            },
+            "20": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 3,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "A",
+                "k2": "R"
+              },
+              "constrained_residues": 13,
+              "free_residues": 7
+            },
+            "21": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "W",
+                "k2": "R"
+              },
+              "constrained_residues": 13,
+              "free_residues": 8
+            },
+            "22": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 66,
+                "k1": "X",
+                "k2": "G"
+              },
+              "constrained_residues": 15,
+              "free_residues": 7
+            },
+            "23": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 23,
+                "pos2": 69,
+                "k1": "A",
+                "k2": "R"
+              },
+              "constrained_residues": 17,
+              "free_residues": 6
+            },
+            "24": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "K",
+                "k2": "F"
+              },
+              "constrained_residues": 19,
+              "free_residues": 5
+            },
+            "25": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 71,
+                "k1": "W",
+                "k2": "L"
+              },
+              "constrained_residues": 21,
+              "free_residues": 4
+            },
+            "26": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 73,
+                "k1": "W",
+                "k2": "K"
+              },
+              "constrained_residues": 23,
+              "free_residues": 3
+            },
+            "27": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 3
+            },
+            "28": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 4
+            },
+            "29": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 5
+            },
+            "30": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "D",
+                "k2": "R"
+              },
+              "constrained_residues": 23,
+              "free_residues": 7
+            },
+            "31": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 1,
+                "pos1": 32,
+                "pos2": 63,
+                "k1": "F",
+                "k2": "R"
+              },
+              "constrained_residues": 22,
+              "free_residues": 9
+            },
+            "32": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "F",
+                "k2": "G"
+              },
+              "constrained_residues": 21,
+              "free_residues": 11
+            },
+            "33": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 33,
+                "pos2": 66,
+                "k1": "D",
+                "k2": "G"
+              },
+              "constrained_residues": 20,
+              "free_residues": 13
+            },
+            "34": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 29,
+                "pos1": 29,
+                "pos2": 63,
+                "k1": "A",
+                "k2": "R"
+              },
+              "constrained_residues": 19,
+              "free_residues": 15
+            },
+            "35": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 28,
+                "pos1": 28,
+                "pos2": 63,
+                "k1": "O",
+                "k2": "R"
+              },
+              "constrained_residues": 18,
+              "free_residues": 17
+            },
+            "36": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 27,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "T",
+                "k2": "R"
+              },
+              "constrained_residues": 17,
+              "free_residues": 19
+            },
+            "37": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 26,
+                "pos1": 26,
+                "pos2": 63,
+                "k1": "Z",
+                "k2": "R"
+              },
+              "constrained_residues": 16,
+              "free_residues": 21
+            },
+            "38": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 25,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "G",
+                "k2": "R"
+              },
+              "constrained_residues": 15,
+              "free_residues": 23
+            },
+            "39": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 24,
+                "pos1": 24,
+                "pos2": 63,
+                "k1": "K",
+                "k2": "R"
+              },
+              "constrained_residues": 14,
+              "free_residues": 25
+            },
+            "40": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 23,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "A",
+                "k2": "R"
+              },
+              "constrained_residues": 13,
+              "free_residues": 27
+            },
+            "41": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 22,
+                "pos1": 22,
+                "pos2": 63,
+                "k1": "X",
+                "k2": "R"
+              },
+              "constrained_residues": 13,
+              "free_residues": 28
+            },
+            "42": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "W",
+                "k2": "R"
+              },
+              "constrained_residues": 13,
+              "free_residues": 29
+            },
+            "43": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 64,
+                "k1": "W",
+                "k2": "G"
+              },
+              "constrained_residues": 14,
+              "free_residues": 29
+            },
+            "44": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 65,
+                "k1": "W",
+                "k2": "T"
+              },
+              "constrained_residues": 15,
+              "free_residues": 29
+            },
+            "45": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 66,
+                "k1": "W",
+                "k2": "G"
+              },
+              "constrained_residues": 16,
+              "free_residues": 29
+            },
+            "46": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 67,
+                "k1": "W",
+                "k2": "N"
+              },
+              "constrained_residues": 17,
+              "free_residues": 29
+            },
+            "47": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 22,
+                "pos1": 22,
+                "pos2": 69,
+                "k1": "X",
+                "k2": "R"
+              },
+              "constrained_residues": 18,
+              "free_residues": 29
+            },
+            "48": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 69,
+                "k1": "W",
+                "k2": "R"
+              },
+              "constrained_residues": 19,
+              "free_residues": 29
+            }
+          }
+        },
+        "KRY_VARBEAU": {
+          "impossible_periods": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "surviving_periods": [
+            27,
+            28,
+            29
+          ],
+          "num_impossible": 45,
+          "num_surviving": 3,
+          "by_period": {
+            "1": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 22,
+                "k1": "Z",
+                "k2": "J"
+              },
+              "constrained_residues": 1,
+              "free_residues": 0
+            },
+            "2": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 24,
+                "k1": "J",
+                "k2": "B"
+              },
+              "constrained_residues": 2,
+              "free_residues": 0
+            },
+            "3": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 24,
+                "k1": "Z",
+                "k2": "B"
+              },
+              "constrained_residues": 3,
+              "free_residues": 0
+            },
+            "4": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 28,
+                "k1": "B",
+                "k2": "P"
+              },
+              "constrained_residues": 4,
+              "free_residues": 0
+            },
+            "5": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 25,
+                "pos2": 30,
+                "k1": "Z",
+                "k2": "X"
+              },
+              "constrained_residues": 5,
+              "free_residues": 0
+            },
+            "6": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 30,
+                "k1": "B",
+                "k2": "X"
+              },
+              "constrained_residues": 6,
+              "free_residues": 0
+            },
+            "7": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 28,
+                "k1": "Z",
+                "k2": "P"
+              },
+              "constrained_residues": 7,
+              "free_residues": 0
+            },
+            "8": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 32,
+                "k1": "B",
+                "k2": "K"
+              },
+              "constrained_residues": 8,
+              "free_residues": 0
+            },
+            "9": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 0,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "X",
+                "k2": "I"
+              },
+              "constrained_residues": 9,
+              "free_residues": 0
+            },
+            "10": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 0,
+                "pos1": 30,
+                "pos2": 70,
+                "k1": "X",
+                "k2": "M"
+              },
+              "constrained_residues": 10,
+              "free_residues": 0
+            },
+            "11": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 33,
+                "k1": "J",
+                "k2": "X"
+              },
+              "constrained_residues": 11,
+              "free_residues": 0
+            },
+            "12": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "B",
+                "k2": "S"
+              },
+              "constrained_residues": 12,
+              "free_residues": 0
+            },
+            "13": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 26,
+                "pos2": 65,
+                "k1": "E",
+                "k2": "X"
+              },
+              "constrained_residues": 13,
+              "free_residues": 0
+            },
+            "14": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 28,
+                "pos2": 70,
+                "k1": "P",
+                "k2": "M"
+              },
+              "constrained_residues": 13,
+              "free_residues": 1
+            },
+            "15": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "X",
+                "k2": "I"
+              },
+              "constrained_residues": 15,
+              "free_residues": 0
+            },
+            "16": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "K",
+                "k2": "C"
+              },
+              "constrained_residues": 16,
+              "free_residues": 0
+            },
+            "17": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 4,
+                "pos1": 21,
+                "pos2": 72,
+                "k1": "Z",
+                "k2": "S"
+              },
+              "constrained_residues": 17,
+              "free_residues": 0
+            },
+            "18": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 9,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "X",
+                "k2": "I"
+              },
+              "constrained_residues": 17,
+              "free_residues": 1
+            },
+            "19": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 6,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "Z",
+                "k2": "I"
+              },
+              "constrained_residues": 15,
+              "free_residues": 4
+            },
+            "20": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 3,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "O",
+                "k2": "I"
+              },
+              "constrained_residues": 13,
+              "free_residues": 7
+            },
+            "21": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 0,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "Z",
+                "k2": "I"
+              },
+              "constrained_residues": 13,
+              "free_residues": 8
+            },
+            "22": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 0,
+                "pos1": 22,
+                "pos2": 66,
+                "k1": "J",
+                "k2": "U"
+              },
+              "constrained_residues": 15,
+              "free_residues": 7
+            },
+            "23": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 0,
+                "pos1": 23,
+                "pos2": 69,
+                "k1": "O",
+                "k2": "L"
+              },
+              "constrained_residues": 17,
+              "free_residues": 6
+            },
+            "24": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 0,
+                "pos1": 24,
+                "pos2": 72,
+                "k1": "B",
+                "k2": "S"
+              },
+              "constrained_residues": 19,
+              "free_residues": 5
+            },
+            "25": {
+              "survives": false,
+              "num_contradicting_residues": 3,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 71,
+                "k1": "Z",
+                "k2": "N"
+              },
+              "constrained_residues": 21,
+              "free_residues": 4
+            },
+            "26": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 73,
+                "k1": "Z",
+                "k2": "K"
+              },
+              "constrained_residues": 23,
+              "free_residues": 3
+            },
+            "27": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 3
+            },
+            "28": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 4
+            },
+            "29": {
+              "survives": true,
+              "num_contradicting_residues": 0,
+              "witness": null,
+              "constrained_residues": 24,
+              "free_residues": 5
+            },
+            "30": {
+              "survives": false,
+              "num_contradicting_residues": 1,
+              "witness": {
+                "residue": 3,
+                "pos1": 33,
+                "pos2": 63,
+                "k1": "X",
+                "k2": "I"
+              },
+              "constrained_residues": 23,
+              "free_residues": 7
+            },
+            "31": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 1,
+                "pos1": 32,
+                "pos2": 63,
+                "k1": "K",
+                "k2": "I"
+              },
+              "constrained_residues": 22,
+              "free_residues": 9
+            },
+            "32": {
+              "survives": false,
+              "num_contradicting_residues": 2,
+              "witness": {
+                "residue": 0,
+                "pos1": 32,
+                "pos2": 64,
+                "k1": "K",
+                "k2": "C"
+              },
+              "constrained_residues": 21,
+              "free_residues": 11
+            },
+            "33": {
+              "survives": false,
+              "num_contradicting_residues": 4,
+              "witness": {
+                "residue": 0,
+                "pos1": 33,
+                "pos2": 66,
+                "k1": "X",
+                "k2": "U"
+              },
+              "constrained_residues": 20,
+              "free_residues": 13
+            },
+            "34": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 29,
+                "pos1": 29,
+                "pos2": 63,
+                "k1": "U",
+                "k2": "I"
+              },
+              "constrained_residues": 19,
+              "free_residues": 15
+            },
+            "35": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 28,
+                "pos1": 28,
+                "pos2": 63,
+                "k1": "P",
+                "k2": "I"
+              },
+              "constrained_residues": 18,
+              "free_residues": 17
+            },
+            "36": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 27,
+                "pos1": 27,
+                "pos2": 63,
+                "k1": "X",
+                "k2": "I"
+              },
+              "constrained_residues": 17,
+              "free_residues": 19
+            },
+            "37": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 26,
+                "pos1": 26,
+                "pos2": 63,
+                "k1": "E",
+                "k2": "I"
+              },
+              "constrained_residues": 16,
+              "free_residues": 21
+            },
+            "38": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 25,
+                "pos1": 25,
+                "pos2": 63,
+                "k1": "Z",
+                "k2": "I"
+              },
+              "constrained_residues": 15,
+              "free_residues": 23
+            },
+            "39": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 24,
+                "pos1": 24,
+                "pos2": 63,
+                "k1": "B",
+                "k2": "I"
+              },
+              "constrained_residues": 14,
+              "free_residues": 25
+            },
+            "40": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 23,
+                "pos1": 23,
+                "pos2": 63,
+                "k1": "O",
+                "k2": "I"
+              },
+              "constrained_residues": 13,
+              "free_residues": 27
+            },
+            "41": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 22,
+                "pos1": 22,
+                "pos2": 63,
+                "k1": "J",
+                "k2": "I"
+              },
+              "constrained_residues": 13,
+              "free_residues": 28
+            },
+            "42": {
+              "survives": false,
+              "num_contradicting_residues": 11,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 63,
+                "k1": "Z",
+                "k2": "I"
+              },
+              "constrained_residues": 13,
+              "free_residues": 29
+            },
+            "43": {
+              "survives": false,
+              "num_contradicting_residues": 10,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 64,
+                "k1": "Z",
+                "k2": "C"
+              },
+              "constrained_residues": 14,
+              "free_residues": 29
+            },
+            "44": {
+              "survives": false,
+              "num_contradicting_residues": 9,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 65,
+                "k1": "Z",
+                "k2": "X"
+              },
+              "constrained_residues": 15,
+              "free_residues": 29
+            },
+            "45": {
+              "survives": false,
+              "num_contradicting_residues": 8,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 66,
+                "k1": "Z",
+                "k2": "U"
+              },
+              "constrained_residues": 16,
+              "free_residues": 29
+            },
+            "46": {
+              "survives": false,
+              "num_contradicting_residues": 7,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 67,
+                "k1": "Z",
+                "k2": "E"
+              },
+              "constrained_residues": 17,
+              "free_residues": 29
+            },
+            "47": {
+              "survives": false,
+              "num_contradicting_residues": 6,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 68,
+                "k1": "Z",
+                "k2": "I"
+              },
+              "constrained_residues": 18,
+              "free_residues": 29
+            },
+            "48": {
+              "survives": false,
+              "num_contradicting_residues": 5,
+              "witness": {
+                "residue": 21,
+                "pos1": 21,
+                "pos2": 69,
+                "k1": "Z",
+                "k2": "L"
+              },
+              "constrained_residues": 19,
+              "free_residues": 29
+            }
+          }
+        }
+      },
+      "arbitrary_tableau": {
+        "impossible_periods": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          14,
+          15,
+          17,
+          21,
+          25,
+          34,
+          42,
+          43,
+          45
+        ],
+        "surviving_periods": [
+          8,
+          11,
+          12,
+          13,
+          16,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          44,
+          46,
+          47,
+          48
+        ],
+        "num_impossible": 18,
+        "num_surviving": 30,
+        "by_period": {
+          "1": {
+            "survives": false,
+            "num_contradictions": 19,
+            "witness": {
+              "residue": 0,
+              "type": "C->P_conflict",
+              "pos1": 25,
+              "pos2": 26,
+              "C": "Q",
+              "P1": "N",
+              "P2": "O"
+            }
+          },
+          "2": {
+            "survives": false,
+            "num_contradictions": 7,
+            "witness": {
+              "residue": 0,
+              "type": "P->C_conflict",
+              "pos1": 24,
+              "pos2": 28,
+              "P": "T",
+              "C1": "V",
+              "C2": "R"
+            }
+          },
+          "3": {
+            "survives": false,
+            "num_contradictions": 9,
+            "witness": {
+              "residue": 0,
+              "type": "P->C_conflict",
+              "pos1": 21,
+              "pos2": 30,
+              "P": "E",
+              "C1": "F",
+              "C2": "G"
+            }
+          },
+          "4": {
+            "survives": false,
+            "num_contradictions": 2,
+            "witness": {
+              "residue": 0,
+              "type": "P->C_conflict",
+              "pos1": 24,
+              "pos2": 28,
+              "P": "T",
+              "C1": "V",
+              "C2": "R"
+            }
+          },
+          "5": {
+            "survives": false,
+            "num_contradictions": 5,
+            "witness": {
+              "residue": 1,
+              "type": "P->C_conflict",
+              "pos1": 26,
+              "pos2": 71,
+              "P": "O",
+              "C1": "Q",
+              "C2": "F"
+            }
+          },
+          "6": {
+            "survives": false,
+            "num_contradictions": 2,
+            "witness": {
+              "residue": 0,
+              "type": "C->P_conflict",
+              "pos1": 24,
+              "pos2": 66,
+              "C": "V",
+              "P1": "T",
+              "P2": "L"
+            }
+          },
+          "7": {
+            "survives": false,
+            "num_contradictions": 3,
+            "witness": {
+              "residue": 2,
+              "type": "C->P_conflict",
+              "pos1": 65,
+              "pos2": 72,
+              "C": "P",
+              "P1": "R",
+              "P2": "C"
+            }
+          },
+          "8": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "9": {
+            "survives": false,
+            "num_contradictions": 6,
+            "witness": {
+              "residue": 0,
+              "type": "C->P_conflict",
+              "pos1": 27,
+              "pos2": 72,
+              "C": "P",
+              "P1": "R",
+              "P2": "C"
+            }
+          },
+          "10": {
+            "survives": false,
+            "num_contradictions": 1,
+            "witness": {
+              "residue": 1,
+              "type": "C->P_conflict",
+              "pos1": 21,
+              "pos2": 71,
+              "C": "F",
+              "P1": "E",
+              "P2": "O"
+            }
+          },
+          "11": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "12": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "13": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "14": {
+            "survives": false,
+            "num_contradictions": 2,
+            "witness": {
+              "residue": 3,
+              "type": "C->P_conflict",
+              "pos1": 31,
+              "pos2": 73,
+              "C": "K",
+              "P1": "A",
+              "P2": "K"
+            }
+          },
+          "15": {
+            "survives": false,
+            "num_contradictions": 2,
+            "witness": {
+              "residue": 11,
+              "type": "P->C_conflict",
+              "pos1": 26,
+              "pos2": 71,
+              "P": "O",
+              "C1": "Q",
+              "C2": "F"
+            }
+          },
+          "16": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "17": {
+            "survives": false,
+            "num_contradictions": 2,
+            "witness": {
+              "residue": 12,
+              "type": "C->P_conflict",
+              "pos1": 29,
+              "pos2": 63,
+              "C": "N",
+              "P1": "H",
+              "P2": "B"
+            }
+          },
+          "18": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "19": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "20": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "21": {
+            "survives": false,
+            "num_contradictions": 2,
+            "witness": {
+              "residue": 3,
+              "type": "C->P_conflict",
+              "pos1": 24,
+              "pos2": 66,
+              "C": "V",
+              "P1": "T",
+              "P2": "L"
+            }
+          },
+          "22": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "23": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "24": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "25": {
+            "survives": false,
+            "num_contradictions": 1,
+            "witness": {
+              "residue": 21,
+              "type": "C->P_conflict",
+              "pos1": 21,
+              "pos2": 71,
+              "C": "F",
+              "P1": "E",
+              "P2": "O"
+            }
+          },
+          "26": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "27": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "28": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "29": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "30": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "31": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "32": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "33": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "34": {
+            "survives": false,
+            "num_contradictions": 2,
+            "witness": {
+              "residue": 29,
+              "type": "C->P_conflict",
+              "pos1": 29,
+              "pos2": 63,
+              "C": "N",
+              "P1": "H",
+              "P2": "B"
+            }
+          },
+          "35": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "36": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "37": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "38": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "39": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "40": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "41": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "42": {
+            "survives": false,
+            "num_contradictions": 2,
+            "witness": {
+              "residue": 24,
+              "type": "C->P_conflict",
+              "pos1": 24,
+              "pos2": 66,
+              "C": "V",
+              "P1": "T",
+              "P2": "L"
+            }
+          },
+          "43": {
+            "survives": false,
+            "num_contradictions": 2,
+            "witness": {
+              "residue": 21,
+              "type": "P->C_conflict",
+              "pos1": 21,
+              "pos2": 64,
+              "P": "E",
+              "C1": "F",
+              "C2": "Y"
+            }
+          },
+          "44": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "45": {
+            "survives": false,
+            "num_contradictions": 2,
+            "witness": {
+              "residue": 26,
+              "type": "P->C_conflict",
+              "pos1": 26,
+              "pos2": 71,
+              "P": "O",
+              "C1": "Q",
+              "C2": "F"
+            }
+          },
+          "46": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "47": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          },
+          "48": {
+            "survives": true,
+            "num_contradictions": 0,
+            "witness": null
+          }
+        }
+      }
+    },
+    "hill_ciphers": {
+      "STD": {
+        "2x2": {
+          "linear_impossible_all_phases": true,
+          "affine_impossible_all_phases": true,
+          "phases": {
+            "0": {
+              "num_complete_blocks": 11,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": false,
+              "affine_survives": false
+            },
+            "1": {
+              "num_complete_blocks": 11,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": false,
+              "affine_survives": false
+            }
+          }
+        },
+        "3x3": {
+          "linear_impossible_all_phases": true,
+          "affine_impossible_all_phases": true,
+          "phases": {
+            "0": {
+              "num_complete_blocks": 7,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": false,
+              "affine_survives": false
+            },
+            "1": {
+              "num_complete_blocks": 7,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": false,
+              "affine_survives": false
+            },
+            "2": {
+              "num_complete_blocks": 6,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": false,
+              "affine_survives": false
+            }
+          }
+        },
+        "4x4": {
+          "linear_impossible_all_phases": true,
+          "affine_impossible_all_phases": false,
+          "phases": {
+            "0": {
+              "num_complete_blocks": 4,
+              "linear_consistent_mod2": true,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": true,
+              "affine_consistent_mod13": true,
+              "affine_survives": true
+            },
+            "1": {
+              "num_complete_blocks": 5,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": true,
+              "affine_survives": false
+            },
+            "2": {
+              "num_complete_blocks": 5,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": true,
+              "affine_survives": false
+            },
+            "3": {
+              "num_complete_blocks": 4,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": true,
+              "linear_survives": false,
+              "affine_consistent_mod2": true,
+              "affine_consistent_mod13": true,
+              "affine_survives": true
+            }
+          }
+        }
+      },
+      "KRYPTOS": {
+        "2x2": {
+          "linear_impossible_all_phases": true,
+          "affine_impossible_all_phases": true,
+          "phases": {
+            "0": {
+              "num_complete_blocks": 11,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": false,
+              "affine_survives": false
+            },
+            "1": {
+              "num_complete_blocks": 11,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": false,
+              "affine_survives": false
+            }
+          }
+        },
+        "3x3": {
+          "linear_impossible_all_phases": true,
+          "affine_impossible_all_phases": true,
+          "phases": {
+            "0": {
+              "num_complete_blocks": 7,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": false,
+              "affine_survives": false
+            },
+            "1": {
+              "num_complete_blocks": 7,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": false,
+              "affine_survives": false
+            },
+            "2": {
+              "num_complete_blocks": 6,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": false,
+              "affine_survives": false
+            }
+          }
+        },
+        "4x4": {
+          "linear_impossible_all_phases": true,
+          "affine_impossible_all_phases": false,
+          "phases": {
+            "0": {
+              "num_complete_blocks": 4,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": true,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": true,
+              "affine_survives": false
+            },
+            "1": {
+              "num_complete_blocks": 5,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": true,
+              "affine_survives": false
+            },
+            "2": {
+              "num_complete_blocks": 5,
+              "linear_consistent_mod2": false,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": false,
+              "affine_consistent_mod13": true,
+              "affine_survives": false
+            },
+            "3": {
+              "num_complete_blocks": 4,
+              "linear_consistent_mod2": true,
+              "linear_consistent_mod13": false,
+              "linear_survives": false,
+              "affine_consistent_mod2": true,
+              "affine_consistent_mod13": true,
+              "affine_survives": true
+            }
+          }
+        }
+      }
+    },
+    "autokey": {
+      "ciphertext_autokey": {
+        "STD_VIG": {
+          "primers_tested": 73,
+          "surviving_primers": [],
+          "all_impossible": true
+        },
+        "STD_BEAU": {
+          "primers_tested": 73,
+          "surviving_primers": [],
+          "all_impossible": true
+        },
+        "STD_VARBEAU": {
+          "primers_tested": 73,
+          "surviving_primers": [],
+          "all_impossible": true
+        },
+        "KRY_VIG": {
+          "primers_tested": 73,
+          "surviving_primers": [],
+          "all_impossible": true
+        },
+        "KRY_BEAU": {
+          "primers_tested": 73,
+          "surviving_primers": [],
+          "all_impossible": true
+        },
+        "KRY_VARBEAU": {
+          "primers_tested": 73,
+          "surviving_primers": [],
+          "all_impossible": true
+        }
+      },
+      "plaintext_autokey": {
+        "STD_VIG": {
+          "impossible_primers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "num_impossible": 35,
+          "unconstrained_primers": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73
+          ],
+          "surviving_constrained_primers": []
+        },
+        "STD_BEAU": {
+          "impossible_primers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "num_impossible": 35,
+          "unconstrained_primers": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73
+          ],
+          "surviving_constrained_primers": []
+        },
+        "STD_VARBEAU": {
+          "impossible_primers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "num_impossible": 35,
+          "unconstrained_primers": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73
+          ],
+          "surviving_constrained_primers": []
+        },
+        "KRY_VIG": {
+          "impossible_primers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "num_impossible": 35,
+          "unconstrained_primers": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73
+          ],
+          "surviving_constrained_primers": []
+        },
+        "KRY_BEAU": {
+          "impossible_primers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "num_impossible": 35,
+          "unconstrained_primers": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73
+          ],
+          "surviving_constrained_primers": []
+        },
+        "KRY_VARBEAU": {
+          "impossible_primers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "num_impossible": 35,
+          "unconstrained_primers": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73
+          ],
+          "surviving_constrained_primers": []
+        }
+      }
+    }
+  },
+  "cpp_sweeps": {
+    "threads": 18,
+    "elapsed_seconds": 1.12538,
+    "columnar_widths_2_to_10": {
+      "total_permutations": 4037912,
+      "total_checks": 1259828544,
+      "low_period_hits_p1_to_12": 0,
+      "by_width": {
+        "2": {
+          "survivors_p1_15": 0,
+          "survivors_p1_26": 0,
+          "sub_then_trans_surv": 0,
+          "trans_then_sub_surv": 0,
+          "by_period": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "3": {
+          "survivors_p1_15": 0,
+          "survivors_p1_26": 4,
+          "sub_then_trans_surv": 4,
+          "trans_then_sub_surv": 0,
+          "by_period": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        "4": {
+          "survivors_p1_15": 0,
+          "survivors_p1_26": 0,
+          "sub_then_trans_surv": 0,
+          "trans_then_sub_surv": 0,
+          "by_period": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "5": {
+          "survivors_p1_15": 0,
+          "survivors_p1_26": 42,
+          "sub_then_trans_surv": 42,
+          "trans_then_sub_surv": 0,
+          "by_period": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            42
+          ]
+        },
+        "6": {
+          "survivors_p1_15": 0,
+          "survivors_p1_26": 192,
+          "sub_then_trans_surv": 192,
+          "trans_then_sub_surv": 0,
+          "by_period": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            192
+          ]
+        },
+        "7": {
+          "survivors_p1_15": 0,
+          "survivors_p1_26": 1896,
+          "sub_then_trans_surv": 1416,
+          "trans_then_sub_surv": 480,
+          "by_period": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1896
+          ]
+        },
+        "8": {
+          "survivors_p1_15": 0,
+          "survivors_p1_26": 7086,
+          "sub_then_trans_surv": 6972,
+          "trans_then_sub_surv": 114,
+          "by_period": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            62,
+            0,
+            12,
+            7012
+          ]
+        },
+        "9": {
+          "survivors_p1_15": 0,
+          "survivors_p1_26": 79451,
+          "sub_then_trans_surv": 79430,
+          "trans_then_sub_surv": 21,
+          "by_period": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            19,
+            2,
+            230,
+            79200
+          ]
+        },
+        "10": {
+          "survivors_p1_15": 0,
+          "survivors_p1_26": 965548,
+          "sub_then_trans_surv": 965528,
+          "trans_then_sub_surv": 20,
+          "by_period": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            20,
+            965520
+          ]
+        }
+      }
+    },
+    "k3_rotational_grids": {
+      "grids_tested": 3660,
+      "total_checks": 1141920,
+      "survivors_p1_15": 0,
+      "survivors_p1_26": 919,
+      "by_period": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        36,
+        0,
+        877
+      ]
+    },
+    "gromark_and_recurrences": {
+      "gromark_base10_checks": 15600000,
+      "gromark_base10_hits": 0,
+      "gromark_base26_checks": 15600000,
+      "gromark_base26_hits": 0,
+      "linear_rec2_checks": 105456,
+      "linear_rec2_hits": 0,
+      "linear_rec3_checks": 2741856,
+      "linear_rec3_hits": 0
+    }
+  },
+  "running_key_sweep": {
+    "self_test_passed": true,
+    "elapsed_seconds": 0.391976,
+    "num_texts": 15,
+    "total_letters": 19626574,
+    "total_windows": 19625134,
+    "total_checks": 117750804,
+    "total_exact_24_hits": 0,
+    "global_best_partial": {
+      "matches_out_of_24": 9,
+      "book": "pg100_shakespeare.txt",
+      "family": "KRY_VIG",
+      "offset": 502489,
+      "snippet": "MYTONGUETOSUCHAPACELOOKSIRMYWOUNDSIGOTTH"
+    },
+    "match_histogram_0_to_24": [
+      49331563,
+      43753975,
+      18556011,
+      4998668,
+      957238,
+      137004,
+      14897,
+      1353,
+      85,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "books": [
+      {
+        "name": "kryptos_k1_k2_k3_self.txt",
+        "letters": 1536,
+        "windows": 1440,
+        "checks": 8640,
+        "exact_24_hits": 0,
+        "best_matches": 6,
+        "best_family": "STD_BEAU"
+      },
+      {
+        "name": "pg10.txt",
+        "letters": 3241173,
+        "windows": 3241077,
+        "checks": 19446462,
+        "exact_24_hits": 0,
+        "best_matches": 8,
+        "best_family": "KRY_BEAU"
+      },
+      {
+        "name": "pg100_shakespeare.txt",
+        "letters": 4072366,
+        "windows": 4072270,
+        "checks": 24433620,
+        "exact_24_hits": 0,
+        "best_matches": 9,
+        "best_family": "KRY_VIG"
+      },
+      {
+        "name": "pg1184_monte_cristo.txt",
+        "letters": 2034826,
+        "windows": 2034730,
+        "checks": 12208380,
+        "exact_24_hits": 0,
+        "best_matches": 9,
+        "best_family": "STD_VIG"
+      },
+      {
+        "name": "pg1232_the_prince.txt",
+        "letters": 239558,
+        "windows": 239462,
+        "checks": 1436772,
+        "exact_24_hits": 0,
+        "best_matches": 9,
+        "best_family": "KRY_VIG"
+      },
+      {
+        "name": "pg135_les_miserables.txt",
+        "letters": 2532653,
+        "windows": 2532557,
+        "checks": 15195342,
+        "exact_24_hits": 0,
+        "best_matches": 8,
+        "best_family": "KRY_VIG"
+      },
+      {
+        "name": "pg14400.txt",
+        "letters": 400728,
+        "windows": 400632,
+        "checks": 2403792,
+        "exact_24_hits": 0,
+        "best_matches": 7,
+        "best_family": "KRY_VIG"
+      },
+      {
+        "name": "pg17325.txt",
+        "letters": 427219,
+        "windows": 427123,
+        "checks": 2562738,
+        "exact_24_hits": 0,
+        "best_matches": 8,
+        "best_family": "KRY_BEAU"
+      },
+      {
+        "name": "pg2147.txt",
+        "letters": 425211,
+        "windows": 425115,
+        "checks": 2550690,
+        "exact_24_hits": 0,
+        "best_matches": 8,
+        "best_family": "KRY_VIG"
+      },
+      {
+        "name": "pg2600.txt",
+        "letters": 2521532,
+        "windows": 2521436,
+        "checks": 15128616,
+        "exact_24_hits": 0,
+        "best_matches": 9,
+        "best_family": "KRY_VIG"
+      },
+      {
+        "name": "pg4300_ulysses.txt",
+        "letters": 1197236,
+        "windows": 1197140,
+        "checks": 7182840,
+        "exact_24_hits": 0,
+        "best_matches": 8,
+        "best_family": "KRY_BEAU"
+      },
+      {
+        "name": "pg44608.txt",
+        "letters": 1735641,
+        "windows": 1735545,
+        "checks": 10413270,
+        "exact_24_hits": 0,
+        "best_matches": 8,
+        "best_family": "KRY_BEAU"
+      },
+      {
+        "name": "pg48382_thebes_carter.txt",
+        "letters": 188673,
+        "windows": 188577,
+        "checks": 1131462,
+        "exact_24_hits": 0,
+        "best_matches": 8,
+        "best_family": "KRY_VIG"
+      },
+      {
+        "name": "pg59783_tutankhamen.txt",
+        "letters": 117560,
+        "windows": 117464,
+        "checks": 704784,
+        "exact_24_hits": 0,
+        "best_matches": 9,
+        "best_family": "KRY_BEAU"
+      },
+      {
+        "name": "pg7993_oliver_goldsmith.txt",
+        "letters": 490662,
+        "windows": 490566,
+        "checks": 2943396,
+        "exact_24_hits": 0,
+        "best_matches": 8,
+        "best_family": "KRY_VIG"
+      }
+    ]
+  },
+  "statistical_forensics": {
+    "n_trials": 100000,
+    "seed": 20261215,
+    "k4_stats": {
+      "length": 97,
+      "unique_letters": 26,
+      "letter_counts": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 2,
+        "F": 4,
+        "G": 4,
+        "H": 2,
+        "I": 4,
+        "J": 3,
+        "K": 8,
+        "L": 4,
+        "M": 1,
+        "N": 3,
+        "O": 5,
+        "P": 3,
+        "Q": 4,
+        "R": 4,
+        "S": 6,
+        "T": 6,
+        "U": 6,
+        "V": 2,
+        "W": 5,
+        "X": 2,
+        "Y": 1,
+        "Z": 4
+      },
+      "ioc": 0.03608247422680412,
+      "chi2_uniform": 19.061855670103093,
+      "chi2_uniform_p": 0.7941450753565829,
+      "unigram_entropy_bits": 4.554780920074292,
+      "digram_entropy_bits": 6.376629167387823,
+      "repeated_digrams": 10,
+      "best_autocorr_lag": {
+        "lag": 7,
+        "pairs": 90,
+        "matches": 9,
+        "expected": 3.4615384615384617,
+        "p_upper": 0.007871680208387048
+      },
+      "autocorr_lags_1_48": [
+        {
+          "lag": 1,
+          "pairs": 96,
+          "matches": 6,
+          "expected": 3.6923076923076925,
+          "p_upper": 0.16511224434528501
+        },
+        {
+          "lag": 2,
+          "pairs": 95,
+          "matches": 4,
+          "expected": 3.6538461538461537,
+          "p_upper": 0.49887098371020244
+        },
+        {
+          "lag": 3,
+          "pairs": 94,
+          "matches": 4,
+          "expected": 3.6153846153846154,
+          "p_upper": 0.4906045133853745
+        },
+        {
+          "lag": 4,
+          "pairs": 93,
+          "matches": 5,
+          "expected": 3.576923076923077,
+          "p_upper": 0.2875293480915738
+        },
+        {
+          "lag": 5,
+          "pairs": 92,
+          "matches": 3,
+          "expected": 3.5384615384615383,
+          "p_upper": 0.6916929570726511
+        },
+        {
+          "lag": 6,
+          "pairs": 91,
+          "matches": 3,
+          "expected": 3.5,
+          "p_upper": 0.6845911860655496
+        },
+        {
+          "lag": 7,
+          "pairs": 90,
+          "matches": 9,
+          "expected": 3.4615384615384617,
+          "p_upper": 0.007871680208387048
+        },
+        {
+          "lag": 8,
+          "pairs": 89,
+          "matches": 2,
+          "expected": 3.423076923076923,
+          "p_upper": 0.8610054905672938
+        },
+        {
+          "lag": 9,
+          "pairs": 88,
+          "matches": 3,
+          "expected": 3.3846153846153846,
+          "p_upper": 0.66255449469964
+        },
+        {
+          "lag": 10,
+          "pairs": 87,
+          "matches": 5,
+          "expected": 3.3461538461538463,
+          "p_upper": 0.24345248859913135
+        },
+        {
+          "lag": 11,
+          "pairs": 86,
+          "matches": 4,
+          "expected": 3.3076923076923075,
+          "p_upper": 0.4226792924129724
+        },
+        {
+          "lag": 12,
+          "pairs": 85,
+          "matches": 4,
+          "expected": 3.269230769230769,
+          "p_upper": 0.41400971678662857
+        },
+        {
+          "lag": 13,
+          "pairs": 84,
+          "matches": 4,
+          "expected": 3.230769230769231,
+          "p_upper": 0.40531158255822125
+        },
+        {
+          "lag": 14,
+          "pairs": 83,
+          "matches": 2,
+          "expected": 3.1923076923076925,
+          "p_upper": 0.8333840456562608
+        },
+        {
+          "lag": 15,
+          "pairs": 82,
+          "matches": 2,
+          "expected": 3.1538461538461537,
+          "p_upper": 0.8283238574132287
+        },
+        {
+          "lag": 16,
+          "pairs": 81,
+          "matches": 4,
+          "expected": 3.1153846153846154,
+          "p_upper": 0.37908352447608956
+        },
+        {
+          "lag": 17,
+          "pairs": 80,
+          "matches": 2,
+          "expected": 3.076923076923077,
+          "p_upper": 0.8177858302682762
+        },
+        {
+          "lag": 18,
+          "pairs": 79,
+          "matches": 2,
+          "expected": 3.0384615384615383,
+          "p_upper": 0.8123020514458739
+        },
+        {
+          "lag": 19,
+          "pairs": 78,
+          "matches": 1,
+          "expected": 3.0,
+          "p_upper": 0.9530755128614686
+        },
+        {
+          "lag": 20,
+          "pairs": 77,
+          "matches": 4,
+          "expected": 2.9615384615384617,
+          "p_upper": 0.34395212387926594
+        },
+        {
+          "lag": 21,
+          "pairs": 76,
+          "matches": 3,
+          "expected": 2.923076923076923,
+          "p_upper": 0.5635196825142942
+        },
+        {
+          "lag": 22,
+          "pairs": 75,
+          "matches": 2,
+          "expected": 2.8846153846153846,
+          "p_upper": 0.7888653347976116
+        },
+        {
+          "lag": 23,
+          "pairs": 74,
+          "matches": 1,
+          "expected": 2.8461538461538463,
+          "p_upper": 0.9451049870473791
+        },
+        {
+          "lag": 24,
+          "pairs": 73,
+          "matches": 1,
+          "expected": 2.8076923076923075,
+          "p_upper": 0.9429091865292742
+        },
+        {
+          "lag": 25,
+          "pairs": 72,
+          "matches": 3,
+          "expected": 2.769230769230769,
+          "p_upper": 0.526809415082253
+        },
+        {
+          "lag": 26,
+          "pairs": 71,
+          "matches": 2,
+          "expected": 2.730769230769231,
+          "p_upper": 0.7628822124162417
+        },
+        {
+          "lag": 27,
+          "pairs": 70,
+          "matches": 1,
+          "expected": 2.6923076923076925,
+          "p_upper": 0.9357805991960656
+        },
+        {
+          "lag": 28,
+          "pairs": 69,
+          "matches": 4,
+          "expected": 2.6538461538461537,
+          "p_upper": 0.274225171346728
+        },
+        {
+          "lag": 29,
+          "pairs": 68,
+          "matches": 3,
+          "expected": 2.6153846153846154,
+          "p_upper": 0.4884431726470536
+        },
+        {
+          "lag": 30,
+          "pairs": 67,
+          "matches": 4,
+          "expected": 2.576923076923077,
+          "p_upper": 0.2571381354783023
+        },
+        {
+          "lag": 31,
+          "pairs": 66,
+          "matches": 4,
+          "expected": 2.5384615384615383,
+          "p_upper": 0.2486757608403851
+        },
+        {
+          "lag": 32,
+          "pairs": 65,
+          "matches": 3,
+          "expected": 2.5,
+          "p_upper": 0.4586965132177817
+        },
+        {
+          "lag": 33,
+          "pairs": 64,
+          "matches": 3,
+          "expected": 2.4615384615384617,
+          "p_upper": 0.448615517103667
+        },
+        {
+          "lag": 34,
+          "pairs": 63,
+          "matches": 3,
+          "expected": 2.423076923076923,
+          "p_upper": 0.43845891351869554
+        },
+        {
+          "lag": 35,
+          "pairs": 62,
+          "matches": 1,
+          "expected": 2.3846153846153846,
+          "p_upper": 0.9121113156241638
+        },
+        {
+          "lag": 36,
+          "pairs": 61,
+          "matches": 0,
+          "expected": 2.3461538461538463,
+          "p_upper": 1.0
+        },
+        {
+          "lag": 37,
+          "pairs": 60,
+          "matches": 1,
+          "expected": 2.3076923076923075,
+          "p_upper": 0.9049395989790956
+        },
+        {
+          "lag": 38,
+          "pairs": 59,
+          "matches": 5,
+          "expected": 2.269230769230769,
+          "p_upper": 0.07629518370949538
+        },
+        {
+          "lag": 39,
+          "pairs": 58,
+          "matches": 0,
+          "expected": 2.230769230769231,
+          "p_upper": 1.0
+        },
+        {
+          "lag": 40,
+          "pairs": 57,
+          "matches": 2,
+          "expected": 2.1923076923076925,
+          "p_upper": 0.6492695247765494
+        },
+        {
+          "lag": 41,
+          "pairs": 56,
+          "matches": 4,
+          "expected": 2.1538461538461537,
+          "p_upper": 0.16838348346178778
+        },
+        {
+          "lag": 42,
+          "pairs": 55,
+          "matches": 3,
+          "expected": 2.1153846153846154,
+          "p_upper": 0.35510486059713803
+        },
+        {
+          "lag": 43,
+          "pairs": 54,
+          "matches": 4,
+          "expected": 2.076923076923077,
+          "p_upper": 0.1535707068669339
+        },
+        {
+          "lag": 44,
+          "pairs": 53,
+          "matches": 3,
+          "expected": 2.0384615384615383,
+          "p_upper": 0.33390477948762304
+        },
+        {
+          "lag": 45,
+          "pairs": 52,
+          "matches": 3,
+          "expected": 2.0,
+          "p_upper": 0.323288886910707
+        },
+        {
+          "lag": 46,
+          "pairs": 51,
+          "matches": 2,
+          "expected": 1.9615384615384615,
+          "p_upper": 0.5886862013336065
+        },
+        {
+          "lag": 47,
+          "pairs": 50,
+          "matches": 0,
+          "expected": 1.9230769230769231,
+          "p_upper": 1.0
+        },
+        {
+          "lag": 48,
+          "pairs": 49,
+          "matches": 2,
+          "expected": 1.8846153846153846,
+          "p_upper": 0.5668302849581548
+        }
+      ]
+    },
+    "reference_iocs": {
+      "K1": 0.03789042498719918,
+      "K2": 0.04546659597030753,
+      "K3": 0.06615138592750533,
+      "K4": 0.03608247422680412,
+      "uniform_random_expected": 0.038461538461538464,
+      "english_typical": 0.0667
+    },
+    "monte_carlo_uniform": {
+      "ioc_mean": 0.038466140463917525,
+      "ioc_std": 0.002814107144953503,
+      "k4_ioc_percentile": 21.611,
+      "k4_ioc_p_two_sided": 0.43222,
+      "chi2_mean": 25.01148659793814,
+      "chi2_std": 7.024011433803942,
+      "k4_chi2_percentile": 21.387,
+      "h1_mean": 4.500924871272167,
+      "h1_std": 0.05731472344270244,
+      "k4_h1_percentile": 82.423,
+      "h2_mean": 6.448305037378294,
+      "h2_std": 0.051862687057006536,
+      "k4_h2_percentile": 8.308
+    },
+    "fixed_point_stats": {
+      "crib_positions": 24,
+      "observed_fixed_points": 2,
+      "expected_uniform": 0.9230769230769231,
+      "p_zero_fixed_points": 0.39012147434412275,
+      "p_ge_observed": 0.23536191028551928
+    }
+  }
+}

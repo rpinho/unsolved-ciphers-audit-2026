@@ -1,0 +1,37 @@
+{
+  "threads": 18,
+  "elapsed_seconds": 1.12538,
+  "columnar_widths_2_to_10": {
+    "total_permutations": 4037912,
+    "total_checks": 1259828544,
+    "low_period_hits_p1_to_12": 0,
+    "by_width": {
+      "2": {"survivors_p1_15": 0, "survivors_p1_26": 0, "sub_then_trans_surv": 0, "trans_then_sub_surv": 0, "by_period": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+      "3": {"survivors_p1_15": 0, "survivors_p1_26": 4, "sub_then_trans_surv": 4, "trans_then_sub_surv": 0, "by_period": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4]},
+      "4": {"survivors_p1_15": 0, "survivors_p1_26": 0, "sub_then_trans_surv": 0, "trans_then_sub_surv": 0, "by_period": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+      "5": {"survivors_p1_15": 0, "survivors_p1_26": 42, "sub_then_trans_surv": 42, "trans_then_sub_surv": 0, "by_period": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 42]},
+      "6": {"survivors_p1_15": 0, "survivors_p1_26": 192, "sub_then_trans_surv": 192, "trans_then_sub_surv": 0, "by_period": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 192]},
+      "7": {"survivors_p1_15": 0, "survivors_p1_26": 1896, "sub_then_trans_surv": 1416, "trans_then_sub_surv": 480, "by_period": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1896]},
+      "8": {"survivors_p1_15": 0, "survivors_p1_26": 7086, "sub_then_trans_surv": 6972, "trans_then_sub_surv": 114, "by_period": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 62, 0, 12, 7012]},
+      "9": {"survivors_p1_15": 0, "survivors_p1_26": 79451, "sub_then_trans_surv": 79430, "trans_then_sub_surv": 21, "by_period": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 19, 2, 230, 79200]},
+      "10": {"survivors_p1_15": 0, "survivors_p1_26": 965548, "sub_then_trans_surv": 965528, "trans_then_sub_surv": 20, "by_period": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 20, 965520]}
+    }
+  },
+  "k3_rotational_grids": {
+    "grids_tested": 3660,
+    "total_checks": 1141920,
+    "survivors_p1_15": 0,
+    "survivors_p1_26": 919,
+    "by_period": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 36, 0, 877]
+  },
+  "gromark_and_recurrences": {
+    "gromark_base10_checks": 15600000,
+    "gromark_base10_hits": 0,
+    "gromark_base26_checks": 15600000,
+    "gromark_base26_hits": 0,
+    "linear_rec2_checks": 105456,
+    "linear_rec2_hits": 0,
+    "linear_rec3_checks": 2741856,
+    "linear_rec3_hits": 0
+  }
+}

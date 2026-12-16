@@ -1,0 +1,2422 @@
+{
+  "corpus_summary": {
+    "total_folios": 226,
+    "total_loci": 5225,
+    "paragraph_lines": 4119,
+    "total_raw_tokens": 37726,
+    "total_clean_tokens": 37427,
+    "paragraph_clean_tokens": 34073,
+    "unique_clean_types": 8290,
+    "alphabet_size": 25,
+    "alphabet": "abcdefghijklmnopqrstuvxyz",
+    "by_currier_lang": {
+      "A": {
+        "folios": 114,
+        "loci": 1821,
+        "paragraph_lines": 1557,
+        "clean_tokens": 10972,
+        "unique_types": 3572
+      },
+      "B": {
+        "folios": 82,
+        "loci": 2649,
+        "paragraph_lines": 2467,
+        "clean_tokens": 23200,
+        "unique_types": 4991
+      },
+      "?": {
+        "folios": 30,
+        "loci": 755,
+        "paragraph_lines": 95,
+        "clean_tokens": 3255,
+        "unique_types": 1589
+      }
+    },
+    "by_hand": {
+      "1": {
+        "folios": 113,
+        "clean_tokens": 10400,
+        "unique_types": 3378
+      },
+      "2": {
+        "folios": 46,
+        "clean_tokens": 10960,
+        "unique_types": 2614
+      },
+      "3": {
+        "folios": 33,
+        "clean_tokens": 11685,
+        "unique_types": 3308
+      },
+      "4": {
+        "folios": 26,
+        "clean_tokens": 3033,
+        "unique_types": 1522
+      },
+      "5": {
+        "folios": 7,
+        "clean_tokens": 889,
+        "unique_types": 555
+      },
+      "?": {
+        "folios": 1,
+        "clean_tokens": 460,
+        "unique_types": 309
+      }
+    },
+    "by_section": {
+      "A": {
+        "name": "Astronomical",
+        "group": "Astronomical",
+        "folios": 8,
+        "loci": 240,
+        "clean_tokens": 868,
+        "unique_types": 606
+      },
+      "B": {
+        "name": "Balneological",
+        "group": "Balneological",
+        "folios": 19,
+        "loci": 861,
+        "clean_tokens": 6306,
+        "unique_types": 1477
+      },
+      "C": {
+        "name": "Cosmological",
+        "group": "Astronomical",
+        "folios": 10,
+        "loci": 241,
+        "clean_tokens": 1669,
+        "unique_types": 842
+      },
+      "H": {
+        "name": "Herbal",
+        "group": "Herbal",
+        "folios": 129,
+        "loci": 1640,
+        "clean_tokens": 10845,
+        "unique_types": 3591
+      },
+      "P": {
+        "name": "Pharmaceutical",
+        "group": "Pharmaceutical",
+        "folios": 16,
+        "loci": 458,
+        "clean_tokens": 2517,
+        "unique_types": 1117
+      },
+      "S": {
+        "name": "Recipes",
+        "group": "Recipes",
+        "folios": 25,
+        "loci": 1164,
+        "clean_tokens": 11586,
+        "unique_types": 3275
+      },
+      "T": {
+        "name": "Text-only",
+        "group": "Text-only",
+        "folios": 7,
+        "loci": 286,
+        "clean_tokens": 2346,
+        "unique_types": 977
+      },
+      "Z": {
+        "name": "Zodiac",
+        "group": "Astronomical",
+        "folios": 12,
+        "loci": 335,
+        "clean_tokens": 1290,
+        "unique_types": 758
+      }
+    }
+  },
+  "voynich_metrics": {
+    "voynich_all": {
+      "entropy": {
+        "n_chars": 227873,
+        "alphabet_size": 26,
+        "h0": 4.7004,
+        "h1": 3.8731,
+        "h2": 2.157
+      },
+      "entropy_nospace": {
+        "n_chars": 190447,
+        "alphabet_size": 25,
+        "h0": 4.6439,
+        "h1": 3.8632,
+        "h2": 2.3533
+      },
+      "lexical": {
+        "n_tokens": 37427,
+        "n_types": 8290,
+        "ttr_matched": 0.2409,
+        "hapax_ratio": 0.7093,
+        "zipf_alpha": 1.0249,
+        "zipf_r2": 0.9785,
+        "heaps_beta": 0.7859,
+        "heaps_k": 2.39,
+        "heaps_r2": 0.9986,
+        "wordlen_mean": 5.0885,
+        "wordlen_std": 1.9537,
+        "wordlen_var": 3.8171,
+        "wordlen_fano": 0.7501,
+        "wordlen_skew": 0.523,
+        "binom_best_n": 12,
+        "binom_best_p": 0.424,
+        "binom_tvd": 0.0672,
+        "length_pmf": {
+          "1": 0.03484,
+          "2": 0.06135,
+          "3": 0.0879,
+          "4": 0.17533,
+          "5": 0.2448,
+          "6": 0.19347,
+          "7": 0.11588,
+          "8": 0.04919,
+          "9": 0.02039,
+          "10": 0.00751,
+          "11": 0.00323,
+          "12": 0.00251,
+          "13": 0.00142,
+          "14": 0.00085,
+          "15": 0.00045
+        }
+      }
+    },
+    "voynich_currier_A": {
+      "entropy": {
+        "n_chars": 66198,
+        "alphabet_size": 25,
+        "h0": 4.6439,
+        "h1": 3.8459,
+        "h2": 2.1979
+      },
+      "entropy_nospace": {
+        "n_chars": 55227,
+        "alphabet_size": 24,
+        "h0": 4.585,
+        "h1": 3.8334,
+        "h2": 2.3804
+      },
+      "lexical": {
+        "n_tokens": 10972,
+        "n_types": 3572,
+        "ttr_matched": 0.3256,
+        "hapax_ratio": 0.7321,
+        "zipf_alpha": 0.9711,
+        "zipf_r2": 0.9705,
+        "heaps_beta": 0.7931,
+        "heaps_k": 2.29,
+        "heaps_r2": 0.9981,
+        "wordlen_mean": 5.0334,
+        "wordlen_std": 2.1177,
+        "wordlen_var": 4.4846,
+        "wordlen_fano": 0.891,
+        "wordlen_skew": 1.0551,
+        "binom_best_n": 12,
+        "binom_best_p": 0.4195,
+        "binom_tvd": 0.0816,
+        "length_pmf": {
+          "1": 0.0422,
+          "2": 0.0504,
+          "3": 0.10317,
+          "4": 0.20762,
+          "5": 0.24389,
+          "6": 0.16196,
+          "7": 0.0947,
+          "8": 0.04767,
+          "9": 0.02151,
+          "10": 0.00829,
+          "11": 0.00547,
+          "12": 0.00501,
+          "13": 0.00319,
+          "14": 0.00173,
+          "15": 0.00091
+        }
+      }
+    },
+    "voynich_currier_B": {
+      "entropy": {
+        "n_chars": 142235,
+        "alphabet_size": 25,
+        "h0": 4.6439,
+        "h1": 3.8726,
+        "h2": 2.0122
+      },
+      "entropy_nospace": {
+        "n_chars": 119036,
+        "alphabet_size": 24,
+        "h0": 4.585,
+        "h1": 3.8607,
+        "h2": 2.1961
+      },
+      "lexical": {
+        "n_tokens": 23200,
+        "n_types": 4991,
+        "ttr_matched": 0.2151,
+        "hapax_ratio": 0.692,
+        "zipf_alpha": 1.064,
+        "zipf_r2": 0.9786,
+        "heaps_beta": 0.7636,
+        "heaps_k": 2.53,
+        "heaps_r2": 0.9954,
+        "wordlen_mean": 5.1309,
+        "wordlen_std": 1.8487,
+        "wordlen_var": 3.4178,
+        "wordlen_fano": 0.6661,
+        "wordlen_skew": 0.2426,
+        "binom_best_n": 10,
+        "binom_best_p": 0.5131,
+        "binom_tvd": 0.07,
+        "length_pmf": {
+          "1": 0.02694,
+          "2": 0.0656,
+          "3": 0.08026,
+          "4": 0.16047,
+          "5": 0.25039,
+          "6": 0.21168,
+          "7": 0.12569,
+          "8": 0.04802,
+          "9": 0.01862,
+          "10": 0.00672,
+          "11": 0.00233,
+          "12": 0.00142,
+          "13": 0.00069,
+          "14": 0.00056,
+          "15": 0.00026
+        }
+      }
+    },
+    "voynich_digraph_collapsed": {
+      "entropy": {
+        "n_chars": 199623,
+        "alphabet_size": 34,
+        "h0": 5.0875,
+        "h1": 3.8489,
+        "h2": 2.3636
+      },
+      "entropy_nospace": {
+        "n_chars": 162197,
+        "alphabet_size": 33,
+        "h0": 5.0444,
+        "h1": 3.8802,
+        "h2": 2.641
+      },
+      "lexical": {
+        "n_tokens": 37427,
+        "n_types": 8290,
+        "ttr_matched": 0.2409,
+        "hapax_ratio": 0.7093,
+        "zipf_alpha": 1.0249,
+        "zipf_r2": 0.9785,
+        "heaps_beta": 0.7859,
+        "heaps_k": 2.39,
+        "heaps_r2": 0.9986,
+        "wordlen_mean": 4.3337,
+        "wordlen_std": 1.7192,
+        "wordlen_var": 2.9556,
+        "wordlen_fano": 0.682,
+        "wordlen_skew": 0.636,
+        "binom_best_n": 12,
+        "binom_best_p": 0.3611,
+        "binom_tvd": 0.0245,
+        "length_pmf": {
+          "1": 0.03572,
+          "2": 0.09525,
+          "3": 0.19708,
+          "4": 0.23053,
+          "5": 0.20977,
+          "6": 0.138,
+          "7": 0.06164,
+          "8": 0.01817,
+          "9": 0.00705,
+          "10": 0.00291,
+          "11": 0.00144,
+          "12": 0.0011,
+          "13": 0.00056,
+          "14": 0.00045,
+          "15": 0.00013
+        }
+      }
+    }
+  },
+  "natural_metrics": {
+    "dutch": {
+      "entropy": {
+        "n_chars": 210585,
+        "alphabet_size": 27,
+        "h0": 4.7549,
+        "h1": 4.0405,
+        "h2": 3.1928
+      },
+      "entropy_nospace": {
+        "n_chars": 173159,
+        "alphabet_size": 26,
+        "h0": 4.7004,
+        "h1": 4.0929,
+        "h2": 3.46
+      },
+      "lexical": {
+        "n_tokens": 37427,
+        "n_types": 6176,
+        "ttr_matched": 0.1806,
+        "hapax_ratio": 0.5949,
+        "zipf_alpha": 1.0435,
+        "zipf_r2": 0.9936,
+        "heaps_beta": 0.7361,
+        "heaps_k": 2.81,
+        "heaps_r2": 0.9981,
+        "wordlen_mean": 4.6266,
+        "wordlen_std": 2.7079,
+        "wordlen_var": 7.3328,
+        "wordlen_fano": 1.5849,
+        "wordlen_skew": 1.2764,
+        "binom_best_n": 31,
+        "binom_best_p": 0.1492,
+        "binom_tvd": 0.2674,
+        "length_pmf": {
+          "1": 0.01694,
+          "2": 0.20031,
+          "3": 0.25025,
+          "4": 0.13792,
+          "5": 0.08929,
+          "6": 0.09058,
+          "7": 0.06036,
+          "8": 0.05034,
+          "9": 0.03978,
+          "10": 0.02568,
+          "11": 0.01528,
+          "12": 0.01015,
+          "13": 0.00548,
+          "14": 0.00366,
+          "15": 0.00168
+        }
+      }
+    },
+    "english": {
+      "entropy": {
+        "n_chars": 202522,
+        "alphabet_size": 27,
+        "h0": 4.7549,
+        "h1": 4.1013,
+        "h2": 3.3149
+      },
+      "entropy_nospace": {
+        "n_chars": 165096,
+        "alphabet_size": 26,
+        "h0": 4.7004,
+        "h1": 4.184,
+        "h2": 3.5985
+      },
+      "lexical": {
+        "n_tokens": 37427,
+        "n_types": 4172,
+        "ttr_matched": 0.1266,
+        "hapax_ratio": 0.4883,
+        "zipf_alpha": 1.0742,
+        "zipf_r2": 0.9916,
+        "heaps_beta": 0.7339,
+        "heaps_k": 2.59,
+        "heaps_r2": 0.9897,
+        "wordlen_mean": 4.4111,
+        "wordlen_std": 2.446,
+        "wordlen_var": 5.9831,
+        "wordlen_fano": 1.3564,
+        "wordlen_skew": 1.0611,
+        "binom_best_n": 24,
+        "binom_best_p": 0.1838,
+        "binom_tvd": 0.2021,
+        "length_pmf": {
+          "1": 0.03588,
+          "2": 0.19304,
+          "3": 0.22735,
+          "4": 0.17306,
+          "5": 0.09571,
+          "6": 0.07684,
+          "7": 0.0739,
+          "8": 0.04216,
+          "9": 0.03992,
+          "10": 0.01958,
+          "11": 0.01074,
+          "12": 0.00783,
+          "13": 0.00267,
+          "14": 0.00094,
+          "15": 0.00032
+        }
+      }
+    },
+    "finnish": {
+      "entropy": {
+        "n_chars": 285668,
+        "alphabet_size": 25,
+        "h0": 4.6439,
+        "h1": 3.8545,
+        "h2": 3.2053
+      },
+      "entropy_nospace": {
+        "n_chars": 248242,
+        "alphabet_size": 24,
+        "h0": 4.585,
+        "h1": 3.7909,
+        "h2": 3.3047
+      },
+      "lexical": {
+        "n_tokens": 37427,
+        "n_types": 13455,
+        "ttr_matched": 0.3687,
+        "hapax_ratio": 0.6413,
+        "zipf_alpha": 0.6924,
+        "zipf_r2": 0.9911,
+        "heaps_beta": 0.8857,
+        "heaps_k": 1.45,
+        "heaps_r2": 0.9948,
+        "wordlen_mean": 6.6327,
+        "wordlen_std": 2.6254,
+        "wordlen_var": 6.8928,
+        "wordlen_fano": 1.0392,
+        "wordlen_skew": 0.5789,
+        "binom_best_n": 28,
+        "binom_best_p": 0.2369,
+        "binom_tvd": 0.1754,
+        "length_pmf": {
+          "1": 0.00067,
+          "2": 0.04721,
+          "3": 0.03519,
+          "4": 0.10669,
+          "5": 0.18433,
+          "6": 0.19986,
+          "7": 0.10482,
+          "8": 0.08331,
+          "9": 0.05966,
+          "10": 0.08299,
+          "11": 0.06068,
+          "12": 0.02047,
+          "13": 0.00454,
+          "14": 0.00283,
+          "15": 0.00379
+        }
+      }
+    },
+    "french": {
+      "entropy": {
+        "n_chars": 192062,
+        "alphabet_size": 27,
+        "h0": 4.7549,
+        "h1": 3.9835,
+        "h2": 3.157
+      },
+      "entropy_nospace": {
+        "n_chars": 157613,
+        "alphabet_size": 26,
+        "h0": 4.7004,
+        "h1": 4.0272,
+        "h2": 3.4299
+      },
+      "lexical": {
+        "n_tokens": 34450,
+        "n_types": 5711,
+        "ttr_matched": 0.1756,
+        "hapax_ratio": 0.5684,
+        "zipf_alpha": 1.0349,
+        "zipf_r2": 0.9943,
+        "heaps_beta": 0.7874,
+        "heaps_k": 1.79,
+        "heaps_r2": 0.9987,
+        "wordlen_mean": 4.5751,
+        "wordlen_std": 2.5129,
+        "wordlen_var": 6.3147,
+        "wordlen_fano": 1.3802,
+        "wordlen_skew": 0.8457,
+        "binom_best_n": 25,
+        "binom_best_p": 0.183,
+        "binom_tvd": 0.2077,
+        "length_pmf": {
+          "1": 0.03028,
+          "2": 0.23266,
+          "3": 0.15576,
+          "4": 0.14964,
+          "5": 0.1056,
+          "6": 0.09959,
+          "7": 0.08354,
+          "8": 0.06488,
+          "9": 0.03652,
+          "10": 0.01997,
+          "11": 0.00999,
+          "12": 0.00755,
+          "13": 0.00189,
+          "14": 0.00145,
+          "15": 0.00049
+        }
+      }
+    },
+    "german": {
+      "entropy": {
+        "n_chars": 179307,
+        "alphabet_size": 27,
+        "h0": 4.7549,
+        "h1": 4.0571,
+        "h2": 3.1611
+      },
+      "entropy_nospace": {
+        "n_chars": 148628,
+        "alphabet_size": 26,
+        "h0": 4.7004,
+        "h1": 4.098,
+        "h2": 3.3931
+      },
+      "lexical": {
+        "n_tokens": 30680,
+        "n_types": 6235,
+        "ttr_matched": 0.2062,
+        "hapax_ratio": 0.6277,
+        "zipf_alpha": 0.997,
+        "zipf_r2": 0.9905,
+        "heaps_beta": 0.774,
+        "heaps_k": 2.48,
+        "heaps_r2": 0.9975,
+        "wordlen_mean": 4.8445,
+        "wordlen_std": 2.4706,
+        "wordlen_var": 6.1036,
+        "wordlen_fano": 1.2599,
+        "wordlen_skew": 1.5579,
+        "binom_best_n": 31,
+        "binom_best_p": 0.1563,
+        "binom_tvd": 0.1882,
+        "length_pmf": {
+          "1": 0.00183,
+          "2": 0.08286,
+          "3": 0.29254,
+          "4": 0.17301,
+          "5": 0.15003,
+          "6": 0.11594,
+          "7": 0.05561,
+          "8": 0.04293,
+          "9": 0.0278,
+          "10": 0.01812,
+          "11": 0.01206,
+          "12": 0.00851,
+          "13": 0.00473,
+          "14": 0.01183,
+          "15": 0.00114
+        }
+      }
+    },
+    "hebrew_abjad": {
+      "entropy": {
+        "n_chars": 179092,
+        "alphabet_size": 23,
+        "h0": 4.5236,
+        "h1": 3.9495,
+        "h2": 3.5209
+      },
+      "entropy_nospace": {
+        "n_chars": 141738,
+        "alphabet_size": 22,
+        "h0": 4.4594,
+        "h1": 4.0569,
+        "h2": 3.799
+      },
+      "lexical": {
+        "n_tokens": 37355,
+        "n_types": 7695,
+        "ttr_matched": 0.2237,
+        "hapax_ratio": 0.5575,
+        "zipf_alpha": 0.8825,
+        "zipf_r2": 0.9925,
+        "heaps_beta": 0.8458,
+        "heaps_k": 1.17,
+        "heaps_r2": 0.9978,
+        "wordlen_mean": 3.7944,
+        "wordlen_std": 1.203,
+        "wordlen_var": 1.4473,
+        "wordlen_fano": 0.3814,
+        "wordlen_skew": 0.3348,
+        "binom_best_n": 6,
+        "binom_best_p": 0.6324,
+        "binom_tvd": 0.0668,
+        "length_pmf": {
+          "1": 0.0,
+          "2": 0.15928,
+          "3": 0.25218,
+          "4": 0.32105,
+          "5": 0.18734,
+          "6": 0.06486,
+          "7": 0.01344,
+          "8": 0.00155,
+          "9": 0.00027,
+          "10": 3e-05
+        }
+      }
+    },
+    "italian": {
+      "entropy": {
+        "n_chars": 191319,
+        "alphabet_size": 24,
+        "h0": 4.585,
+        "h1": 3.9419,
+        "h2": 3.0924
+      },
+      "entropy_nospace": {
+        "n_chars": 153893,
+        "alphabet_size": 23,
+        "h0": 4.5236,
+        "h1": 4.014,
+        "h2": 3.386
+      },
+      "lexical": {
+        "n_tokens": 37427,
+        "n_types": 7298,
+        "ttr_matched": 0.2136,
+        "hapax_ratio": 0.6236,
+        "zipf_alpha": 1.0123,
+        "zipf_r2": 0.9959,
+        "heaps_beta": 0.7913,
+        "heaps_k": 2.05,
+        "heaps_r2": 0.9985,
+        "wordlen_mean": 4.1118,
+        "wordlen_std": 2.223,
+        "wordlen_var": 4.9418,
+        "wordlen_fano": 1.2019,
+        "wordlen_skew": 0.6606,
+        "binom_best_n": 23,
+        "binom_best_p": 0.1788,
+        "binom_tvd": 0.1589,
+        "length_pmf": {
+          "1": 0.08999,
+          "2": 0.2021,
+          "3": 0.1861,
+          "4": 0.1002,
+          "5": 0.16555,
+          "6": 0.10452,
+          "7": 0.07126,
+          "8": 0.04328,
+          "9": 0.02065,
+          "10": 0.01005,
+          "11": 0.00414,
+          "12": 0.00166,
+          "13": 0.00037,
+          "14": 5e-05,
+          "15": 8e-05
+        }
+      }
+    },
+    "latin": {
+      "entropy": {
+        "n_chars": 143898,
+        "alphabet_size": 25,
+        "h0": 4.6439,
+        "h1": 4.0112,
+        "h2": 3.2969
+      },
+      "entropy_nospace": {
+        "n_chars": 123354,
+        "alphabet_size": 24,
+        "h0": 4.585,
+        "h1": 3.9893,
+        "h2": 3.4485
+      },
+      "lexical": {
+        "n_tokens": 20545,
+        "n_types": 5687,
+        "ttr_matched": 0.2768,
+        "hapax_ratio": 0.6075,
+        "zipf_alpha": 0.8556,
+        "zipf_r2": 0.9894,
+        "heaps_beta": 0.8014,
+        "heaps_k": 2.24,
+        "heaps_r2": 0.9985,
+        "wordlen_mean": 6.0041,
+        "wordlen_std": 2.9041,
+        "wordlen_var": 8.4339,
+        "wordlen_fano": 1.4047,
+        "wordlen_skew": 0.4124,
+        "binom_best_n": 28,
+        "binom_best_p": 0.2144,
+        "binom_tvd": 0.1936,
+        "length_pmf": {
+          "1": 0.01071,
+          "2": 0.12986,
+          "3": 0.09521,
+          "4": 0.10251,
+          "5": 0.11949,
+          "6": 0.12324,
+          "7": 0.123,
+          "8": 0.09214,
+          "9": 0.07379,
+          "10": 0.05636,
+          "11": 0.0366,
+          "12": 0.02059,
+          "13": 0.00978,
+          "14": 0.00375,
+          "15": 0.00214
+        }
+      }
+    },
+    "middle_english": {
+      "entropy": {
+        "n_chars": 183961,
+        "alphabet_size": 27,
+        "h0": 4.7549,
+        "h1": 4.0188,
+        "h2": 3.2737
+      },
+      "entropy_nospace": {
+        "n_chars": 146535,
+        "alphabet_size": 26,
+        "h0": 4.7004,
+        "h1": 4.1303,
+        "h2": 3.6142
+      },
+      "lexical": {
+        "n_tokens": 37427,
+        "n_types": 5770,
+        "ttr_matched": 0.1711,
+        "hapax_ratio": 0.5548,
+        "zipf_alpha": 1.0305,
+        "zipf_r2": 0.9947,
+        "heaps_beta": 0.7442,
+        "heaps_k": 2.22,
+        "heaps_r2": 0.9953,
+        "wordlen_mean": 3.9152,
+        "wordlen_std": 2.0914,
+        "wordlen_var": 4.3739,
+        "wordlen_fano": 1.1172,
+        "wordlen_skew": 1.0761,
+        "binom_best_n": 28,
+        "binom_best_p": 0.1398,
+        "binom_tvd": 0.1234,
+        "length_pmf": {
+          "1": 0.06442,
+          "2": 0.21824,
+          "3": 0.22401,
+          "4": 0.17848,
+          "5": 0.11868,
+          "6": 0.07463,
+          "7": 0.05207,
+          "8": 0.03343,
+          "9": 0.01798,
+          "10": 0.01023,
+          "11": 0.00481,
+          "12": 0.00184,
+          "13": 0.00069,
+          "14": 0.00035,
+          "15": 5e-05
+        }
+      }
+    },
+    "polish": {
+      "entropy": {
+        "n_chars": 205208,
+        "alphabet_size": 26,
+        "h0": 4.7004,
+        "h1": 4.2131,
+        "h2": 3.3632
+      },
+      "entropy_nospace": {
+        "n_chars": 172558,
+        "alphabet_size": 25,
+        "h0": 4.6439,
+        "h1": 4.2584,
+        "h2": 3.5721
+      },
+      "lexical": {
+        "n_tokens": 32651,
+        "n_types": 11393,
+        "ttr_matched": 0.3563,
+        "hapax_ratio": 0.6759,
+        "zipf_alpha": 0.8542,
+        "zipf_r2": 0.9959,
+        "heaps_beta": 0.8556,
+        "heaps_k": 1.78,
+        "heaps_r2": 0.998,
+        "wordlen_mean": 5.2849,
+        "wordlen_std": 2.754,
+        "wordlen_var": 7.5843,
+        "wordlen_fano": 1.4351,
+        "wordlen_skew": 0.3146,
+        "binom_best_n": 26,
+        "binom_best_p": 0.2033,
+        "binom_tvd": 0.1836,
+        "length_pmf": {
+          "1": 0.09712,
+          "2": 0.08943,
+          "3": 0.11528,
+          "4": 0.09283,
+          "5": 0.1366,
+          "6": 0.13807,
+          "7": 0.11724,
+          "8": 0.08909,
+          "9": 0.05556,
+          "10": 0.03491,
+          "11": 0.01887,
+          "12": 0.00891,
+          "13": 0.00377,
+          "14": 0.00132,
+          "15": 0.00061
+        }
+      }
+    },
+    "portuguese": {
+      "entropy": {
+        "n_chars": 203255,
+        "alphabet_size": 25,
+        "h0": 4.6439,
+        "h1": 3.9238,
+        "h2": 3.0812
+      },
+      "entropy_nospace": {
+        "n_chars": 165829,
+        "alphabet_size": 24,
+        "h0": 4.585,
+        "h1": 3.9649,
+        "h2": 3.3696
+      },
+      "lexical": {
+        "n_tokens": 37427,
+        "n_types": 6812,
+        "ttr_matched": 0.1993,
+        "hapax_ratio": 0.5561,
+        "zipf_alpha": 0.9227,
+        "zipf_r2": 0.9963,
+        "heaps_beta": 0.7822,
+        "heaps_k": 2.15,
+        "heaps_r2": 0.9984,
+        "wordlen_mean": 4.4307,
+        "wordlen_std": 2.4847,
+        "wordlen_var": 6.1738,
+        "wordlen_fano": 1.3934,
+        "wordlen_skew": 0.5695,
+        "binom_best_n": 23,
+        "binom_best_p": 0.1926,
+        "binom_tvd": 0.1806,
+        "length_pmf": {
+          "1": 0.11665,
+          "2": 0.14254,
+          "3": 0.16932,
+          "4": 0.10378,
+          "5": 0.15123,
+          "6": 0.11225,
+          "7": 0.07887,
+          "8": 0.05819,
+          "9": 0.03254,
+          "10": 0.02084,
+          "11": 0.00949,
+          "12": 0.00313,
+          "13": 0.00099,
+          "14": 0.00013,
+          "15": 5e-05
+        }
+      }
+    },
+    "spanish": {
+      "entropy": {
+        "n_chars": 199941,
+        "alphabet_size": 25,
+        "h0": 4.6439,
+        "h1": 3.9707,
+        "h2": 3.0364
+      },
+      "entropy_nospace": {
+        "n_chars": 162515,
+        "alphabet_size": 24,
+        "h0": 4.585,
+        "h1": 4.0293,
+        "h2": 3.3243
+      },
+      "lexical": {
+        "n_tokens": 37427,
+        "n_types": 5925,
+        "ttr_matched": 0.1696,
+        "hapax_ratio": 0.59,
+        "zipf_alpha": 1.0348,
+        "zipf_r2": 0.9961,
+        "heaps_beta": 0.8352,
+        "heaps_k": 1.0,
+        "heaps_r2": 0.9959,
+        "wordlen_mean": 4.3422,
+        "wordlen_std": 2.5222,
+        "wordlen_var": 6.3615,
+        "wordlen_fano": 1.4651,
+        "wordlen_skew": 0.7786,
+        "binom_best_n": 24,
+        "binom_best_p": 0.1809,
+        "binom_tvd": 0.232,
+        "length_pmf": {
+          "1": 0.07284,
+          "2": 0.23365,
+          "3": 0.1757,
+          "4": 0.09181,
+          "5": 0.1213,
+          "6": 0.09496,
+          "7": 0.08227,
+          "8": 0.0544,
+          "9": 0.0365,
+          "10": 0.02108,
+          "11": 0.00866,
+          "12": 0.00414,
+          "13": 0.0019,
+          "14": 0.00056,
+          "15": 0.00019
+        }
+      }
+    }
+  },
+  "synthetic_metrics": {
+    "monoalphabetic_latin": {
+      "entropy": {
+        "n_chars": 143898,
+        "alphabet_size": 25,
+        "h0": 4.6439,
+        "h1": 4.0112,
+        "h2": 3.2969
+      },
+      "entropy_nospace": {
+        "n_chars": 123354,
+        "alphabet_size": 24,
+        "h0": 4.585,
+        "h1": 3.9893,
+        "h2": 3.4485
+      },
+      "lexical": {
+        "n_tokens": 20545,
+        "n_types": 5687,
+        "ttr_matched": 0.2768,
+        "hapax_ratio": 0.6075,
+        "zipf_alpha": 0.8556,
+        "zipf_r2": 0.9894,
+        "heaps_beta": 0.8014,
+        "heaps_k": 2.24,
+        "heaps_r2": 0.9985,
+        "wordlen_mean": 6.0041,
+        "wordlen_std": 2.9041,
+        "wordlen_var": 8.4339,
+        "wordlen_fano": 1.4047,
+        "wordlen_skew": 0.4124,
+        "binom_best_n": 28,
+        "binom_best_p": 0.2144,
+        "binom_tvd": 0.1936,
+        "length_pmf": {
+          "1": 0.01071,
+          "2": 0.12986,
+          "3": 0.09521,
+          "4": 0.10251,
+          "5": 0.11949,
+          "6": 0.12324,
+          "7": 0.123,
+          "8": 0.09214,
+          "9": 0.07379,
+          "10": 0.05636,
+          "11": 0.0366,
+          "12": 0.02059,
+          "13": 0.00978,
+          "14": 0.00375,
+          "15": 0.00214
+        }
+      }
+    },
+    "vigenere_k5_latin": {
+      "entropy": {
+        "n_chars": 143898,
+        "alphabet_size": 27,
+        "h0": 4.7549,
+        "h1": 4.5236,
+        "h2": 4.1465
+      },
+      "entropy_nospace": {
+        "n_chars": 123354,
+        "alphabet_size": 26,
+        "h0": 4.7004,
+        "h1": 4.587,
+        "h2": 4.2744
+      },
+      "lexical": {
+        "n_tokens": 20545,
+        "n_types": 9689,
+        "ttr_matched": 0.4716,
+        "hapax_ratio": 0.7225,
+        "zipf_alpha": 0.6937,
+        "zipf_r2": 0.9819,
+        "heaps_beta": 0.8743,
+        "heaps_k": 1.84,
+        "heaps_r2": 0.9987,
+        "wordlen_mean": 6.0041,
+        "wordlen_std": 2.9041,
+        "wordlen_var": 8.4339,
+        "wordlen_fano": 1.4047,
+        "wordlen_skew": 0.4124,
+        "binom_best_n": 28,
+        "binom_best_p": 0.2144,
+        "binom_tvd": 0.1936,
+        "length_pmf": {
+          "1": 0.01071,
+          "2": 0.12986,
+          "3": 0.09521,
+          "4": 0.10251,
+          "5": 0.11949,
+          "6": 0.12324,
+          "7": 0.123,
+          "8": 0.09214,
+          "9": 0.07379,
+          "10": 0.05636,
+          "11": 0.0366,
+          "12": 0.02059,
+          "13": 0.00978,
+          "14": 0.00375,
+          "15": 0.00214
+        }
+      }
+    },
+    "vigenere_k10_latin": {
+      "entropy": {
+        "n_chars": 143898,
+        "alphabet_size": 27,
+        "h0": 4.7549,
+        "h1": 4.5701,
+        "h2": 4.3344
+      },
+      "entropy_nospace": {
+        "n_chars": 123354,
+        "alphabet_size": 26,
+        "h0": 4.7004,
+        "h1": 4.6413,
+        "h2": 4.4603
+      },
+      "lexical": {
+        "n_tokens": 20545,
+        "n_types": 11599,
+        "ttr_matched": 0.5646,
+        "hapax_ratio": 0.7692,
+        "zipf_alpha": 0.6559,
+        "zipf_r2": 0.9779,
+        "heaps_beta": 0.9097,
+        "heaps_k": 1.54,
+        "heaps_r2": 0.999,
+        "wordlen_mean": 6.0041,
+        "wordlen_std": 2.9041,
+        "wordlen_var": 8.4339,
+        "wordlen_fano": 1.4047,
+        "wordlen_skew": 0.4124,
+        "binom_best_n": 28,
+        "binom_best_p": 0.2144,
+        "binom_tvd": 0.1936,
+        "length_pmf": {
+          "1": 0.01071,
+          "2": 0.12986,
+          "3": 0.09521,
+          "4": 0.10251,
+          "5": 0.11949,
+          "6": 0.12324,
+          "7": 0.123,
+          "8": 0.09214,
+          "9": 0.07379,
+          "10": 0.05636,
+          "11": 0.0366,
+          "12": 0.02059,
+          "13": 0.00978,
+          "14": 0.00375,
+          "15": 0.00214
+        }
+      }
+    },
+    "homophonic_latin": {
+      "entropy": {
+        "n_chars": 143898,
+        "alphabet_size": 53,
+        "h0": 5.7279,
+        "h1": 5.3398,
+        "h2": 4.616
+      },
+      "entropy_nospace": {
+        "n_chars": 123354,
+        "alphabet_size": 52,
+        "h0": 5.7004,
+        "h1": 5.5391,
+        "h2": 4.987
+      },
+      "lexical": {
+        "n_tokens": 20545,
+        "n_types": 15947,
+        "ttr_matched": 0.7762,
+        "hapax_ratio": 0.9334,
+        "zipf_alpha": 0.7914,
+        "zipf_r2": 0.9496,
+        "heaps_beta": 0.9576,
+        "heaps_k": 1.21,
+        "heaps_r2": 0.9999,
+        "wordlen_mean": 6.0041,
+        "wordlen_std": 2.9041,
+        "wordlen_var": 8.4339,
+        "wordlen_fano": 1.4047,
+        "wordlen_skew": 0.4124,
+        "binom_best_n": 28,
+        "binom_best_p": 0.2144,
+        "binom_tvd": 0.1936,
+        "length_pmf": {
+          "1": 0.01071,
+          "2": 0.12986,
+          "3": 0.09521,
+          "4": 0.10251,
+          "5": 0.11949,
+          "6": 0.12324,
+          "7": 0.123,
+          "8": 0.09214,
+          "9": 0.07379,
+          "10": 0.05636,
+          "11": 0.0366,
+          "12": 0.02059,
+          "13": 0.00978,
+          "14": 0.00375,
+          "15": 0.00214
+        }
+      }
+    },
+    "verbose_naibbe_latin": {
+      "entropy": {
+        "n_chars": 279619,
+        "alphabet_size": 17,
+        "h0": 4.0875,
+        "h1": 3.7042,
+        "h2": 2.0307
+      },
+      "entropy_nospace": {
+        "n_chars": 231736,
+        "alphabet_size": 16,
+        "h0": 4.0,
+        "h1": 3.6726,
+        "h2": 2.323
+      },
+      "lexical": {
+        "n_tokens": 47884,
+        "n_types": 915,
+        "ttr_matched": 0.0286,
+        "hapax_ratio": 0.1235,
+        "zipf_alpha": 1.5334,
+        "zipf_r2": 0.7983,
+        "heaps_beta": 0.4715,
+        "heaps_k": 9.94,
+        "heaps_r2": 0.945,
+        "wordlen_mean": 4.8395,
+        "wordlen_std": 1.5189,
+        "wordlen_var": 2.3071,
+        "wordlen_fano": 0.4767,
+        "wordlen_skew": -0.1706,
+        "binom_best_n": 9,
+        "binom_best_p": 0.5377,
+        "binom_tvd": 0.0793,
+        "length_pmf": {
+          "1": 0.01069,
+          "2": 0.05238,
+          "3": 0.16262,
+          "4": 0.15239,
+          "5": 0.25827,
+          "6": 0.23856,
+          "7": 0.10022,
+          "8": 0.02143,
+          "9": 0.00345
+        }
+      }
+    },
+    "abjad_vowelstrip_latin": {
+      "entropy": {
+        "n_chars": 87761,
+        "alphabet_size": 20,
+        "h0": 4.3219,
+        "h1": 3.5434,
+        "h2": 3.1036
+      },
+      "entropy_nospace": {
+        "n_chars": 67512,
+        "alphabet_size": 19,
+        "h0": 4.2479,
+        "h1": 3.5932,
+        "h2": 3.3946
+      },
+      "lexical": {
+        "n_tokens": 20250,
+        "n_types": 4042,
+        "ttr_matched": 0.1996,
+        "hapax_ratio": 0.5468,
+        "zipf_alpha": 0.9306,
+        "zipf_r2": 0.9918,
+        "heaps_beta": 0.759,
+        "heaps_k": 2.48,
+        "heaps_r2": 0.9981,
+        "wordlen_mean": 3.3339,
+        "wordlen_std": 1.7873,
+        "wordlen_var": 3.1943,
+        "wordlen_fano": 0.9581,
+        "wordlen_skew": 0.533,
+        "binom_best_n": 18,
+        "binom_best_p": 0.1852,
+        "binom_tvd": 0.1053,
+        "length_pmf": {
+          "1": 0.18444,
+          "2": 0.18775,
+          "3": 0.18573,
+          "4": 0.18943,
+          "5": 0.12988,
+          "6": 0.07141,
+          "7": 0.03437,
+          "8": 0.01314,
+          "9": 0.00296,
+          "10": 0.00089
+        }
+      }
+    },
+    "rugg_cardan_grille_hoax": {
+      "entropy": {
+        "n_chars": 228434,
+        "alphabet_size": 17,
+        "h0": 4.0875,
+        "h1": 3.8403,
+        "h2": 2.3221
+      },
+      "entropy_nospace": {
+        "n_chars": 191008,
+        "alphabet_size": 16,
+        "h0": 4.0,
+        "h1": 3.8233,
+        "h2": 2.5977
+      },
+      "lexical": {
+        "n_tokens": 37427,
+        "n_types": 494,
+        "ttr_matched": 0.0165,
+        "hapax_ratio": 0.0,
+        "zipf_alpha": 0.3154,
+        "zipf_r2": 0.9608,
+        "heaps_beta": 0.3433,
+        "heaps_k": 24.42,
+        "heaps_r2": 0.7943,
+        "wordlen_mean": 5.1035,
+        "wordlen_std": 1.3659,
+        "wordlen_var": 1.8656,
+        "wordlen_fano": 0.3655,
+        "wordlen_skew": -0.1596,
+        "binom_best_n": 8,
+        "binom_best_p": 0.6379,
+        "binom_tvd": 0.0261,
+        "length_pmf": {
+          "1": 0.00449,
+          "2": 0.03025,
+          "3": 0.08216,
+          "4": 0.19967,
+          "5": 0.28145,
+          "6": 0.26128,
+          "7": 0.11342,
+          "8": 0.02108,
+          "9": 0.0062
+        }
+      }
+    }
+  },
+  "currier_anomalies": {
+    "voynich": {
+      "n_lines_ge4": 3880,
+      "n_words_in_lines": 33469,
+      "word_position_mi": {
+        "observed_bits": 0.483458,
+        "null_mean_bits": 0.254884,
+        "null_std_bits": 0.002619,
+        "excess_bits": 0.228574,
+        "z_score": 87.27,
+        "p_value": 9.999000099990002e-05,
+        "n_perm": 10000
+      },
+      "first_char_initial_mi": {
+        "observed_bits": 0.080822,
+        "null_mean_bits": 0.000683,
+        "null_std_bits": 0.000191,
+        "excess_bits": 0.080139,
+        "z_score": 420.55,
+        "p_value": 9.999000099990002e-05,
+        "n_perm": 10000
+      },
+      "last_char_final_mi": {
+        "observed_bits": 0.049958,
+        "null_mean_bits": 0.000495,
+        "null_std_bits": 0.000143,
+        "excess_bits": 0.049463,
+        "z_score": 347.0,
+        "p_value": 9.999000099990002e-05,
+        "n_perm": 10000
+      },
+      "line_initial_char_profile": {
+        "o": {
+          "line_initial_rate": 0.1312,
+          "overall_rate": 0.2046,
+          "enrichment": 0.641
+        },
+        "c": {
+          "line_initial_rate": 0.0369,
+          "overall_rate": 0.1852,
+          "enrichment": 0.199
+        },
+        "q": {
+          "line_initial_rate": 0.1309,
+          "overall_rate": 0.1563,
+          "enrichment": 0.838
+        },
+        "s": {
+          "line_initial_rate": 0.1485,
+          "overall_rate": 0.1199,
+          "enrichment": 1.238
+        },
+        "d": {
+          "line_initial_rate": 0.1541,
+          "overall_rate": 0.0914,
+          "enrichment": 1.686
+        },
+        "a": {
+          "line_initial_rate": 0.0036,
+          "overall_rate": 0.0531,
+          "enrichment": 0.068
+        },
+        "y": {
+          "line_initial_rate": 0.1454,
+          "overall_rate": 0.0469,
+          "enrichment": 3.097
+        },
+        "l": {
+          "line_initial_rate": 0.0175,
+          "overall_rate": 0.0416,
+          "enrichment": 0.421
+        },
+        "k": {
+          "line_initial_rate": 0.0263,
+          "overall_rate": 0.0354,
+          "enrichment": 0.742
+        },
+        "t": {
+          "line_initial_rate": 0.0974,
+          "overall_rate": 0.0281,
+          "enrichment": 3.469
+        },
+        "p": {
+          "line_initial_rate": 0.0959,
+          "overall_rate": 0.0156,
+          "enrichment": 6.136
+        },
+        "r": {
+          "line_initial_rate": 0.0031,
+          "overall_rate": 0.0143,
+          "enrichment": 0.216
+        }
+      },
+      "line_final_char_profile": {
+        "y": {
+          "line_final_rate": 0.392,
+          "overall_rate": 0.408,
+          "enrichment": 0.961
+        },
+        "n": {
+          "line_final_rate": 0.1505,
+          "overall_rate": 0.1644,
+          "enrichment": 0.916
+        },
+        "l": {
+          "line_final_rate": 0.1106,
+          "overall_rate": 0.1563,
+          "enrichment": 0.707
+        },
+        "r": {
+          "line_final_rate": 0.0853,
+          "overall_rate": 0.1502,
+          "enrichment": 0.568
+        },
+        "o": {
+          "line_final_rate": 0.0129,
+          "overall_rate": 0.033,
+          "enrichment": 0.391
+        },
+        "s": {
+          "line_final_rate": 0.0332,
+          "overall_rate": 0.0312,
+          "enrichment": 1.067
+        },
+        "m": {
+          "line_final_rate": 0.159,
+          "overall_rate": 0.0259,
+          "enrichment": 6.146
+        },
+        "d": {
+          "line_final_rate": 0.0263,
+          "overall_rate": 0.0155,
+          "enrichment": 1.695
+        },
+        "g": {
+          "line_final_rate": 0.0222,
+          "overall_rate": 0.0032,
+          "enrichment": 6.933
+        },
+        "e": {
+          "line_final_rate": 0.0003,
+          "overall_rate": 0.0024,
+          "enrichment": 0.109
+        },
+        "k": {
+          "line_final_rate": 0.0003,
+          "overall_rate": 0.0022,
+          "enrichment": 0.117
+        },
+        "t": {
+          "line_final_rate": 0.0008,
+          "overall_rate": 0.0018,
+          "enrichment": 0.424
+        }
+      },
+      "paragraph_initial_gallows": {
+        "para_initial_total": 740,
+        "para_initial_gallows": 610,
+        "para_initial_rate": 0.8243,
+        "non_para_initial_rate": 0.0654,
+        "odds_ratio": 67.02,
+        "fisher_p": 0.0,
+        "perm_p": 9.999000099990002e-05,
+        "n_perm": 10000
+      },
+      "adjacent_repeat_within_line": 0.00909,
+      "adjacent_repeat_cross_line": 0.00155
+    },
+    "latin_control": {
+      "n_lines_ge4": 2574,
+      "n_words_in_lines": 20539,
+      "word_position_mi": {
+        "observed_bits": 0.338635,
+        "null_mean_bits": 0.33932,
+        "null_std_bits": 0.003556,
+        "excess_bits": -0.000685,
+        "z_score": -0.19,
+        "p_value": 0.5731426857314269,
+        "n_perm": 10000
+      },
+      "first_char_initial_mi": {
+        "observed_bits": 0.001113,
+        "null_mean_bits": 0.000773,
+        "null_std_bits": 0.000233,
+        "excess_bits": 0.00034,
+        "z_score": 1.46,
+        "p_value": 0.07989201079892011,
+        "n_perm": 10000
+      },
+      "last_char_final_mi": {
+        "observed_bits": 0.001213,
+        "null_mean_bits": 0.000726,
+        "null_std_bits": 0.000222,
+        "excess_bits": 0.000487,
+        "z_score": 2.19,
+        "p_value": 0.024797520247975203,
+        "n_perm": 10000
+      },
+      "line_initial_char_profile": {
+        "c": {
+          "line_initial_rate": 0.0979,
+          "overall_rate": 0.1022,
+          "enrichment": 0.958
+        },
+        "e": {
+          "line_initial_rate": 0.0967,
+          "overall_rate": 0.1019,
+          "enrichment": 0.949
+        },
+        "a": {
+          "line_initial_rate": 0.1053,
+          "overall_rate": 0.0979,
+          "enrichment": 1.075
+        },
+        "p": {
+          "line_initial_rate": 0.0851,
+          "overall_rate": 0.0883,
+          "enrichment": 0.964
+        },
+        "i": {
+          "line_initial_rate": 0.0831,
+          "overall_rate": 0.0869,
+          "enrichment": 0.957
+        },
+        "s": {
+          "line_initial_rate": 0.0796,
+          "overall_rate": 0.075,
+          "enrichment": 1.062
+        },
+        "q": {
+          "line_initial_rate": 0.0474,
+          "overall_rate": 0.0519,
+          "enrichment": 0.912
+        },
+        "n": {
+          "line_initial_rate": 0.0497,
+          "overall_rate": 0.0471,
+          "enrichment": 1.056
+        },
+        "d": {
+          "line_initial_rate": 0.0396,
+          "overall_rate": 0.04,
+          "enrichment": 0.991
+        },
+        "m": {
+          "line_initial_rate": 0.035,
+          "overall_rate": 0.0394,
+          "enrichment": 0.888
+        },
+        "r": {
+          "line_initial_rate": 0.0396,
+          "overall_rate": 0.0385,
+          "enrichment": 1.029
+        },
+        "f": {
+          "line_initial_rate": 0.0408,
+          "overall_rate": 0.0354,
+          "enrichment": 1.151
+        }
+      },
+      "line_final_char_profile": {
+        "s": {
+          "line_final_rate": 0.1845,
+          "overall_rate": 0.1994,
+          "enrichment": 0.926
+        },
+        "m": {
+          "line_final_rate": 0.1624,
+          "overall_rate": 0.157,
+          "enrichment": 1.034
+        },
+        "e": {
+          "line_final_rate": 0.1449,
+          "overall_rate": 0.1486,
+          "enrichment": 0.975
+        },
+        "t": {
+          "line_final_rate": 0.1535,
+          "overall_rate": 0.1476,
+          "enrichment": 1.04
+        },
+        "i": {
+          "line_final_rate": 0.087,
+          "overall_rate": 0.0842,
+          "enrichment": 1.034
+        },
+        "a": {
+          "line_final_rate": 0.066,
+          "overall_rate": 0.0612,
+          "enrichment": 1.08
+        },
+        "o": {
+          "line_final_rate": 0.0563,
+          "overall_rate": 0.0504,
+          "enrichment": 1.118
+        },
+        "n": {
+          "line_final_rate": 0.0369,
+          "overall_rate": 0.0378,
+          "enrichment": 0.976
+        },
+        "r": {
+          "line_final_rate": 0.0256,
+          "overall_rate": 0.035,
+          "enrichment": 0.732
+        },
+        "d": {
+          "line_final_rate": 0.0315,
+          "overall_rate": 0.0345,
+          "enrichment": 0.912
+        },
+        "c": {
+          "line_final_rate": 0.0155,
+          "overall_rate": 0.0125,
+          "enrichment": 1.242
+        },
+        "x": {
+          "line_final_rate": 0.0144,
+          "overall_rate": 0.0118,
+          "enrichment": 1.22
+        }
+      },
+      "paragraph_initial_gallows": null,
+      "adjacent_repeat_within_line": 0.0,
+      "adjacent_repeat_cross_line": 0.0
+    },
+    "english_control": {
+      "n_lines_ge4": 3880,
+      "n_words_in_lines": 33469,
+      "word_position_mi": {
+        "observed_bits": 0.148882,
+        "null_mean_bits": 0.147611,
+        "null_std_bits": 0.002028,
+        "excess_bits": 0.001271,
+        "z_score": 0.63,
+        "p_value": 0.26107389261073893,
+        "n_perm": 10000
+      },
+      "first_char_initial_mi": {
+        "observed_bits": 0.000596,
+        "null_mean_bits": 0.000522,
+        "null_std_bits": 0.000149,
+        "excess_bits": 7.4e-05,
+        "z_score": 0.5,
+        "p_value": 0.27997200279972,
+        "n_perm": 10000
+      },
+      "last_char_final_mi": {
+        "observed_bits": 0.000522,
+        "null_mean_bits": 0.00051,
+        "null_std_bits": 0.000147,
+        "excess_bits": 1.2e-05,
+        "z_score": 0.08,
+        "p_value": 0.42675732426757323,
+        "n_perm": 10000
+      },
+      "line_initial_char_profile": {
+        "t": {
+          "line_initial_rate": 0.1209,
+          "overall_rate": 0.1304,
+          "enrichment": 0.927
+        },
+        "a": {
+          "line_initial_rate": 0.1085,
+          "overall_rate": 0.1164,
+          "enrichment": 0.932
+        },
+        "h": {
+          "line_initial_rate": 0.0905,
+          "overall_rate": 0.0814,
+          "enrichment": 1.112
+        },
+        "i": {
+          "line_initial_rate": 0.0768,
+          "overall_rate": 0.0756,
+          "enrichment": 1.016
+        },
+        "w": {
+          "line_initial_rate": 0.0665,
+          "overall_rate": 0.067,
+          "enrichment": 0.993
+        },
+        "s": {
+          "line_initial_rate": 0.0727,
+          "overall_rate": 0.0665,
+          "enrichment": 1.092
+        },
+        "o": {
+          "line_initial_rate": 0.0593,
+          "overall_rate": 0.0587,
+          "enrichment": 1.011
+        },
+        "m": {
+          "line_initial_rate": 0.058,
+          "overall_rate": 0.0573,
+          "enrichment": 1.012
+        },
+        "b": {
+          "line_initial_rate": 0.0515,
+          "overall_rate": 0.0528,
+          "enrichment": 0.976
+        },
+        "c": {
+          "line_initial_rate": 0.0436,
+          "overall_rate": 0.0408,
+          "enrichment": 1.067
+        },
+        "d": {
+          "line_initial_rate": 0.0314,
+          "overall_rate": 0.0342,
+          "enrichment": 0.919
+        },
+        "f": {
+          "line_initial_rate": 0.0296,
+          "overall_rate": 0.0323,
+          "enrichment": 0.919
+        }
+      },
+      "line_final_char_profile": {
+        "e": {
+          "line_final_rate": 0.1716,
+          "overall_rate": 0.1786,
+          "enrichment": 0.961
+        },
+        "d": {
+          "line_final_rate": 0.1131,
+          "overall_rate": 0.1084,
+          "enrichment": 1.044
+        },
+        "s": {
+          "line_final_rate": 0.1134,
+          "overall_rate": 0.1072,
+          "enrichment": 1.058
+        },
+        "t": {
+          "line_final_rate": 0.107,
+          "overall_rate": 0.1064,
+          "enrichment": 1.005
+        },
+        "r": {
+          "line_final_rate": 0.0784,
+          "overall_rate": 0.0788,
+          "enrichment": 0.994
+        },
+        "y": {
+          "line_final_rate": 0.0843,
+          "overall_rate": 0.0764,
+          "enrichment": 1.103
+        },
+        "n": {
+          "line_final_rate": 0.0698,
+          "overall_rate": 0.0752,
+          "enrichment": 0.928
+        },
+        "o": {
+          "line_final_rate": 0.0567,
+          "overall_rate": 0.0509,
+          "enrichment": 1.114
+        },
+        "f": {
+          "line_final_rate": 0.0371,
+          "overall_rate": 0.0392,
+          "enrichment": 0.947
+        },
+        "h": {
+          "line_final_rate": 0.0317,
+          "overall_rate": 0.0346,
+          "enrichment": 0.915
+        },
+        "g": {
+          "line_final_rate": 0.0281,
+          "overall_rate": 0.0312,
+          "enrichment": 0.9
+        },
+        "l": {
+          "line_final_rate": 0.0216,
+          "overall_rate": 0.0232,
+          "enrichment": 0.931
+        }
+      },
+      "paragraph_initial_gallows": null,
+      "adjacent_repeat_within_line": 0.00051,
+      "adjacent_repeat_cross_line": 0.00052
+    }
+  },
+  "section_coherence": {
+    "voynich_4_sections": {
+      "sections": [
+        "Herbal",
+        "Balneological",
+        "Astronomical",
+        "Recipes"
+      ],
+      "section_folio_counts": {
+        "Herbal": 128,
+        "Balneological": 19,
+        "Astronomical": 30,
+        "Recipes": 25
+      },
+      "n_folios": 202,
+      "cv_folds": 5,
+      "cv_accuracy": 0.9257,
+      "cv_macro_f1": 0.9053,
+      "null_acc_mean": 0.6304,
+      "null_acc_std": 0.005,
+      "cv_z_score": 59.49,
+      "cv_p_value": 0.000999000999000999,
+      "n_perm": 1000,
+      "kmeans_nmi": 0.5028,
+      "section_similarity_matrix": [
+        [
+          1.0,
+          0.4533,
+          0.5313,
+          0.5561
+        ],
+        [
+          0.4533,
+          1.0,
+          0.3845,
+          0.725
+        ],
+        [
+          0.5313,
+          0.3845,
+          1.0,
+          0.5716
+        ],
+        [
+          0.5561,
+          0.725,
+          0.5716,
+          1.0
+        ]
+      ],
+      "top_distinctive_words": {
+        "Herbal": [
+          "chor",
+          "cthy",
+          "daiin",
+          "chol",
+          "shor",
+          "sho",
+          "cthol",
+          "qotchy"
+        ],
+        "Balneological": [
+          "qol",
+          "qokain",
+          "shedy",
+          "qokedy",
+          "qokeedy",
+          "chedy",
+          "qokal",
+          "qotedy"
+        ],
+        "Astronomical": [
+          "oteos",
+          "oteey",
+          "oteody",
+          "ar",
+          "okeo",
+          "al",
+          "oteo",
+          "oteeos"
+        ],
+        "Recipes": [
+          "qokeedy",
+          "al",
+          "qokaiin",
+          "qokeey",
+          "lkaiin",
+          "chedy",
+          "qokain",
+          "raiin"
+        ]
+      }
+    },
+    "voynich_5_sections": {
+      "sections": [
+        "Herbal",
+        "Balneological",
+        "Astronomical",
+        "Pharmaceutical",
+        "Recipes"
+      ],
+      "section_folio_counts": {
+        "Herbal": 128,
+        "Balneological": 19,
+        "Astronomical": 30,
+        "Pharmaceutical": 16,
+        "Recipes": 25
+      },
+      "n_folios": 218,
+      "cv_folds": 5,
+      "cv_accuracy": 0.8945,
+      "cv_macro_f1": 0.848,
+      "null_acc_mean": 0.5826,
+      "null_acc_std": 0.0057,
+      "cv_z_score": 54.71,
+      "cv_p_value": 0.000999000999000999,
+      "n_perm": 1000,
+      "kmeans_nmi": 0.4351,
+      "section_similarity_matrix": [
+        [
+          1.0,
+          0.4503,
+          0.5277,
+          0.5864,
+          0.5527
+        ],
+        [
+          0.4503,
+          1.0,
+          0.3808,
+          0.3641,
+          0.7255
+        ],
+        [
+          0.5277,
+          0.3808,
+          1.0,
+          0.5006,
+          0.567
+        ],
+        [
+          0.5864,
+          0.3641,
+          0.5006,
+          1.0,
+          0.471
+        ],
+        [
+          0.5527,
+          0.7255,
+          0.567,
+          0.471,
+          1.0
+        ]
+      ],
+      "top_distinctive_words": {
+        "Herbal": [
+          "cthy",
+          "chor",
+          "daiin",
+          "sho",
+          "shor",
+          "qotchy",
+          "cthor",
+          "chol"
+        ],
+        "Balneological": [
+          "qol",
+          "qokain",
+          "shedy",
+          "qokedy",
+          "qokeedy",
+          "chedy",
+          "qokal",
+          "qotedy"
+        ],
+        "Astronomical": [
+          "oteos",
+          "oteey",
+          "ar",
+          "oteody",
+          "al",
+          "oteo",
+          "okeo",
+          "otey"
+        ],
+        "Pharmaceutical": [
+          "qokeol",
+          "okeol",
+          "qokeody",
+          "cheol",
+          "okol",
+          "sheol",
+          "ctheol",
+          "qoor"
+        ],
+        "Recipes": [
+          "qokeedy",
+          "qokaiin",
+          "al",
+          "chedy",
+          "lkaiin",
+          "qokain",
+          "oteedy",
+          "lchedy"
+        ]
+      }
+    },
+    "voynich_currier_B_only": {
+      "sections": [
+        "Herbal",
+        "Balneological",
+        "Recipes"
+      ],
+      "section_folio_counts": {
+        "Herbal": 32,
+        "Balneological": 19,
+        "Recipes": 23
+      },
+      "n_folios": 74,
+      "cv_folds": 5,
+      "cv_accuracy": 1.0,
+      "cv_macro_f1": 1.0,
+      "null_acc_mean": 0.3663,
+      "null_acc_std": 0.0559,
+      "cv_z_score": 11.33,
+      "cv_p_value": 0.000999000999000999,
+      "n_perm": 1000,
+      "kmeans_nmi": 0.5409,
+      "section_similarity_matrix": [
+        [
+          1.0,
+          0.5903,
+          0.6498
+        ],
+        [
+          0.5903,
+          1.0,
+          0.6994
+        ],
+        [
+          0.6498,
+          0.6994,
+          1.0
+        ]
+      ],
+      "top_distinctive_words": {
+        "Herbal": [
+          "kchdy",
+          "chdy",
+          "ody",
+          "ykar",
+          "okam",
+          "cheky",
+          "or",
+          "shdy"
+        ],
+        "Balneological": [
+          "qol",
+          "qokain",
+          "sol",
+          "shey",
+          "shedy",
+          "qokal",
+          "qoky",
+          "qokeedy"
+        ],
+        "Recipes": [
+          "al",
+          "cheo",
+          "l",
+          "okeey",
+          "lkaiin",
+          "oteey",
+          "lkeey",
+          "otaiin"
+        ]
+      }
+    },
+    "rugg_cardan_grille_hoax": {
+      "sections": [
+        "Herbal",
+        "Balneological",
+        "Astronomical",
+        "Recipes"
+      ],
+      "section_folio_counts": {
+        "Herbal": 45,
+        "Balneological": 45,
+        "Astronomical": 45,
+        "Recipes": 45
+      },
+      "n_folios": 180,
+      "cv_folds": 5,
+      "cv_accuracy": 0.2056,
+      "cv_macro_f1": 0.2068,
+      "null_acc_mean": 0.2396,
+      "null_acc_std": 0.0389,
+      "cv_z_score": -0.87,
+      "cv_p_value": 0.8341658341658341,
+      "n_perm": 1000,
+      "kmeans_nmi": 0.017,
+      "section_similarity_matrix": [
+        [
+          1.0,
+          0.9521,
+          0.9642,
+          0.952
+        ],
+        [
+          0.9521,
+          1.0,
+          0.9605,
+          0.9561
+        ],
+        [
+          0.9642,
+          0.9605,
+          1.0,
+          0.9602
+        ],
+        [
+          0.952,
+          0.9561,
+          0.9602,
+          1.0
+        ]
+      ],
+      "top_distinctive_words": {
+        "Herbal": [
+          "a",
+          "ottam",
+          "qoshaiin",
+          "oltol",
+          "qoai",
+          "otaiam",
+          "sh",
+          "oledey"
+        ],
+        "Balneological": [
+          "ytaiin",
+          "qoa",
+          "qokalol",
+          "ololar",
+          "k",
+          "yedin",
+          "ooral",
+          "yay"
+        ],
+        "Astronomical": [
+          "chorar",
+          "dshdy",
+          "chaiin",
+          "oteeal",
+          "qokeol",
+          "ykey",
+          "ottal",
+          "daaiol"
+        ],
+        "Recipes": [
+          "dory",
+          "ololin",
+          "ar",
+          "shtin",
+          "qooaiin",
+          "chaaiin",
+          "okeiin",
+          "deor"
+        ]
+      }
+    },
+    "vigenere_k10_control": {
+      "sections": [
+        "TopicA",
+        "TopicB",
+        "TopicC",
+        "TopicD"
+      ],
+      "section_folio_counts": {
+        "TopicA": 35,
+        "TopicB": 35,
+        "TopicC": 35,
+        "TopicD": 35
+      },
+      "n_folios": 140,
+      "cv_folds": 5,
+      "cv_accuracy": 1.0,
+      "cv_macro_f1": 1.0,
+      "null_acc_mean": 0.2291,
+      "null_acc_std": 0.0446,
+      "cv_z_score": 17.29,
+      "cv_p_value": 0.001996007984031936,
+      "n_perm": 500,
+      "kmeans_nmi": 1.0,
+      "section_similarity_matrix": [
+        [
+          1.0,
+          0.1668,
+          0.1859,
+          0.0534
+        ],
+        [
+          0.1668,
+          1.0,
+          0.2466,
+          0.0399
+        ],
+        [
+          0.1859,
+          0.2466,
+          1.0,
+          0.0485
+        ],
+        [
+          0.0534,
+          0.0399,
+          0.0485,
+          1.0
+        ]
+      ],
+      "top_distinctive_words": {
+        "TopicA": [
+          "ob",
+          "opcb",
+          "ck",
+          "ohwf",
+          "eb",
+          "ir",
+          "limq",
+          "vv"
+        ],
+        "TopicB": [
+          "c",
+          "s",
+          "g",
+          "gfz",
+          "jri",
+          "ppg",
+          "eoo",
+          "r"
+        ],
+        "TopicC": [
+          "ys",
+          "hc",
+          "lg",
+          "qm",
+          "ko",
+          "tg",
+          "ni",
+          "il"
+        ],
+        "TopicD": [
+          "erb",
+          "pbb",
+          "bds",
+          "yly",
+          "bzf",
+          "wun",
+          "hvf",
+          "ilq"
+        ]
+      }
+    },
+    "verbose_naibbe_control": {
+      "sections": [
+        "TopicA",
+        "TopicB",
+        "TopicC",
+        "TopicD"
+      ],
+      "section_folio_counts": {
+        "TopicA": 35,
+        "TopicB": 35,
+        "TopicC": 35,
+        "TopicD": 35
+      },
+      "n_folios": 140,
+      "cv_folds": 5,
+      "cv_accuracy": 0.9357,
+      "cv_macro_f1": 0.9355,
+      "null_acc_mean": 0.2347,
+      "null_acc_std": 0.0439,
+      "cv_z_score": 15.98,
+      "cv_p_value": 0.001996007984031936,
+      "n_perm": 500,
+      "kmeans_nmi": 0.8523,
+      "section_similarity_matrix": [
+        [
+          1.0,
+          0.5924,
+          0.4729,
+          0.312
+        ],
+        [
+          0.5924,
+          1.0,
+          0.5579,
+          0.3231
+        ],
+        [
+          0.4729,
+          0.5579,
+          1.0,
+          0.4036
+        ],
+        [
+          0.312,
+          0.3231,
+          0.4036,
+          1.0
+        ]
+      ],
+      "top_distinctive_words": {
+        "TopicA": [
+          "ary",
+          "siin",
+          "ss",
+          "cheks",
+          "char",
+          "sedal",
+          "oetaiin",
+          "seeol"
+        ],
+        "TopicB": [
+          "shal",
+          "day",
+          "ty",
+          "qoy",
+          "oty",
+          "qokal",
+          "yal",
+          "chaial"
+        ],
+        "TopicC": [
+          "yetiin",
+          "datol",
+          "che",
+          "yiin",
+          "she",
+          "shtol",
+          "shiin",
+          "san"
+        ],
+        "TopicD": [
+          "aiy",
+          "oledor",
+          "oko",
+          "daaiin",
+          "sedor",
+          "skin",
+          "qool",
+          "qooey"
+        ]
+      }
+    }
+  },
+  "theory_falsification_scorecard": [
+    {
+      "id": "T1_monoalphabetic",
+      "name": "Simple Monoalphabetic Substitution (Latin/European)",
+      "verdict": "FALSIFIED",
+      "h2_match": "FAIL",
+      "wordlen_match": "FAIL",
+      "zipf_heaps_match": "PASS",
+      "currier_line_match": "FAIL",
+      "gallows_match": "FAIL",
+      "section_coherence_match": "PASS",
+      "score": "2/6",
+      "evidence": "Bijection preserves h2 exactly: Latin monoalphabetic h2=3.297 bits vs Voynich h2=2.157 bits (all 12 natural languages: 3.04-3.52 bits). Also fails binomial word-length variance and Currier line-boundary MI."
+    },
+    {
+      "id": "T2_polyalphabetic_vigenere",
+      "name": "Polyalphabetic / Vigenere Cipher",
+      "verdict": "FALSIFIED",
+      "h2_match": "FAIL",
+      "wordlen_match": "FAIL",
+      "zipf_heaps_match": "FAIL",
+      "currier_line_match": "FAIL",
+      "gallows_match": "FAIL",
+      "section_coherence_match": "PARTIAL",
+      "score": "0.5/6",
+      "evidence": "Moves h1/h2 in the OPPOSITE direction: Vigenere k=10 raises h2 to 4.334 bits (vs Voynich 2.157 bits) and flattens Zipf slope to 0.66 (vs Voynich 1.02), while failing binomial word lengths and Currier line-boundary MI."
+    },
+    {
+      "id": "T3_rugg_cardan_hoax",
+      "name": "Uniform Rugg (2004) Cardan-Grille Hoax",
+      "verdict": "FALSIFIED",
+      "h2_match": "PASS",
+      "wordlen_match": "PASS",
+      "zipf_heaps_match": "PARTIAL",
+      "currier_line_match": "FAIL",
+      "gallows_match": "FAIL",
+      "section_coherence_match": "FAIL",
+      "score": "2.5/6",
+      "evidence": "Matches low h2 (2.322 bits) and narrow word lengths, BUT fails the Hoax Killer test: uniform Cardan-grille section CV accuracy=20.6% (p=0.834, NMI=0.017) vs Voynich 92.6% (p=0.0010, NMI=0.503; within Currier B alone: 100.0%, p=0.0010)."
+    },
+    {
+      "id": "T4_verbose_naibbe_cipher",
+      "name": "Verbose / Naibbe-Style Syllable Substitution",
+      "verdict": "PARTIALLY VIABLE (INCOMPLETE)",
+      "h2_match": "PASS",
+      "wordlen_match": "PASS",
+      "zipf_heaps_match": "PASS",
+      "currier_line_match": "FAIL",
+      "gallows_match": "FAIL",
+      "section_coherence_match": "PASS",
+      "score": "4/6",
+      "evidence": "Best cipher-class candidate: reproduces low h2 (2.031 bits), narrow word lengths (Fano=0.48), AND preserves section-topic coherence (CV acc=93.6%). Still incomplete without explicit scribal/layout rules for Currier line-boundary MI (z=87.3) and paragraph-initial gallows."
+    },
+    {
+      "id": "T5_abjad_compression",
+      "name": "Natural Language Abjad / Orthographic Compression",
+      "verdict": "FALSIFIED (BARE ABJAD)",
+      "h2_match": "FAIL",
+      "wordlen_match": "FAIL",
+      "zipf_heaps_match": "PASS",
+      "currier_line_match": "FAIL",
+      "gallows_match": "FAIL",
+      "section_coherence_match": "PASS",
+      "score": "2/6",
+      "evidence": "Removing vowels INCREASES h2 rather than lowering it: real consonantal Hebrew abjad h2=3.521 bits and vowel-stripped Latin h2=3.104 bits (vs Voynich 2.157 bits, and 2.364 bits even after collapsing EVA digraphs)."
+    }
+  ]
+}
