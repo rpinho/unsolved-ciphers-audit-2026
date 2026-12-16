@@ -1,5 +1,8 @@
 # Unsolved Historical Ciphers — 2.16-Billion-Check Forensic Audit (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25261991.svg)](https://doi.org/10.5281/zenodo.25261991)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25261990.svg)](https://doi.org/10.5281/zenodo.25261990)
+
 > **Status: ALL FOUR CIPHERS REMAIN UNSOLVED.**  
 > This repository makes **zero** speculative decipherment claims. Its goal is strictly forensic and reproducible: validate every solver on exact positive controls (`K1/K2/K3` byte-exact, Beale `B2` `99.34%` / `100%` with 5 documented 1885 typos), prove exact algebraic impossibilities, run calibrated large-scale C/C++ and Monte Carlo falsification sweeps, and quantify precisely which cipher families and hoax models are mathematically ruled out.
 
@@ -70,6 +73,28 @@ python3 src/fetch_data.py
 clang -O3 -shared -fPIC src/dorabella_solver.c -lm -o src/libdorabella.so
 clang -O3 -shared -fPIC src/beale_mc.c -lm -o src/libbeale.so
 python3 src/run_all.py
+```
+
+---
+
+## Citation
+
+If you use this audit, its positive-control suites, or its impossibility proofs, please cite:
+
+- **Version DOI (v1.0.0):** [10.5281/zenodo.25261991](https://doi.org/10.5281/zenodo.25261991)
+- **Concept DOI (all versions):** [10.5281/zenodo.25261990](https://doi.org/10.5281/zenodo.25261990)
+
+```bibtex
+@software{pinho_2026_unsolved_ciphers_audit,
+  author       = {Pinho, Ricardo},
+  title        = {{Unsolved Historical Ciphers — 2.16-Billion-Check Forensic Audit (Kryptos K4, Voynich Manuscript, Elgar's Dorabella Cipher, and The Beale Ciphers)}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25261991},
+  url          = {https://doi.org/10.5281/zenodo.25261991}
+}
 ```
 
 ---
